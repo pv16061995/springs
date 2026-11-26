@@ -8,12 +8,6 @@
    <link rel="preconnect" href="https://fonts.googleapis.com">
    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700" rel="stylesheet">
-   <style>
-      .js.not-ready,
-      .js.not-ready * {
-         transition: none !important;
-      }
-   </style>
    <link rel="stylesheet" href="assets/stylesheets/jsSlider.css" />
    <link rel="stylesheet" href="assets/stylesheets/theme.css">
    <link rel="stylesheet" href="assets/stylesheets/landing.css" />

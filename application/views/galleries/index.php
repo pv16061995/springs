@@ -162,20 +162,18 @@
                                                         </p>
                                                     </div>
 
-                                                    <div class="gallery-filters">
+                                                    <!-- <div class="gallery-filters">
                                                         <button class="filter-btn active" data-filter="all">All</button>
-                                                        <button class="filter-btn" data-filter="exterior">Exterior</button>
-                                                        <button class="filter-btn" data-filter="interior">Interior</button>
-                                                        <button class="filter-btn" data-filter="amenities">Amenities</button>
+                                                        <button class="filter-btn" data-filter="exterior">LifeStyle</button>
+                                                        <button class="filter-btn" data-filter="interior">Fitness</button>
+                                                        <button class="filter-btn" data-filter="amenities">Fun</button>
                                                         <button class="filter-btn" data-filter="landscape">Landscape</button>
-                                                    </div>
+                                                    </div> -->
 
                                                     <div class="gallery-grid" id="gallery">
-
-                                                        <a class="gallery-item" data-category="exterior"
-                                                        href="assets/images/media/infrastructure/amphitheatre/xxl.webp"
+                                                        <a class="gallery-item" data-category="exterior" href="uploads/bst_gallery/1.webp"
                                                         data-sub-html="<h4>Modern Residences</h4><p>Exterior Architecture</p>">
-                                                            <img src="assets/images/media/infrastructure/amphitheatre/xxl.webp" alt="Modern residences">
+                                                            <img src="uploads/bst_gallery/1.webp" alt="Modern residences">
                                                             <div class="gallery-overlay">
                                                                 <span>Modern Residences</span>
                                                                 <span class="zoom-icon">↗</span>
@@ -183,9 +181,9 @@
                                                         </a>
 
                                                         <a class="gallery-item" data-category="interior"
-                                                        href="assets/images/media/infrastructure/basketball/xxl.webp"
+                                                        href="uploads/bst_gallery/2.webp"
                                                         data-sub-html="<h4>Luxury Interiors</h4><p>Interior Design</p>">
-                                                            <img src="assets/images/media/infrastructure/basketball/xxl.webp" alt="Luxury interior">
+                                                            <img src="uploads/bst_gallery/2.webp" alt="Luxury interior">
                                                             <div class="gallery-overlay">
                                                                 <span>Luxury Interiors</span>
                                                                 <span class="zoom-icon">↗</span>
@@ -193,29 +191,77 @@
                                                         </a>
 
                                                         <a class="gallery-item" data-category="exterior"
-                                                        href="assets/images/media/infrastructure/childrenpark/xxl.webp"
-                                                        data-sub-html="<h4>Skyline Towers</h4><p>Modern Architecture</p>">
-                                                            <img src="assets/images/media/infrastructure/childrenpark/xxl.webp" alt="High-rise towers">
+                                                        href="uploads/bst_gallery/3.webp"
+                                                        data-sub-html="<h4>Meeting With CRM</h4><p>Meeting With CRM</p>">
+                                                            <img src="uploads/bst_gallery/3.webp" alt="Meeting With CRM">
                                                             <div class="gallery-overlay">
-                                                                <span>Skyline Towers</span>
+                                                                <span>Meeting With CRM</span>
                                                                 <span class="zoom-icon">↗</span>
                                                             </div>
                                                         </a>
 
                                                         <a class="gallery-item" data-category="amenities"
-                                                        href="assets/images/media/infrastructure/community_park/design-bg@xxxl.webp"
-                                                        data-sub-html="<h4>Premium Amenities</h4><p>Luxury Living</p>">
-                                                            <img src="assets/images/media/infrastructure/community_park/design-bg@xxxl.webp" alt="Swimming pool">
+                                                        href="uploads/bst_gallery/4.webp"
+                                                        data-sub-html="<h4>Sneak peek of our BST Site</h4><p>Sneak peek of our BST Site</p>">
+                                                            <img src="uploads/bst_gallery/4.webp" alt="Sneak peek of our BST Site">
                                                             <div class="gallery-overlay">
-                                                                <span>Premium Amenities</span>
+                                                                <span>Sneak peek of our BST Site</span>
                                                                 <span class="zoom-icon">↗</span>
                                                             </div>
                                                         </a>
 
-                                                        <a class="gallery-item" data-category="landscape"
-                                                        href="assets/images/media/infrastructure/childrenpark/xxl.webp"
+                                                        <a class="gallery-item" data-category="interior"
+                                                        href="uploads/bst_gallery/5.webp"
                                                         data-sub-html="<h4>Green Spaces</h4><p>Landscape Design</p>">
-                                                            <img src="assets/images/media/infrastructure/childrenpark/xxl.webp" alt="Landscaped gardens">
+                                                            <img src="uploads/bst_gallery/5.webp" alt="Landscaped gardens">
+                                                            <div class="gallery-overlay">
+                                                                <span>Green Spaces</span>
+                                                                <span class="zoom-icon">↗</span>
+                                                            </div>
+                                                        </a>
+
+                                                        <a class="gallery-item" data-category="interior"
+                                                        href="uploads/bst_gallery/6.webp"
+                                                        data-sub-html="<h4>Meet And Greet</h4><p>Meet And Greet</p>">
+                                                            <img src="uploads/bst_gallery/6.webp" alt="Meet And Greet">
+                                                            <div class="gallery-overlay">
+                                                                <span>Meet And Greet</span>
+                                                                <span class="zoom-icon">↗</span>
+                                                            </div>
+                                                        </a>
+
+                                                        <a class="gallery-item" data-category="amenities"
+                                                        href="uploads/bst_gallery/7.webp"
+                                                        data-sub-html="<h4>Hearing Channel Partner's Views</h4><p>Hearing Channel Partner's Views</p>">
+                                                            <img src="uploads/bst_gallery/7.webp" alt="Hearing Channel Partner's Views">
+                                                            <div class="gallery-overlay">
+                                                                <span>Hearing Channel Partner's Views</span>
+                                                                <span class="zoom-icon">↗</span>
+                                                            </div>
+                                                        </a>
+
+                                                        <a class="gallery-item" data-category="exterior"
+                                                        href="uploads/bst_gallery/8.webp"
+                                                        data-sub-html="<h4>Gathering Customer Feedback</h4><p>Gathering Customer Feedback</p>">
+                                                            <img src="uploads/bst_gallery/8.webp" alt="Gathering Customer Feedback">
+                                                            <div class="gallery-overlay">
+                                                                <span>Gathering Customer Feedback</span>
+                                                                <span class="zoom-icon">↗</span>
+                                                            </div>
+                                                        </a>
+                                                        <a class="gallery-item" data-category="amenities"
+                                                        href="uploads/bst_gallery/9.webp"
+                                                        data-sub-html="<h4>Green Spaces</h4><p>Landscape Design</p>">
+                                                            <img src="uploads/bst_gallery/9.webp" alt="Landscaped gardens">
+                                                            <div class="gallery-overlay">
+                                                                <span>At the site of the Convenience Store</span>
+                                                                <span class="zoom-icon">↗</span>
+                                                            </div>
+                                                        </a>
+                                                        <a class="gallery-item" data-category="amenities"
+                                                        href="assets/images/media/infrastructure/childrenpark/xxl.webp"
+                                                        data-sub-html="<h4>Green Spaces</h4><p>Green Spaces</p>">
+                                                            <img src="assets/images/media/infrastructure/childrenpark/xxl.webp" alt="Green Spaces">
                                                             <div class="gallery-overlay">
                                                                 <span>Green Spaces</span>
                                                                 <span class="zoom-icon">↗</span>
@@ -224,10 +270,10 @@
 
                                                         <a class="gallery-item" data-category="interior"
                                                         href="assets/images/media/infrastructure/yogadeck/xxl.webp"
-                                                        data-sub-html="<h4>Elegant Interiors</h4><p>Bedroom Design</p>">
-                                                            <img src="assets/images/media/infrastructure/yogadeck/xxl.webp" alt="Elegant bedroom">
+                                                        data-sub-html="<h4>Yoga Deck</h4><p>Yoga Deck</p>">
+                                                            <img src="assets/images/media/infrastructure/yogadeck/xxl.webp" alt="Yoga Deck">
                                                             <div class="gallery-overlay">
-                                                                <span>Elegant Interiors</span>
+                                                                <span>Yoga Deck</span>
                                                                 <span class="zoom-icon">↗</span>
                                                             </div>
                                                         </a>
@@ -244,55 +290,13 @@
 
                                                         <a class="gallery-item" data-category="exterior"
                                                         href="assets/images/media/infrastructure/openair/xxl.webp"
-                                                        data-sub-html="<h4>Contemporary Architecture</h4><p>Building Design</p>">
-                                                            <img src="assets/images/media/infrastructure/openair/xxl.webp" alt="Contemporary building">
+                                                        data-sub-html="<h4>Open Air Gym</h4><p>Open Air Gym</p>">
+                                                            <img src="assets/images/media/infrastructure/openair/xxl.webp" alt="Open Air Gym">
                                                             <div class="gallery-overlay">
-                                                                <span>Architecture</span>
+                                                                <span>Open Air Gym</span>
                                                                 <span class="zoom-icon">↗</span>
                                                             </div>
                                                         </a>
-                                                        <a class="gallery-item" data-category="landscape"
-                                                        href="assets/images/media/infrastructure/childrenpark/xxl.webp"
-                                                        data-sub-html="<h4>Green Spaces</h4><p>Landscape Design</p>">
-                                                            <img src="assets/images/media/infrastructure/childrenpark/xxl.webp" alt="Landscaped gardens">
-                                                            <div class="gallery-overlay">
-                                                                <span>Green Spaces</span>
-                                                                <span class="zoom-icon">↗</span>
-                                                            </div>
-                                                        </a>
-
-                                                        <a class="gallery-item" data-category="interior"
-                                                        href="assets/images/media/infrastructure/yogadeck/xxl.webp"
-                                                        data-sub-html="<h4>Elegant Interiors</h4><p>Bedroom Design</p>">
-                                                            <img src="assets/images/media/infrastructure/yogadeck/xxl.webp" alt="Elegant bedroom">
-                                                            <div class="gallery-overlay">
-                                                                <span>Elegant Interiors</span>
-                                                                <span class="zoom-icon">↗</span>
-                                                            </div>
-                                                        </a>
-
-                                                        <a class="gallery-item" data-category="amenities"
-                                                        href="assets/images/media/infrastructure/pergola/xxl.webp"
-                                                        data-sub-html="<h4>Community Spaces</h4><p>Modern Amenities</p>">
-                                                            <img src="assets/images/media/infrastructure/pergola/xxl.webp" alt="Community facilities">
-                                                            <div class="gallery-overlay">
-                                                                <span>Community Spaces</span>
-                                                                <span class="zoom-icon">↗</span>
-                                                            </div>
-                                                        </a>
-
-                                                        <a class="gallery-item" data-category="exterior"
-                                                        href="assets/images/media/infrastructure/openair/xxl.webp"
-                                                        data-sub-html="<h4>Contemporary Architecture</h4><p>Building Design</p>">
-                                                            <img src="assets/images/media/infrastructure/openair/xxl.webp" alt="Contemporary building">
-                                                            <div class="gallery-overlay">
-                                                                <span>Architecture</span>
-                                                                <span class="zoom-icon">↗</span>
-                                                            </div>
-                                                        </a>
-                                                        
-
-
                                                     </div>
                                                 </div>                
                                             </div>

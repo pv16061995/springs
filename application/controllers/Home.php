@@ -27,9 +27,122 @@ class Home extends CI_Controller {
             'our_projects_slider'=>$this->common_model->getSliders('HOME_OUR_PROJECTS','HOME'),
         );
 
-        // print_r($data['project_img_gallery'][0]);
-        // die;
-        
         $this->load->view('home/index', $data);
     }
+
+    
+public function test($name = '')
+{
+    $name = strtolower(trim($name));
+    $data = [];
+
+    switch ($name) {
+
+        case 'home':
+        case '':
+            $data = [
+                'preloader_gallery'  => $this->common_model->getPreloaderGallery(),
+                'hero_slider_gallery'=> $this->common_model->getHeroSliderGallery(),
+                'hero_caption'       => $this->common_model->getHeroCaption(),
+                'testimonials'       => $this->common_model->getTestimonials(),
+                'interior_images'    => $this->common_model->getInteriorImages(),
+                'blogs'              => $this->common_model->getBlogs(),
+                'amenities_slider'   => $this->common_model->getSliders('HOME_AMENTIES', 'HOME'),
+                'amenities_gallery'  => $this->common_model->getAmenitiesGallery(),
+                'project_img_slider' => $this->common_model->getProjectImgSlider(),
+                'project_img_gallery'=> $this->common_model->getProjectImgGallery(),
+                'chairmen_msg'       => $this->common_model->getChairmenMsg(),
+                'statistics'         => $this->common_model->getStatistic(),
+                'green_boomi_slider' => $this->common_model->getSliders('HOME_GREEN_BHOOMI', 'HOME'),
+                'statistics_slider'  => $this->common_model->getSliders('HOME_STATISTICS', 'HOME'),
+                'our_projects_slider'=> $this->common_model->getSliders('HOME_OUR_PROJECTS', 'HOME'),
+            ];
+
+            $view = 'home/index';
+            break;
+        case 'about':
+            $data = [
+                'hero'          => $this->common_model->getSliders('ABOUT_HERO', 'ABOUT'),
+                'intro'         => $this->common_model->getSliders('ABOUT_INTRO', 'ABOUT'),
+                'chairmen_msg'  => $this->common_model->getChairmenMsg(),
+                'philosophies'  => $this->common_model->getPhilosophies('ABOUT'),
+            ];
+
+            $view = 'about/index';
+            break;
+        case 'amenities':
+            $view = 'amenities/index';
+            $data = [
+                'interior_images'    => $this->common_model->getInteriorImages(),
+            ];
+            break;
+        case 'applicationform':
+            $view = 'applicationform/index';
+            break;
+        case 'why_bhiwadi':
+            $view = 'bhiwadi/index';
+            break;
+        case 'blog':
+            $view = 'blog/index';
+            break;
+        case 'blogdetail':
+            $view = 'blog/detail';
+            break;
+        case 'career':
+            $view = 'career/index';
+            break;
+        case 'channelpartner':
+            $data = [
+                'hero'=>$this->common_model->getSliders('CHANNEL_PARTNERS_HERO','CHANNEL_PARTNERS')
+            ];
+            $view = 'channelpartner/index';
+            break;
+        case 'greenbhoomi':
+            $view = 'investor/index';
+            break;
+        case 'greengold':
+            $view = 'investor/greengold';
+            break;
+        case 'why_gurgaon':
+            $view = 'bhiwadi/gurgoan';
+            break;
+        case 'investor':
+            $view = 'project/index';
+            break;
+
+        case 'why_jhajjar':
+            $view = 'bhiwadi/jhajjar';
+            break;
+        case 'location':
+            $view = 'location/index';
+            break;
+        case 'news':
+            $view = 'news/index';
+            break;
+        case 'privacy':
+            $view = 'privacy/index';
+            break;
+        case 'gallery':
+            $view = 'galleries/index';
+            break;
+        case 'projects':
+            $view = 'project_list/list';
+            break;
+        case 'disclaimer':
+            $view = 'privacy/disclaimer';
+            break;
+        case 'terms_conditions':
+            $view = 'privacy/terms_conditions';
+            break;
+        case 'faq':
+            $view = 'privacy/faq';
+            break;
+        default:
+            show_404();
+            return;
+    }
+
+    $this->load->view($view, $data);
+}
+
 }

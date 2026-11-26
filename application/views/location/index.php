@@ -163,9 +163,7 @@
                                 </div>
                                 <div class="sticky__layer sticky__layer--sticky sticky--full-height is-hidden--sm-down" data-scroll data-scroll-sticky data-scroll-target="#lo-video">
                                     <div class="background background--cover lo-video__overlay" data-scroll-snap-point='[
-            { "viewport": 0, "element": 100},
-            { "viewport": 0, "element": 150}
-        ]'>
+            { "viewport": 0, "element": 100},{ "viewport": 0, "element": 150}]'>
                                         <div class="background background--cover">
                                             <picture class="is-invisible--js is-hidden--no-js img-cover" data-plugin="appear " draggable="false">
                                                 <source data-srcset="assets/images/media/location/2.video/video-md@xxxl.webp" srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%221440%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%201440%20900%22%3E%3C/svg%3E"
@@ -207,7 +205,39 @@
                             <div class="ui-light ui-background lo-map sticky sticky--under-previous sticky--under-previous:lg-up sticky--full-height" id="lo-map" data-scroll-snap-point='[{ "viewport": 0, "element": 0}, { "viewport": 0, "element": 33}, { "viewport": 0, "element": 53}, { "viewport": 0, "element": 80} , { "viewport": 0, "element": 100}]'>
                                 <div class="lo-anchor" data-themed-class="ui-light"> </div>
                                 <div class="sticky__layer sticky__layer--sticky sticky--full-height p-relative" data-scroll data-scroll-sticky data-scroll-target="#lo-map" data-plugin="scrollableIndicator">
-                                    <div class="lo-map__map p-relative is-finished js-scrollable-indicator-scrollable" data-plugin="parallax location" data-parallax-pattern="mapZoom">
+                                <picture class="is-invisible--js is-hidden--no-js img-full" data-plugin="appear" draggable="false">
+
+                                    <source
+                                        data-srcset="assets/images/media/landing/5.map/map-eng@xxxl.webp"
+                                        media="(min-width: 1920px) and (min-height: 700px)"
+                                        width="680"
+                                        height="416">
+
+                                    <img
+                                        data-src="assets/images/media/landing/5.map/map-eng@xxl.webp"
+                                        alt="Location map"
+                                        width="680"
+                                        height="416"
+                                        draggable="false">
+                                </picture>
+
+                                <noscript>
+                                    <picture class="img-full" draggable="false">
+                                        <source
+                                            srcset="assets/images/media/landing/5.map/map-eng@xxxl.webp"
+                                            media="(min-width: 1920px) and (min-height: 700px)"
+                                            width="680"
+                                            height="416">
+
+                                        <img
+                                            src="assets/images/media/landing/5.map/map-eng@xxl.webp"
+                                            alt="Location map"
+                                            width="680"
+                                            height="416"
+                                            draggable="false">
+                                    </picture>
+                                </noscript>
+                                <!-- <div class="lo-map__map p-relative is-finished js-scrollable-indicator-scrollable" data-plugin="parallax location" data-parallax-pattern="mapZoom">
                                         <svg class="svg-fix is-hidden--md-down" width="1440" height="900" viewBox="0 0 1440 900" fill="none" xmlns="http://www.w3.org/2000/svg">
                                             <g clip-path="url(#clip0_2988_1302)">
                                                 <mask id="mask0_2988_1302" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="1440" height="900">
@@ -772,9 +802,60 @@
                                             </span>
                                             </div>
                                         </div>
-                                    </div>
+                                    </div> -->
                                 </div>
                             </div>
+                            <!-- <div class="col col--md-12 col--xxxl-7 ui-light ui-background"
+                                data-plugin="parallax"
+                                data-parallax-enable-mq="md-up"
+                                data-parallax-clamp="true"
+                                data-parallax-measure-selector=".sticky"
+                                data-parallax--30-0='{"clip-path": "polygon(0% 100%, 100% 100%, 100% 100%, 0% 100%)"}'
+                                data-parallax--130-0='{"clip-path": "polygon(0% 100%, 100% 100%, 100% 0%, 0% 0%)"}'>
+
+                                <picture class="is-invisible--js is-hidden--no-js img-full"
+                                    data-plugin="appear"
+                                    draggable="false">
+
+                                    <source
+                                        data-srcset="assets/images/media/landing/5.map/map-eng@xxxl.webp"
+                                        media="(min-width: 1920px) and (min-height: 700px)"
+                                        width="680"
+                                        height="416">
+
+                                    <img
+                                        data-src="assets/images/media/landing/5.map/map-eng@xxl.webp"
+                                        alt="Location map"
+                                        width="680"
+                                        height="416"
+                                        draggable="false">
+                                </picture>
+
+                                <noscript>
+                                    <picture class="img-full" draggable="false">
+                                        <source
+                                            srcset="assets/images/media/landing/5.map/map-eng@xxxl.webp"
+                                            media="(min-width: 1920px) and (min-height: 700px)"
+                                            width="680"
+                                            height="416">
+
+                                        <img
+                                            src="assets/images/media/landing/5.map/map-eng@xxl.webp"
+                                            alt="Location map"
+                                            width="680"
+                                            height="416"
+                                            draggable="false">
+                                    </picture>
+                                </noscript>
+
+                                <div class="l-map-caption__text col col--md-5 pl-layout py-layout">
+                                    <h3 class="h3 overlayshadow leading-trim"
+                                        style="text-shadow: -2px 1px 0px #000;">
+                                        Easy access to Nature Park. Landscapes of watercolor tenderness
+                                        that belong only to you.
+                                    </h3>
+                                </div>
+                            </div> -->
                         </section>
                     </main>
                     <?php $this->load->view('common/footer'); ?>

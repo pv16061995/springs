@@ -183,72 +183,73 @@
 
                             <div class="project-advantages bgclwht">
                                 <div class="row row--middle-lg">
-                                        <section class="main-section slider-container">
-                                            <!-- LEFT: CONTENT CHANGES WITH SLIDE -->
-                                            <div class="content">
-                                                <div class="content-inner content-section" id="contentInner">
-                                                    <span class="tag-line"></span> 
-                                                    <div class="subtitle" id="subtitle" style="color: #162d24; font-size: 30px;"></div>
-                                                    <h1 id="heading" class=" leading-trim blkfc " style="font-size: 28px; font-weight: 500; margin: 45px 0px 45px;"></h1>
-                                                    <p id="description" class="fs24 blkfc" style=" margin-bottom: 38px;"></p>
-                                                    <a href="<?php echo base_url('bhiwadi');?>" class="btn btn--secondary  golden mobbtngolden" style="border:none !important;display: inline-flex; align-items: center; justify-content: center; color: #2a2f31 !important;" id="exploreBtn">
-                                                        Explore BHIWADI &rarr;
-                                                    </a>
-                                                </div>
+                                    <section class="main-section slider-container">
+                                        <!-- LEFT: CONTENT CHANGES WITH SLIDE -->
+                                        <div class="content">
+                                            <div class="content-inner content-section" id="contentInner">
+                                                <span class="tag-line"></span> 
+                                                <div class="subtitle" id="subtitle" style="color: #162d24; font-size: 30px;"></div>
+                                                <h1 id="heading" class=" leading-trim blkfc " style="font-size: 28px; font-weight: 500; margin: 45px 0px 45px;"></h1>
+                                                <p id="description" class="fs24 blkfc" style=" margin-bottom: 38px;"></p>
+                                                <a href="<?php echo base_url('why_bhiwadi');?>" class="btn btn--secondary  golden mobbtngolden" style="border:none !important;display: inline-flex; align-items: center; justify-content: center; color: #2a2f31 !important;" id="exploreBtn">
+                                                    Explore BHIWADI &rarr;
+                                                </a>
                                             </div>
-                                            <!-- RIGHT: THREE VISIBLE IMAGES -->
-                                            <div class="slider-area ">
-                                                <div class="vertical-slider" id="verticalSlider">
-                                                    <div class="vertical-track" id="verticalTrack">
-                                                        <div class="slide">
-                                                            <img src="assets/images/media/investor_guide/bhiwadi/xxxl.webp"
-                                                                alt="Modern buildings">
-                                                        </div>
-                                                        <div class="slide">
-                                                            <img src="assets/images/media/investor_guide/bhiwadi/xxxl_1.webp"
-                                                                alt="Industrial warehouse">
-                                                        </div>
-                                                        <div class="slide">
-                                                            <img src="assets/images/media/investor_guide/bhiwadi/xxxl_3.webp"
-                                                                alt="Contemporary architecture">
-                                                        </div>
-                                                        <div class="slide">
-                                                            <img src="assets/images/media/investor_guide/gurgoan/xxxl.webp"
-                                                                alt="Commercial office">
-                                                        </div>
-                                                        <div class="slide">
-                                                            <img src="assets/images/media/investor_guide/gurgoan/xxxl_1.webp"
-                                                                alt="Luxury residential property">
-                                                        </div>
-                                                        <div class="slide">
-                                                            <img src="assets/images/media/investor_guide/gurgoan/xxxl_3.webp"
-                                                                alt="Modern interior">
-                                                        </div>
-                                                        <div class="slide">
-                                                            <img src="assets/images/media/investor_guide/jhajjar/xxxl.webp"
-                                                                alt="Modern buildings">
-                                                        </div>
-                                                        <div class="slide">
-                                                            <img src="assets/images/media/investor_guide/jhajjar/xxxl_1.webp"
-                                                                alt="Industrial warehouse">
-                                                        </div>
-                                                        <div class="slide">
-                                                            <img src="assets/images/media/investor_guide/jhajjar/xxxl_2.webp"
-                                                                alt="Contemporary architecture">
-                                                        </div>
+                                        </div>
+                                        <!-- RIGHT: THREE VISIBLE IMAGES -->
+                                       
+<div class="slider-area">
+    <div class="vertical-slider" id="verticalSlider">
+        <div class="vertical-track" id="verticalTrack">
 
-                                                    </div>
-                                                </div>
-                                                <div class="slider-buttons">
-                                                    <button type="button" id="prevBtn" aria-label="Previous slide">
-                                                        &uarr;
-                                                    </button>
-                                                    <button type="button" id="nextBtn" aria-label="Next slide">
-                                                        &darr;
-                                                    </button>
-                                                </div>
-                                            </div>
-                                        </section>
+            <!-- Bhiwadi: 2 Images -->
+            <div class="slide">
+                <img src="assets/images/media/investor_guide/bhiwadi/xxxl.webp"
+                     alt="Bhiwadi real estate development">
+            </div>
+
+            <div class="slide">
+                <img src="assets/images/media/investor_guide/bhiwadi/xxxl_1.webp"
+                     alt="Bhiwadi industrial warehouse">
+            </div>
+
+            <!-- Gurgaon: 2 Images -->
+            <div class="slide">
+                <img src="assets/images/media/investor_guide/gurgoan/xxxl.webp"
+                     alt="Gurgaon commercial office">
+            </div>
+
+            <div class="slide">
+                <img src="assets/images/media/investor_guide/gurgoan/xxxl_1.webp"
+                     alt="Gurgaon residential property">
+            </div>
+
+            <!-- Jhajjar: 2 Images -->
+            <div class="slide">
+                <img src="assets/images/media/investor_guide/jhajjar/xxxl.webp"
+                     alt="Jhajjar real estate development">
+            </div>
+
+            <div class="slide">
+                <img src="assets/images/media/investor_guide/jhajjar/xxxl_1.webp"
+                     alt="Jhajjar industrial warehouse">
+            </div>
+
+        </div>
+    </div>
+
+    <div class="slider-buttons">
+        <button type="button" id="prevBtn" aria-label="Previous slide">
+            &uarr;
+        </button>
+
+        <button type="button" id="nextBtn" aria-label="Next slide">
+            &darr;
+        </button>
+    </div>
+</div>
+
+                                    </section>
                                       <div class="col col--lg-12 col--md-12 col--12 pr-1 pl-1 pt-0.5">
                                         <div class="project-feature-panel">
                                             <div class="row">
@@ -406,7 +407,15 @@
                                     </div>
                                     <div class="col col--lg-7 col--md-7 col--12 pr-1">
                                         <div class="project-media project-plot-image">
-                                            <span> IMAGE</span>
+                                            <!-- <span> IMAGE</span> -->
+                                             <!-- <img src="uploads/investor_guide.jpeg" alt="Modern buildings"> -->
+                                              <div class="investment-image-box">
+                                                    <img
+                                                        src="<?= base_url('uploads/investor_guide.jpeg') ?>"
+                                                        alt="Invest in a Brighter Tomorrow"
+                                                        class="investment-image"
+                                                    >
+                                                </div>
                                         </div>
                                     </div>
                                     
@@ -478,25 +487,25 @@
                     heading: "The Emerging Investment Destination of NCR, Where Industrial Growth Meets Affordable Real Estate Opportunities.",
                     description: "Strategically located at the Rajasthan-Haryana border, Bhiwadi is emerging as one of the promising industrial and real estate destinations within the wider Delhi NCR region. With its proximity to Gurugram, Delhi and major industrial corridors, the city offers a strategic advantage for businesses, homebuyers and property investors.",
                     button: "Explore Bhiwadi",
-                    link: "<?php echo base_url('bhiwadi'); ?>"
+                    link: "<?php echo base_url('why_bhiwadi'); ?>"
                 },
                 {
                     subtitle: "Why Invest in Gurgaon?",
                     heading: "Where Corporate Growth, World-Class Infrastructure and Real Estate Opportunities Come Together.",
                     description: "Gurugram has evolved into one of India's most prominent business and real estate destinations. With a strong presence of multinational corporations, IT companies, financial institutions and global businesses, the city continues to attract professionals, entrepreneurs and investors from across the country.",
                     button: "Explore Gurgaon",
-                    link: "<?php echo base_url('gurgoan'); ?>"
+                    link: "<?php echo base_url('why_gurgaon'); ?>"
                 },
                 {
                     subtitle: "Why Invest in Jhajjar?",
                     heading: "The Next Growth Frontier of NCR, Powered by Industrial Expansion and Planned Infrastructure.",
                     description: "Strategically positioned within the Delhi NCR region, Jhajjar is emerging as an important destination for industrial, residential and commercial development. Its proximity to Gurugram, Bahadurgarh, Rohtak and Delhi, combined with connectivity through the Kundli-Manesar-Palwal Expressway, is strengthening its position on the NCR growth map.",
                     button: "Explore Jhajjar",
-                    link: "<?php echo base_url('jhajjar'); ?>"
+                    link: "<?php echo base_url('why_jhajjar'); ?>"
                 }
             ];
 
-            const slidesPerPage = 3;
+            const slidesPerPage = 2;
             let currentPage = 0;
             let timer = null;
 
@@ -656,3 +665,19 @@
 </body>
 
 </html>
+<style>
+    .investment-image-box {
+    width: 100%;
+    aspect-ratio: 2048 / 813;
+    overflow: hidden;
+}
+
+.investment-image {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+}
+
+</style>

@@ -49,63 +49,73 @@
                                     <div class="col col--lg-6 col--md-6 col--12 project-hero-content pl-1">
                                         <div class="tag-container">
                                             <span class="tag-line"></span>
-                                            <span class="tag-text" style=" color: #161412;">WHY GURGAON</span>
+                                            <span class="tag-text">WHY GURGAON</span>
                                         </div>
-                                        <h1 class="h1  ml-1 leading-trim" style=" color: #161412; line-height: 1.4;" >
+                                        <h1 class="h1  ml-1 leading-trim" style="line-height: 1.4;" >
                                           Why Invest in
                                         </h1>
                                          
                                          <h1 class="h1 ml-1 leading-trim" data-reveal="text" style="color: #d7ab3e !important;"> Gurgaon?</h1>
 
-                                        <p class="fs24 leading-trim  ml-1 pt-0.5 pb-0.5" style=" color: #161412;">
+                                        <p class="fs24 leading-trim  ml-1 pt-0.5 pb-0.5">
                                             Where Corporate Growth, World-Class </br> Infrastructure and Real Estate Opportunities</br> Come Together.
                                         </p>
                                       
-                                            <div class="stats-container pt-1">
-                                                <!-- Item 1: Distance -->
-                                                <div class="stat-item">
-                                                <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                                    <path d="M12 21s-6-5.33-6-10a6 6 0 0 1 12 0c0 4.67-6 10-6 10z"/>
-                                                    <circle cx="12" cy="11" r="2"/>
-                                                    <ellipse cx="12" cy="21" rx="7" ry="2"/>
+                                            
+                                        <div class="stats-container pt-1">
+
+                                            <!-- Item 1: City Population -->
+                                            <div class="stat-item">
+                                                <svg class="stat-icon" viewBox="0 0 24 24" fill="none"
+                                                    stroke="currentColor" stroke-width="2"
+                                                    stroke-linecap="round" stroke-linejoin="round">
+                                                    <path d="M3 21h18"/>
+                                                    <path d="M5 21V8l7-5 7 5v13"/>
+                                                    <path d="M9 21v-5h6v5"/>
+                                                    <path d="M8 10h.01M12 10h.01M16 10h.01"/>
                                                 </svg>
                                                 <div class="stat-content">
-                                                    <span class="stat-title">~40 km</span>
-                                                    <span class="stat-subtitle">from Gurugram</span>
+                                                    <span class="stat-title">25 Lakh+</span>
+                                                    <span class="stat-subtitle">Estimated city population</span>
                                                 </div>
-                                                </div>
+                                            </div>
 
-                                                <!-- Item 2: Highway -->
-                                                <div class="stat-item">
-                                                <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                            <!-- Item 2: Highway Connectivity -->
+                                            <div class="stat-item">
+                                                <svg class="stat-icon" viewBox="0 0 24 24" fill="none"
+                                                    stroke="currentColor" stroke-width="2"
+                                                    stroke-linecap="round" stroke-linejoin="round">
                                                     <path d="M4 22L8 2h8l4 20"/>
-                                                    <line x1="12" y1="4" x2="12" y2="7"/>
-                                                    <line x1="12" y1="11" x2="12" y2="14"/>
-                                                    <line x1="12" y1="18" x2="12" y2="21"/>
+                                                    <path d="M12 3v3"/>
+                                                    <path d="M12 10v4"/>
+                                                    <path d="M12 17v4"/>
+                                                    <path d="M6 12h2M16 12h2"/>
                                                 </svg>
                                                 <div class="stat-content">
                                                     <span class="stat-title">NH-48</span>
-                                                    <span class="stat-subtitle">Excellent connectivity</span>
-                                                </div>
-                                                </div>
-
-                                                <!-- Item 3: Industrial Units -->
-                                                <div class="stat-item">
-                                                <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                                    <path d="M2 20h20"/>
-                                                    <path d="M6 20V10l4 3V10l4 3V6l6 4v10"/>
-                                                    <circle cx="17" cy="4" r="1"/>
-                                                    <circle cx="19" cy="2" r="1"/>
-                                                </svg>
-                                                <div class="stat-content">
-                                                    <span class="stat-title">5,000+</span>
-                                                    <span class="stat-subtitle">industrial units</span>
-                                                </div>
+                                                    <span class="stat-subtitle">Highway connectivity</span>
                                                 </div>
                                             </div>
-                                           
-                                        
 
+                                            <!-- Item 3: Metro Connectivity -->
+                                            <div class="stat-item">
+                                                <svg class="stat-icon" viewBox="0 0 24 24" fill="none"
+                                                    stroke="currentColor" stroke-width="2"
+                                                    stroke-linecap="round" stroke-linejoin="round">
+                                                    <rect x="4" y="3" width="16" height="15" rx="3"/>
+                                                    <path d="M8 18l-2 3"/>
+                                                    <path d="M16 18l2 3"/>
+                                                    <path d="M8 21h8"/>
+                                                    <path d="M8 8h8"/>
+                                                    <path d="M8 13h.01M16 13h.01"/>
+                                                </svg>
+                                                <div class="stat-content">
+                                                    <span class="stat-title">28.5 KM</span>
+                                                    <span class="stat-subtitle">Planned Gurugram Metro</span>
+                                                </div>
+                                            </div>
+
+                                        </div>
                                         <!-- <div class="project-actions  ml-1 ">
                                             <a href="#" class="btn btn--primary btn--clone btn--text-small is-hidden--sm-down btn--cloned" data-plugin=" button" data-button-clone-content="true">
                                                 <span class="btn__content">
@@ -243,9 +253,8 @@
                                                                             
                                                                         
                                                                         
-                                                                    <div class="project-advantages bgclwht">
-                                                                    <div class="gallery-container">
-                                                                            <!-- Header -->
+                                                                    <!-- <div class="project-advantages bgclwht">
+                                                                        <div class="gallery-container">
                                                                             <div class="gallery-header">
                                                                                 <div class="header-title-wrapper">
                                                                                     <div class="tag-container">
@@ -261,10 +270,8 @@
                                                                                 </a>
                                                                             </div>
 
-                                                                            <!-- Asymmetric Grid Layout -->
                                                                             <div class="video-grid">
                                                                                 
-                                                                                <!-- Card 1: Masterplan Overview (Large 8 cols) -->
                                                                                 <div class="video-card span-5" onclick="openVideoModal('BST Masterplan Overview')">
                                                                                 <div class="vimeo-video">
                                                                                         <iframe
@@ -275,63 +282,49 @@
                                                                                         </iframe>
                                                                                     </div>
                                                                                     <div class="card-footer">
-                                                                                        <!-- <h3 class="card-title">BST Masterplan Overview</h3> -->
-                                                                                        
                                                                                     </div>
                                                                                 </div>
 
-                                                                                <!-- Card 2: Luxury Villas (4 cols) -->
                                                                                 <div class="video-card span-5" onclick="openVideoModal('Luxury Villas at BST')">
                                                                                     <div class="vimeo-video">
                                                                                             <iframe src="https://player.vimeo.com/video/1239749624?autoplay=1&muted=1&loop=1&background=1"
                                                                                                 allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
                                                                                         </div>
                                                                                     <div class="card-footer">
-                                                                                        <!-- <h3 class="card-title">Luxury Villas at BST</h3> -->
-                                                                                    
                                                                                     </div>
                                                                                 </div>
 
-                                                                                <!-- Card 3: Amenities & Lifestyle (4 cols) -->
                                                                                 <div class="video-card span-5" onclick="openVideoModal('Amenities & Lifestyle')">
                                                                                         <div class="vimeo-video">
                                                                                             <iframe src="https://player.vimeo.com/video/1239749625?autoplay=1&muted=1&loop=1&background=1"
                                                                                                 allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
                                                                                         </div>
                                                                                     <div class="card-footer">
-                                                                                        <!-- <h3 class="card-title">Amenities & Lifestyle</h3> -->
                                                                                     
                                                                                     </div>
                                                                                 </div>
 
-                                                                                <!-- Card 4: Strategic Location (4 cols) -->
                                                                                 <div class="video-card span-5" onclick="openVideoModal('Strategic Location - Bhiwadi')">
                                                                                     <div class="vimeo-video">
                                                                                         <iframe src="https://player.vimeo.com/video/1239749623?autoplay=1&muted=1&loop=1&background=1"
                                                                                             allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
                                                                                     </div>
                                                                                     <div class="card-footer">
-                                                                                        <!-- <h3 class="card-title">Strategic Location - Bhiwadi</h3> -->
-                                                                                        
                                                                                     </div>
                                                                                 </div>
 
-                                                                                <!-- Card 5: Community Living (4 cols) -->
                                                                                 <div class="video-card span-5" onclick="openVideoModal('Community Living')">
                                                                                     <div class="vimeo-video">
                                                                                         <iframe src="https://player.vimeo.com/video/1239749626?autoplay=1&muted=1&loop=1&background=1"
                                                                                             allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
                                                                                     </div>
                                                                                     <div class="card-footer">
-                                                                                        <!-- <h3 class="card-title">Community Living</h3> -->
-                                                                                        
                                                                                     </div>
                                                                                 </div>
 
                                                                             </div>
                                                                         </div>  
-
-                                                                    </div>
+                                                                    </div> -->
                                                                     
                                                                 </div>
                                                             </section>

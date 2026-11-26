@@ -29,7 +29,7 @@
     .stat-icon {
       width: 48px;
       height: 48px;
-      color: #085208;
+      /* color: #085208; */
       flex-shrink: 0;
     }
 
@@ -39,17 +39,17 @@
     }
 
     .stat-title {
-         color: black;
+         /* color: black; */
       line-height: 1.2;
           font-size: 25px;
     font-weight: 600;
     }
 
     .stat-subtitle {
-          font-size: 20px;
-    color: black;
-    margin-top: 3px;
-    white-space: nowrap;
+      font-size: 20px;
+      /* color: black; */
+      margin-top: 3px;
+      white-space: nowrap;
     }
 
     /* Responsive adjustments */
@@ -148,7 +148,7 @@
     min-height: 100vh;
     overflow: hidden;
     background: var(--t-background);
-    background-image: url(../images/bhiwadibg.png);
+    background-image: linear-gradient(90deg,rgba(0, 75, 65, 0.95) 0%,rgba(0, 85, 72, 0.85) 25%,rgba(0, 85, 72, 0.65) 55%,transparent 71%) ,url(../images/bhiwadibg.png) !important;
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -158,7 +158,7 @@
     min-height: 100vh;
     overflow: hidden;
     background: var(--t-background);
-    background-image: url(../images/media/gurugram.webp) !important;
+    background-image: linear-gradient(90deg,rgba(0, 75, 65, 0.95) 0%,rgba(0, 85, 72, 0.85) 25%,rgba(0, 85, 72, 0.65) 55%,transparent 71%) ,url(../images/media/gurugram.webp) !important;
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -169,7 +169,8 @@
     min-height: 100vh;
     overflow: hidden;
     background: var(--t-background);
-    background-image: url(../images/media/jhajjar.webp) !important;
+    /* background-image: url(../images/media/jhajjar.webp) !important; */
+    background-image: linear-gradient(90deg,rgba(0, 75, 65, 0.95) 0%,rgba(0, 85, 72, 0.85) 25%,rgba(0, 85, 72, 0.65) 55%,transparent 71%) ,url(../images/media/jhajjar.webp) !important;
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;

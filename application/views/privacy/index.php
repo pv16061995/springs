@@ -114,14 +114,14 @@
                         <section class="section ui-light privacy-policy px-layout" data-scroll-section data-themed-class="ui-light">
                             <div class="pt-3 mb-2">
                                 <h1 class="h0 leading-trim">
-                                <span class="is-hidden--xs">
-                                    Privacy Policy
-                                </span>
-                                <span class="is-hidden--sm-up" aria-hidden="true">
-                                    Privacy<br>
-                                    Policy
-                                </span>
-                            </h1>
+                                    <span class="is-hidden--xs">
+                                        Privacy Policy
+                                    </span>
+                                    <span class="is-hidden--sm-up" aria-hidden="true">
+                                        Privacy<br>
+                                        Policy
+                                    </span>
+                                </h1>
                             </div>
                             <hr>
                             <div class="row">

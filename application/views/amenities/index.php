@@ -852,7 +852,7 @@
                                  inspiring space that brings entertainment and people together.
                               </p>
                            </div>
-                           <div class="mt-5">
+                           <!-- <div class="mt-5">
                               <div class="i-opening__list-item col col--md-2 pl-0.5">
                                  <picture class="is-invisible--js is-hidden--no-js img-full" data-plugin="appear "
                                     draggable="false">
@@ -979,7 +979,87 @@
                                     Botanical zones
                                  </div>
                               </div>
-                           </div>
+                           </div> -->
+                           <div class="mt-5">
+    <?php
+    $i = 0;
+    foreach ($interior_images as $image):
+        $i++;
+        if ($i > 3) {
+            break;
+        }
+    ?>
+
+        <div class="i-opening__list-item col col--md-2 pl-0.5"
+             data-content-animation-item="<?php echo $i; ?>"
+             aria-hidden="false">
+
+            <picture class="is-invisible--js is-hidden--no-js img-full"
+                     data-plugin="appear"
+                     draggable="false">
+
+                <source
+                    data-srcset="<?php echo $image['image']; ?>"
+                    srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22210%22%20height=%22257%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20210%20257%22%3E%3C/svg%3E"
+                    media="(min-width: 1920px) and (min-height: 700px)"
+                    width="210" height="257">
+
+                <source
+                    data-srcset="<?php echo $image['image']; ?>"
+                    srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22210%22%20height=%22257%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20210%20257%22%3E%3C/svg%3E"
+                    media="(min-width: 1440px) and (min-height: 700px)"
+                    width="210" height="257">
+
+                <source
+                    data-srcset="<?php echo $image['image']; ?>"
+                    srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22210%22%20height=%22257%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20210%20257%22%3E%3C/svg%3E"
+                    media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
+                    width="210" height="257">
+
+                <img
+                    data-src="<?php echo $image['image']; ?>"
+                    src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22210%22%20height=%22257%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20210%20257%22%3E%3C/svg%3E"
+                    alt="<?php echo htmlspecialchars($image['title'] ?? '', ENT_QUOTES, 'UTF-8'); ?>"
+                    width="210" height="257"
+                    draggable="false">
+
+            </picture>
+
+            <noscript>
+                <picture class="img-full" draggable="false">
+
+                    <source
+                        srcset="<?php echo $image['image']; ?>"
+                        media="(min-width: 1920px) and (min-height: 700px)"
+                        width="210" height="257">
+
+                    <source
+                        srcset="<?php echo $image['image']; ?>"
+                        media="(min-width: 1440px) and (min-height: 700px)"
+                        width="210" height="257">
+
+                    <source
+                        srcset="<?php echo $image['image']; ?>"
+                        media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
+                        width="210" height="257">
+
+                    <img
+                        src="<?php echo $image['image']; ?>"
+                        alt="<?php echo htmlspecialchars($image['title'] ?? '', ENT_QUOTES, 'UTF-8'); ?>"
+                        width="210" height="257"
+                        draggable="false">
+
+                </picture>
+            </noscript>
+
+            <div class="i-opening__list-item__text text-c2 leading-trim ml-0.5">
+                <?php //echo htmlspecialchars($image['title'] ?? '', ENT_QUOTES, 'UTF-8'); ?>
+            </div>
+
+        </div>
+
+    <?php endforeach; ?>
+</div>
                         </div>
                      </div>
                   </div>

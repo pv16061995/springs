@@ -135,12 +135,12 @@
                            <div class="text-t1 leading-trim ml-layout:lg i-video__text" data-reveal="text"
                               data-reveal-distance="0">
                               <p>
-                                 Green open spaces designed for morning walks, evening strolls and unhurried moments with nature.
+                                 Join a team that values fresh ideas, encourages growth and creates opportunities to build a meaningful career.
                               </p>
                            </div>
                            <div class="mr-4:lg i-video__title pl-layout pl-0:lg h0" data-reveal="text">
                               <h2 class="h0 leading-trim text-right:lg">
-                                 An evergrowing tide
+                                 An Ever-Growing Journey
                               </h2>
                            </div>
                         </div>

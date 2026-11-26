@@ -49,15 +49,15 @@
                                     <div class="col col--lg-6 col--md-6 col--12 project-hero-content pl-1">
                                         <div class="tag-container">
                                             <span class="tag-line"></span>
-                                            <span class="tag-text" style=" color: #161412;">WHY BHIWADI</span>
+                                            <span class="tag-text">WHY BHIWADI</span>
                                         </div>
-                                        <h1 class="h1  ml-1 leading-trim" style=" color: #161412; line-height: 1.4;" >
+                                        <h1 class="h1  ml-1 leading-trim" style="line-height: 1.4;" >
                                           Why Invest in
                                         </h1>
                                          
                                          <h1 class="h1 ml-1 leading-trim" data-reveal="text" style="color: #d7ab3e !important;"> Bhiwadi?</h1>
 
-                                        <p class="fs24 leading-trim  ml-1 pt-0.5 pb-0.5" style=" color: #161412;">
+                                        <p class="fs24 leading-trim  ml-1 pt-0.5 pb-0.5">
                                             The emerging investment destination of NCR, <br>where industrial growth meets affordable <br>real estate opportunities.
                                         </p>
                                       

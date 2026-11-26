@@ -13,8 +13,10 @@
     min-height: 100vh;
     overflow: hidden;
     background: var(--t-background);
-    background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), 
-    url(../images/investorguide.webp);
+    /* background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), 
+    url(../images/investorguide.webp); */
+    background-image: linear-gradient(90deg,rgba(0, 75, 65, 0.95) 0%,rgba(0, 85, 72, 0.85) 4%,rgba(0, 85, 72, 0.65) 21%,transparent 82%) ,    url(../images/investorguide.webp);
+
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;

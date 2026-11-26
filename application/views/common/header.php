@@ -15,7 +15,7 @@
    <div class="header__content px-layout">
       <div class="header__left header-animation-logo is-hidden--md-up" data-custom-scroll-theme-target="left">
          <a class="header__logo--mobile"  href="<?php echo base_url(); ?>" aria-label="Homepage">
-            <img class="icon icon-logo-mobile" src="<?php echo base_url(); ?>assets/images/logo.webp"  style="width: 90px; height: auto;"/>
+            <img class="icon icon-logo-mobile" src="<?php echo base_url(); ?>assets/images/footer_logo.png"  style="width: 90px; height: auto;"/>
          </a>
       </div>
       <div class="header__left header-animation-link is-hidden--sm-down"
@@ -58,18 +58,18 @@
             </span>
          </a> -->
          <a class="btn btn--text-small btn--link btn--clone is-hidden--no-hover"
-            href="<?php echo base_url('greenbhoomi'); ?>"
+            href="<?php echo base_url('projects'); ?>" target="_blank"
             data-plugin="button" data-button-clone-content="true">
             <span class="btn__content">
-               <span class="btn__text">Project</span>
+               <span class="btn__text">Projects</span>
             </span>
          </a>
 
          <a class="btn btn--text-small btn--link btn--clone is-hidden--hover"
-            href="<?php echo base_url('greenbhoomi'); ?>"
+            href="<?php echo base_url('projects'); ?>" target="_blank"
             data-plugin="button" data-button-clone-content="true">
             <span class="btn__content">
-               <span class="btn__text">Project</span>
+               <span class="btn__text">Projects</span>
             </span>
          </a>
       </div>
@@ -86,7 +86,7 @@
          </a>
       </div>
       <div class="header__right header-animation-link" data-custom-scroll-theme-target="right">
-         <a class="btn btn--text-small btn--link btn--clone is-hidden--md-up"  href="<?php echo base_url('greenbhoomi'); ?>"
+         <a class="btn btn--text-small btn--link btn--clone is-hidden--md-up" target="_blank"  href="<?php echo base_url('projects'); ?>"
             data-plugin=" button" data-button-clone-content="true">
             <span class="btn__content">
                <span class="btn__text  ">
@@ -94,7 +94,7 @@
                </span>
             </span>
          </a>
-         <div class="favourite-btn is-hidden--md-up">
+         <!-- <div class="favourite-btn is-hidden--md-up">
             <a class="btn btn btn--text-small btn--link btn--square btn--sm" href="#favorites-modal">
                <span class="btn__content">
                   <span class="btn__icon ">
@@ -108,7 +108,7 @@
             </a>
             <span class="favourite-btn__counter text-c2 is-hidden" data-plugin="favouriteCounter"
                data-favourite-counter-inactive-class="is-hidden"></span>
-         </div>
+         </div> -->
          <a class="btn btn--text-small btn--link is-hidden--md-up" href="#menu" aria-label="Menu">
             <span class="btn__content">
                <span class="btn__icon ">
@@ -128,7 +128,7 @@
                </span>
             </span>
          </a>
-         <div class="favourite-btn is-hidden--sm-down">
+         <!-- <div class="favourite-btn is-hidden--sm-down">
             <a class="btn btn--sm btn--text-small" href="#favorites-modal">
                <span class="btn__content">
                   <span class="btn__icon ">
@@ -142,7 +142,7 @@
             </a>
             <span class="favourite-btn__counter text-c2 is-hidden" data-plugin="favouriteCounter"
                data-favourite-counter-inactive-class="is-hidden"></span>
-         </div>
+         </div> -->
       </div>
    </div>
 </header>

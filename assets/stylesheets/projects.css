@@ -30,6 +30,16 @@
         background-position: center;
         background-repeat: no-repeat;
     }
+ .hero_section_bg_green_gold {
+        position: relative;
+        min-height: 100vh;
+        overflow: hidden;
+        background: var(--t-background);
+        background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url(../images/media/green_gold/hero_xxxl.webp);
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
 
 .project-green-bhoomi .project-eyebrow {
         margin-bottom: calc(var(--spacing) * .2);
@@ -112,7 +122,7 @@
     content: "";
     position: absolute;
     inset: calc(var(--scale-px) * 12);
-    border: 1px dashed var(--t-line);
+    /* border: 1px dashed var(--t-line); */
     pointer-events: none;
 }
 
@@ -268,7 +278,8 @@
 
 .project-green-bhoomi .project-speciality-icon {
     color: var(--t-primary);
-    font-size: calc(var(--scale-text-rem) * 1.6);
+    /* font-size: calc(var(--scale-text-rem) * 1.6); */
+    font-size: 5rem;text-align: center;padding-top: 20px;
 }
 
 .project-green-bhoomi .project-speciality-item h3 {
@@ -417,9 +428,9 @@
     color: var(--t-small);
 }
 
-.project-green-bhoomi .project-plot-image {
+/* .project-green-bhoomi .project-plot-image {
     min-height: calc(var(--scale-px) * 350);
-}
+} */
 
 .project-green-bhoomi .project-experience {
     padding-top: var(--spacing);

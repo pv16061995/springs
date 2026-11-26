@@ -42,7 +42,7 @@
     <div class="footer-brand">
       <div class="logo">
          <a href="#top" class="footer__logo " aria-label="Scroll to top of the page">
-            <img class="img-full " alt="" draggable="false" width="561" height="200" src="assets/images/footer_logo.png">
+            <img class="img-full " alt="" draggable="false" width="561" height="200" src="<?php echo base_url(); ?>assets/images/footer_logo.png">
          </a>
       </div>
       <p class="brand-description" style="text-align: left !important;">BST Developers India Pvt. Ltd. envisions revolutionizing Indian real estate by combining international lifestyles, traditional values, and innovative technology to empower modern India.</p>
@@ -53,10 +53,10 @@
     <div class="footer-col">
       <h3>Company</h3>
       <ul>
-        <li><a href="#">About Us</a></li>
-         <li><a href="#">Terms & Conditions</a></li>
-         <li><a href="#">Privacy Policy</a></li>
-         <li><a href="#">Disclaimer</a></li>
+        <li><a href="<?php echo base_url('about');?>">About Us</a></li>
+         <li><a href="<?php echo base_url('terms_conditions');?>">Terms & Conditions</a></li>
+         <li><a href="<?php echo base_url('privacy');?>">Privacy Policy</a></li>
+         <li><a href="<?php echo base_url('disclaimer');?>">Disclaimer</a></li>
          <!-- <li><a href="#">GOLDEN CLUB</a></li> -->
       </ul>
     </div>
@@ -65,9 +65,9 @@
     <div class="footer-col">
       <h3>Get help</h3>
       <ul>
-         <li><a href="#">FAQ</a></li>
-         <li><a href="#">Download Brochures</a></li>
-         <li><a href="#">Contact Us</a></li>
+         <li><a href="<?php echo base_url('faq');?>">FAQ</a></li>
+         <li><a href="http://localhost/springs/assets/uploads/brochure.pdf" target="_blank">Download Brochures</a></li>
+         <li><a href="#callback-modal" data-plugin="button" data-button-clone-content="true">Contact Us</a></li>
       </ul>
     </div>
 
@@ -75,9 +75,9 @@
     <div class="footer-col">
       <h3>Media</h3>
       <ul>
-        <li><a href="#">Awards</a></li>
-        <li><a href="#">Podcasts & Videos</a></li>
-        <li><a href="#">News Coverage</a></li>
+        <li><a href="<?php echo base_url('gallery');?>">Gallery</a></li>
+        <li><a href="<?php echo base_url('news');?>">Podcasts & Videos</a></li>
+        <li><a href="<?php echo base_url('news');?>">News Coverage</a></li>
       </ul>
     </div>
 
@@ -85,9 +85,9 @@
     <div class="footer-col">
       <h3>Quick Links</h3>
       <ul>
-         <li><a href="#">Become a CP</a></li>
-         <li><a href="#">Book a Plot</a></li>
-         <li><a href="#">Chat With Us</a></li>
+         <li><a href="<?php echo base_url('channelpartner'); ?>">Become a CP</a></li>
+         <li><a href="#callback-modal" data-callback-tab="call" class="call js-open-call-tab" data-plugin=" button" data-button-clone-content="true">Book a Plot</a></li>
+         <li><a href="https://wa.me/1234567890" target="_blank">Chat With Us</a></li>
       </ul>
       <h3>Follow Us</h3>
       <!-- <ul>
@@ -96,8 +96,8 @@
          <li><a href="#">Instagram</a></li>
       </ul> -->
       
-         <div class=""  style="float: right; display:flex">
-            <a class="social-links text-c2-small leading-trim row row--middle-xs text-color-small text-right" target="_blank" href="https://www.facebook.com/bstdevelopers/?locale=hi_IN">
+         <div style="display:flex">
+            <a style="gap:0px !important;" class="social-links text-c2-small leading-trim row row--middle-xs text-color-small text-right" target="_blank" href="https://www.facebook.com/bstdevelopers/?locale=hi_IN">
                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
                   <path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073c0 6.019 4.388 11.003 10.125 11.854v-8.385H7.078v-3.469h3.047V9.429c0-3.024 1.792-4.697 4.533-4.697 1.312 0 2.686.236 2.686.236v2.973h-1.513c-1.491 0-1.956.931-1.956 1.887v2.265h3.328l-.532 3.469h-2.796v8.385C19.612 23.076 24 18.092 24 12.073Z"/>
                </svg>
@@ -109,8 +109,7 @@
                   <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none"/>
                </svg>
             </a>
-            <a class="social-links text-c2-small leading-trim row row--middle-xs text-color-small text-right" target="_blank" href="https://www.linkedin.com/company/bst-developers-india-pvt-ltd/home/">
-               
+            <a style="gap:0px !important;" class="social-links text-c2-small leading-trim row row--middle-xs text-color-small text-right" target="_blank" href="https://www.linkedin.com/company/bst-developers-india-pvt-ltd/home/">
                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
                   <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.35V9h3.414v1.561h.049c.476-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286ZM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124ZM3.56 9h3.558v11.452H3.56V9ZM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003Z"/>
                </svg>
@@ -125,8 +124,8 @@
                   <span class="btn__icon ">
                      <svg class="icon icon-arrow-top" width="14" height="16" aria-hidden="true"
                         viewBox="0 0 14 16" style="--icon-width: 14; --icon-height: 16;">
-                        <use href="assets/images/icons.svg#arrow-top"
-                           xlink:href="assets/images/icons.svg#arrow-top"></use>
+                        <use href="<?php echo base_url(); ?>assets/images/icons.svg#arrow-top"
+                           xlink:href="<?php echo base_url(); ?>assets/images/icons.svg#arrow-top"></use>
                      </svg>
                   </span>
                </span>
@@ -144,7 +143,7 @@
                is prohibited without&nbsp;the&nbsp;prior written consent of&nbsp;the&nbsp;rights holder.
                <br>
                <br>
-               &copy; <?php echo date('Y'); ?> All rights reserved.1
+               &copy; <?php echo date('Y'); ?> All rights reserved.
             </p>
         <a class="text-c2-small leading-trim text-color-small" href="<?php echo base_url('privacy'); ?>" target="_blank" style="float: right;">legal information</a>
             <br>

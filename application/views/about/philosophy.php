@@ -3,7 +3,6 @@
         <div class="a-mouse-slider__inner pb-0.5 pb-1:xxl">
             <h2 class="pt-2  pb-0.5 px-layout h2 leading-trim text-center"> Philosophy Of BST </h2>
             <div class="pt-0.2 mb-1">
-                
                 <div class="a-mouse-slider__titles content-animation mx-auto h2 text-center">
                     <?php $i = 0;
                     foreach ($philosophies as $philosophy): 
@@ -151,8 +150,8 @@
     <div class="sticky__layer sticky__layer--sticky" data-scroll data-scroll-sticky data-plugin="mobileScrollable contentAnimation" data-mobile-scrollable-initial-index="1" data-content-animation-animations='{ "changeShow": {"name": "text"}, "changeHide": {"name": "fadeOut", "duration": "fast"} }' data-content-animation-plugins="controller events height" data-content-animation-fixed-height="true" data-content-animation-enable-mq="sm-down" data-themed-class="ui-light">
         <div class="a-mouse-slider__inner pb-1">
             <h2 class="pt-6 pb-layout px-layout h2 leading-trim text-center">
-            Philosophy Of BST
-        </h2>
+                Philosophy Of BST
+            </h2>
             <div class="mb-2 pt-0.2 px-layout">
                 <div class="a-mouse-slider__titles content-animation mx-auto  text-center">
                      <?php $i = 0;

@@ -595,7 +595,7 @@
                                 </span>
                             </span>
                         </a> -->
-                        <a href="<?php echo base_url('detail'); ?>" class="btn btn--secondary  golden mobbtngolden" 
+                        <a href="javascript:void(0);" class="btn btn--secondary  golden mobbtngolden" 
                             style="border:none !important;display: inline-flex; align-items: center; justify-content: center; color: #2a2f31 !important;">
                             View Details            
                         </a>
@@ -633,7 +633,7 @@
                                 </span>
                             </span>
                         </a> -->
-                        <a href="<?php echo base_url('detail'); ?>" class="btn btn--secondary  golden mobbtngolden" 
+                        <a href="<?php echo base_url('greenbhoomi'); ?>" class="btn btn--secondary  golden mobbtngolden" 
                             style="border:none !important;display: inline-flex; align-items: center; justify-content: center; color: #2a2f31 !important;">
                             View Details            
                         </a>
@@ -670,7 +670,7 @@
                                 </span>
                             </span>
                         </a> -->
-                        <a href="<?php echo base_url('detail'); ?>" class="btn btn--secondary  golden mobbtngolden" 
+                        <a href="<?php echo base_url('greengold'); ?>" class="btn btn--secondary  golden mobbtngolden" 
                             style="border:none !important;display: inline-flex; align-items: center; justify-content: center; color: #2a2f31 !important;">
                             View Details            
                         </a>
@@ -708,7 +708,7 @@
                                 </span>
                             </span>
                         </a> -->
-                        <a href="<?php echo base_url('detail'); ?>" class="btn btn--secondary  golden mobbtngolden" 
+                        <a href="javascript:void(0);" class="btn btn--secondary  golden mobbtngolden" 
                             style="border:none !important;display: inline-flex; align-items: center; justify-content: center; color: #2a2f31 !important;">
                             View Details            
                         </a>
@@ -746,7 +746,7 @@
                                 </span>
                             </span>
                         </a> -->
-                        <a href="<?php echo base_url('detail'); ?>" class="btn btn--secondary  golden mobbtngolden" 
+                        <a href="javascript:void(0);" class="btn btn--secondary  golden mobbtngolden" 
                             style="border:none !important;display: inline-flex; align-items: center; justify-content: center; color: #2a2f31 !important;">
                             View Details            
                         </a>
@@ -784,7 +784,7 @@
                                 </span>
                             </span>
                         </a> -->
-                        <a href="<?php echo base_url('detail'); ?>" class="btn btn--secondary  golden mobbtngolden" 
+                        <a href="javascript:void(0);" class="btn btn--secondary  golden mobbtngolden" 
                             style="border:none !important;display: inline-flex; align-items: center; justify-content: center; color: #2a2f31 !important;">
                             View Details            
                         </a>
@@ -822,14 +822,14 @@
                                 </span>
                             </span>
                         </a> -->
-                        <a href="<?php echo base_url('detail'); ?>" class="btn btn--secondary  golden mobbtngolden" 
+                        <a href="javascript:void(0);" class="btn btn--secondary  golden mobbtngolden" 
                             style="border:none !important;display: inline-flex; align-items: center; justify-content: center; color: #2a2f31 !important;">
                             View Details            
                         </a>
                     </p>
                 </div>
                 </div>
-                <div class="group group--small">
+                <div class="group group--small" style="margin-top: 10%;">
                 <a class="btn btn--outline btn--sm btn--square js-content-animation-prev"
                     tabindex="0" role="button">
                     <span class="btn__content">

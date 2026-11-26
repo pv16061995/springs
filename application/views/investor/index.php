@@ -5,7 +5,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>BST Developers | Project Details</title>
+    <title>BST Developers | Leading Real Estate Investment and Development Solutions</title>
     <!-- <link rel="preconnect" href="https://storage.googleapis.com/" crossorigin> -->
     <style>
         .js.not-ready,
@@ -27,6 +27,8 @@
     <link rel="stylesheet" href="assets/stylesheets/jsSlider.css">
     <link rel="stylesheet" href="assets/stylesheets/theme.css">
     <link rel="stylesheet" href="assets/stylesheets/projects.css">
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <?php $this->load->view('common/meta'); ?>
     <script>
         document.documentElement.classList.remove('no-js');
@@ -87,7 +89,7 @@
                                                 style="border:none !important;display: inline-flex; align-items: center; justify-content: center; color: #2a2f31 !important;">
                                                 Download Brochure   <span class="blogs-view-arrow">&#8594;</span>         
                                             </a>
-                                            <a href="#" class="btn btn--secondary btn--clone btn--text-small is-hidden--sm-down btn--cloned" data-plugin=" button" data-button-clone-content="true">
+                                            <a href="#callback-modal" data-callback-tab="call" class="btn btn--secondary btn--clone btn--text-small is-hidden--sm-down btn--cloned  call js-open-call-tab" data-plugin=" button" data-button-clone-content="true">
                                                 <span class="btn__content">
                                                     <span class="btn__text btn__text--clone">
                                                         SCHEDULE A SITE VISIT
@@ -148,7 +150,7 @@
                             <div class="project-360">
                                 <div class="row row--middle-lg">
                                     <div class="col col--lg-6 col--md-6 col--12 project-about-content pl-1">
-                                        <h2 class="h2 leading-trim">
+                                        <h2 class="h2 leading-trim"  style="color: #d7ab3e;">
                                             360° About Green Bhoomi
                                         </h2>
                                         <div class="project-divider"></div>
@@ -166,20 +168,28 @@
                                         <div class="project-feature-panel">
                                             <div class="row">
                                                 <div class="col col--4 project-feature-item">
-                                                    <div class="project-feature-icon">◎</div>
-                                                    <h4>Ideally<br>Located</h4>
+                                                    <div class="project-feature-icon">
+                                                        <i class="fa-solid fa-location-dot" style="font-size: 5rem;"></i>
+                                                    </div>
+                                                    <h4 style="color: #dfd2b6;">Ideally<br>Located</h4>
                                                 </div>
+
                                                 <div class="col col--4 project-feature-item">
-                                                    <div class="project-feature-icon">⌂</div>
-                                                    <h4>Well-Planned<br>Plots</h4>
+                                                    <div class="project-feature-icon">
+                                                        <i class="fa-solid fa-ruler-combined" style="font-size: 5rem;"></i>
+                                                    </div>
+                                                    <h4 style="color: #dfd2b6;">Well-Planned<br>Plots</h4>
                                                 </div>
+
                                                 <div class="col col--4 project-feature-item">
-                                                    <div class="project-feature-icon">♧</div>
-                                                    <h4>Green<br>Open Spaces</h4>
+                                                    <div class="project-feature-icon">
+                                                        <i class="fa-solid fa-tree" style="font-size: 5rem;"></i>
+                                                    </div>
+                                                    <h4 style="color: #dfd2b6;">Green<br>Open Spaces</h4>
                                                 </div>
                                             </div>
                                             <div class="project-feature-separator"></div>
-                                            <p>
+                                            <p  style="color: #dfd2b6;">
                                                 Designed for a better tomorrow.
                                             </p>
                                         </div>
@@ -189,14 +199,17 @@
 
                             <div class="project-speciality pl-1 pr-1">
                                 <div class="project-intro">
-                                    <h2 class="h2 leading-trim">Why Green Bhoomi?</h2>
+                                    <h2 class="h2 leading-trim" style="color: #d7ab3e;">Why Green Bhoomi?</h2>
                                     <p>
                                         More Than Just a Plot. A Better Way of Living.
                                     </p>
                                 </div>
                                 <div class="project-speciality-grid">
+
                                     <div class="project-speciality-item">
-                                        <div class="project-speciality-icon">◎</div>
+                                        <div class="project-speciality-icon">
+                                            <i class="fas fa-map-marker-alt"></i>
+                                        </div>
                                         <div>
                                             <h3>Strategic Location</h3>
                                             <p>
@@ -205,8 +218,11 @@
                                             </p>
                                         </div>
                                     </div>
+
                                     <div class="project-speciality-item">
-                                        <div class="project-speciality-icon">⌂</div>
+                                        <div class="project-speciality-icon">
+                                            <i class="fas fa-ruler-combined"></i>
+                                        </div>
                                         <div>
                                             <h3>Thoughtfully Sized Plots</h3>
                                             <p>
@@ -214,8 +230,11 @@
                                             </p>
                                         </div>
                                     </div>
+
                                     <div class="project-speciality-item">
-                                        <div class="project-speciality-icon">♧</div>
+                                        <div class="project-speciality-icon">
+                                            <i class="fas fa-users"></i>
+                                        </div>
                                         <div>
                                             <h3>A Community, Not Just an Address</h3>
                                             <p>
@@ -224,8 +243,11 @@
                                             </p>
                                         </div>
                                     </div>
+
                                     <div class="project-speciality-item">
-                                        <div class="project-speciality-icon">⌁</div>
+                                        <div class="project-speciality-icon">
+                                            <i class="fas fa-road"></i>
+                                        </div>
                                         <div>
                                             <h3>75-Metre Road Advantage</h3>
                                             <p>
@@ -234,8 +256,11 @@
                                             </p>
                                         </div>
                                     </div>
+
                                     <div class="project-speciality-item">
-                                        <div class="project-speciality-icon">♧</div>
+                                        <div class="project-speciality-icon">
+                                            <i class="fas fa-tree"></i>
+                                        </div>
                                         <div>
                                             <h3>Green & Open Spaces</h3>
                                             <p>
@@ -244,8 +269,11 @@
                                             </p>
                                         </div>
                                     </div>
+
                                     <div class="project-speciality-item">
-                                        <div class="project-speciality-icon">◇</div>
+                                        <div class="project-speciality-icon">
+                                            <i class="fas fa-spa"></i>
+                                        </div>
                                         <div>
                                             <h3>Lifestyle-Focused Amenities</h3>
                                             <p>
@@ -254,12 +282,13 @@
                                             </p>
                                         </div>
                                     </div>
+
                                 </div>
                             </div>
 
                             <div class="project-amenity">
                                 <div class="project-intro">
-                                    <h2 class="h2 leading-trim">
+                                    <h2 class="h2 leading-trim"  style="color: #d7ab3e;">
                                         Amenities
                                     </h2>
                                     <p>
@@ -485,57 +514,67 @@
                                     </div>
                                 </div>
                             </div>
+                            <style>
+                                .project-gallery-large, 
+                                .project-gallery-small {
+                                    overflow: hidden;
+                                    height: 150px; /* Adjust this height based on your design requirement */
+                                }
 
+                                .project-gallery-large img, 
+                                .project-gallery-small img {
+                                    display: block;
+                                    width: 100%;
+                                    height: 100%;
+                                    object-fit: cover;
+                                }
+                            </style>
                             <div class="project-experience">
                                 <div class="row g-3 pl-1 pr-1">
                                     <div class="col col--lg-3 col--md-6 col--12">
                                         <div class="project-experience-intro">
-                                            <h2>Experience<br>Green Bhoomi</h2>
+                                            <h2>Experience<br>Green Gold</h2>
                                             <p> A Lifestyle Surrounded by Greenery </p>
-                                            <!-- <a href="#" class="btn btn--primary btn--clone btn--text-small is-hidden--sm-down btn--cloned" data-plugin=" button" data-button-clone-content="true">
-                                                <span class="btn__content">
-                                                    <span class="btn__text btn__text--clone">
-                                                        VIEW GALLERY
-                                                        <svg class="icon icon-arrow-right" width="14" height="16" aria-hidden="true"
-                                                            viewBox="0 0 14 16" style="--icon-width: 14; --icon-height: 16;">
-                                                            <use href="assets/images/icons.svg#arrow-right"
-                                                                xlink:href="assets/images/icons.svg#arrow-right"></use>
-                                                        </svg>
-                                                    </span>
-                                                </span>
-                                            </a> -->
-                                            <a href="<?php echo base_url('gallery'); ?>" class="btn btn--secondary  golden mobbtngolden" 
+                                            <a href="<?php echo base_url('gallery'); ?>" class="btn btn--secondary golden mobbtngolden" 
                                                 style="border:none !important;display: inline-flex; align-items: center; justify-content: center; color: #2a2f31 !important;">
                                                 VIEW GALLERY   <span class="blogs-view-arrow">&#8594;</span>         
                                             </a>
                                         </div>
                                     </div>
+                                    
+                                    <!-- Large Gallery Image (col--lg-3) -->
                                     <div class="col col--lg-3 col--md-6 col--12">
                                         <div class="project-media project-gallery-large">
-                                            <span>GALLERY IMAGE 01</span>
+                                            <img src="<?php echo base_url('assets/images/media/green_bhomi/gallery_1.webp'); ?>" alt="Gallery Image 01" style="width: 100%; height: 100%; object-fit: cover;">
                                         </div>
                                     </div>
+                                    
+                                    <!-- Small Gallery Image 1 (col--lg-2) -->
                                     <div class="col col--lg-2 col--md-4 col--12">
                                         <div class="project-media project-gallery-small">
-                                            <span>GALLERY IMAGE 02</span>
+                                            <img src="<?php echo base_url('assets/images/media/green_bhomi/gallery_2.webp'); ?>" alt="Gallery Image 02" style="width: 100%; height: 100%; object-fit: cover;">
                                         </div>
                                     </div>
+                                    
+                                    <!-- Small Gallery Image 2 (col--lg-2) -->
                                     <div class="col col--lg-2 col--md-4 col--12">
                                         <div class="project-media project-gallery-small">
-                                            <span>GALLERY IMAGE 03</span>
+                                            <img src="<?php echo base_url('assets/images/media/green_bhomi/gallery_3.webp'); ?>" alt="Gallery Image 03" style="width: 100%; height: 100%; object-fit: cover;">
                                         </div>
                                     </div>
+                                    
+                                    <!-- Small Gallery Image 3 (col--lg-2) -->
                                     <div class="col col--lg-2 col--md-4 col--12">
                                         <div class="project-media project-gallery-small">
-                                            <span>GALLERY IMAGE 04</span>
+                                            <img src="<?php echo base_url('assets/images/media/green_bhomi/gallery_4.webp'); ?>" alt="Gallery Image 04" style="width: 100%; height: 100%; object-fit: cover;">
                                         </div>
                                     </div>
                                 </div>
                             </div>
-
+                            
                             <div class="project-cta">
                                 <div class="px-layout">
-                                    <h2 class="h2 leading-trim">
+                                    <h2 class="h2 leading-trim"  style="color: #d7ab3e;">
                                         Your Plot. Your Plans. Your Future.
                                     </h2>
                                     <p>
@@ -558,7 +597,7 @@
                                             style="border:none !important;display: inline-flex; align-items: center; justify-content: center; color: #2a2f31 !important;">
                                             Download Brochure   <span class="blogs-view-arrow">&#8594;</span>         
                                         </a>
-                                        <a href="#" class="btn btn--secondary btn--clone btn--text-small is-hidden--sm-down btn--cloned" data-plugin=" button" data-button-clone-content="true">
+                                        <a href="#callback-modal" data-callback-tab="call" class="btn btn--secondary btn--clone btn--text-small is-hidden--sm-down btn--cloned  call js-open-call-tab" data-plugin=" button" data-button-clone-content="true">
                                             <span class="btn__content">
                                                 <span class="btn__text btn__text--clone">
                                                     SCHEDULE A SITE VISIT
