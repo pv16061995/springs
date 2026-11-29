@@ -51,13 +51,13 @@
 
             <div class="sales-enquiry">
                 <h2>Sales Enquiries</h2>
-                <h4>GURUGRAM</h4>
+                <h2>GURUGRAM</h2>
                 <a href="tel:8929303303">
-                    <span class="contact-icon">☎</span>
-                    +91 89293 03303
+                    <span class="contact-icon"><i class="fa fa-phone" aria-hidden="true"></i></span>
+                    +91 89 293 03 303
                 </a>
                 <a href="mailto:info@bstdevelopers.com">
-                    <span class="contact-icon">✉</span>
+                    <span class="contact-icon"><i class="fa fa-envelope" aria-hidden="true"></i></span>
                     info@bstdevelopers.com
                 </a>
             </div>
@@ -268,7 +268,6 @@
 
 .contact-details {
     margin-top: 25px;
-
     display: flex;
     flex-direction: column;
     gap: 10px;
@@ -278,9 +277,7 @@
 .sales-enquiry a {
     color: #eeeeee;
     text-decoration: none;
-
     font-size: 15px;
-
     transition: 0.3s ease;
 }
 
@@ -320,6 +317,10 @@
 .sales-enquiry a {
     display: block;
     margin-bottom: 12px;
+    line-height: 1.65;
+    margin: 0;
+    font-size: 20px;
+    color: #eeee;
 }
 
 

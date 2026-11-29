@@ -39,9 +39,8 @@
          <div class="page-content js-page-content">
             <main id="top">
                <section class="section ui-dark-background" data-scroll-section data-plugin="reveal">
-                  <div
-                     class="ui-dark ui-light-background i-intro sticky sticky--full-height sticky--under-next sticky--under-next:lg-up"
-                     id="i-intro"
+                 <?php if(!empty($intro)): ?>
+                  <div class="ui-dark ui-light-background i-intro sticky sticky--full-height sticky--under-next sticky--under-next:lg-up" id="i-intro"
                      data-scroll-snap-point='[{ "viewport": 0, "element": 0}, { "viewport": 0, "element": 33}]'>
                      <div class="is-hidden--sm-down" data-themed-class="ui-dark"></div>
                      <div class="sticky__layer sticky__layer--sticky sticky--full-height" data-scroll data-scroll-sticky
@@ -56,14 +55,14 @@
                                  data-parallax-0-0="{&quot;transform&quot;: &quot;translateX(0%) scale(1.2)&quot;}"
                                  data-parallax--200-0="{&quot;transform&quot;: &quot;translateX(-36%) scale(1.0)&quot;}"
                                  data-plugin=" parallax" draggable="false">
-                                 <source srcset="assets/images/media/infrastructure/1.intro/background-md@xxxl.webp"
+                                 <source srcset="<?php echo base_url($intro['image_xxxl']); ?>"
                                     media="(min-width: 1920px) and (min-height: 700px)" width="1440" height="900">
-                                 <source srcset="assets/images/media/infrastructure/1.intro/background-md@xxl.webp"
+                                 <source srcset="<?php echo base_url($intro['image_xxl']); ?>"
                                     media="(min-width: 1440px) and (min-height: 700px)" width="1440" height="900">
-                                 <source srcset="assets/images/media/infrastructure/1.intro/background-md@md.webp"
+                                 <source srcset="<?php echo base_url($intro['image_md']); ?>"
                                     media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
                                     width="1440" height="900">
-                                 <img src="assets/images/media/infrastructure/1.intro/background-xs%40xs.webp" alt=""
+                                 <img src="<?php echo base_url($intro['image_xs']); ?>" alt=""
                                     width="720" height="840" decoding="async" fetchpriority="high"
                                     data-reveal="image-zoom" draggable="false">
                               </picture>
@@ -73,7 +72,7 @@
                            </div>
                            <div class="i-intro__caption overlayshadow p-relative px-layout py-layout">
                               <h1 class="h1-sm leading-trim goldenColor mt-0.5 mt-0:lg is-hidden--md-down" data-reveal="text" style="color: #dfa015 !important;">
-                                 Amenities
+                                 <?php echo !empty($intro['title']) ? $intro['title'] : ''; ?>
                               </h1>
                               <div class="h0 leading-trim mt-0.5 mt-0:lg is-hidden--lg-up pr-2">
                                  <picture class="is-invisible--js is-hidden--no-js img-full" data-plugin="appear "
@@ -91,7 +90,7 @@
                               </div>
                               <div class="a-intro__subtitle mt-1  pr-6">
                                   <p class="text-a1 leading-trim" data-reveal="title" data-reveal-distance="100px" style="font-size: 24px; ">
-                                    Designed for Life Beyond Four Walls
+                                     <?php echo htmlspecialchars($intro['sub_title'] ?? '', ENT_QUOTES, 'UTF-8'); ?>
                                  </p>
                               </div>
                              
@@ -118,10 +117,7 @@
                            <!-- <h3 class="h3 leading-trim mb-1">
                               Luxury Clubhouse
                            </h3> -->
-                           <p class="text-t1 leading-trim" style="margin-bottom:35%">
-                              A thoughtfully planned community where every amenity creates more opportunities to <b> move, connect, relax and grow.</b></br></br>
-                              From peaceful green spaces to active recreational zones, BST brings everyday experiences closer to home—creating a neighbourhood designed for people of every age.
-                           </p>
+                           <p class="text-t1 leading-trim" style="margin-bottom:35%"> <?php echo htmlspecialchars($intro['description'] ?? '', ENT_QUOTES, 'UTF-8'); ?></p>
                         </div>
                      </div>
                      <div style="position: absolute; top: 100svh;" id="i-next"></div>
@@ -138,6 +134,7 @@
                         </p>
                      </div>
                   </div>
+                  <?php endif; ?>
                   <div
                      class=" ui-dark ui-background i-video sticky sticky--full-height sticky--under-previous sticky--under-previous:lg-up sticky--under-next"
                      id="i-video"
@@ -852,214 +849,64 @@
                                  inspiring space that brings entertainment and people together.
                               </p>
                            </div>
-                           <!-- <div class="mt-5">
-                              <div class="i-opening__list-item col col--md-2 pl-0.5">
-                                 <picture class="is-invisible--js is-hidden--no-js img-full" data-plugin="appear "
-                                    draggable="false">
-                                    <source
-                                       data-srcset="media/cache/infrastructure_opening_slider_img_xxxl/assets/images/media/infrastructure/4.opening/image-1%40xxxl.webp"
-                                       srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22210%22%20height=%22257%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20210%20257%22%3E%3C/svg%3E"
-                                       media="(min-width: 1920px) and (min-height: 700px)" width="210" height="257">
-                                    <source
-                                       data-srcset="media/cache/infrastructure_opening_slider_img_xxl/assets/images/media/infrastructure/4.opening/image-1%40xxxl.webp"
-                                       srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22210%22%20height=%22257%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20210%20257%22%3E%3C/svg%3E"
-                                       media="(min-width: 1440px) and (min-height: 700px)" width="210" height="257">
-                                    <source
-                                       data-srcset="media/cache/infrastructure_opening_slider_img_md/assets/images/media/infrastructure/4.opening/image-1%40xxxl.webp"
-                                       srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22210%22%20height=%22257%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20210%20257%22%3E%3C/svg%3E"
-                                       media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                       width="210" height="257">
-                                    <img
-                                       data-src="media/cache/infrastructure_opening_slider_img_xs/assets/images/media/infrastructure/4.opening/image-1%40xxxl.webp"
-                                       src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22210%22%20height=%22257%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20210%20257%22%3E%3C/svg%3E"
-                                       alt="" width="210" height="257" draggable="false">
-                                 </picture>
-                                 <noscript>
-                                    <picture class=" img-full" draggable="false">
-                                       <source
-                                          srcset="media/cache/infrastructure_opening_slider_img_xxxl/assets/images/media/infrastructure/4.opening/image-1%40xxxl.webp"
-                                          media="(min-width: 1920px) and (min-height: 700px)" width="210" height="257">
-                                       <source
-                                          srcset="media/cache/infrastructure_opening_slider_img_xxl/assets/images/media/infrastructure/4.opening/image-1%40xxxl.webp"
-                                          media="(min-width: 1440px) and (min-height: 700px)" width="210" height="257">
-                                       <source
-                                          srcset="media/cache/infrastructure_opening_slider_img_md/assets/images/media/infrastructure/4.opening/image-1%40xxxl.webp"
-                                          media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                          width="210" height="257">
-                                       <img
-                                          src="media/cache/infrastructure_opening_slider_img_xs/assets/images/media/infrastructure/4.opening/image-1%40xxxl.webp"
-                                          alt="" width="210" height="257" draggable="false">
-                                    </picture>
-                                 </noscript>
-                                 <div class="i-opening__list-item__text text-c2 leading-trim ml-0.5">
-                                    Luscious trees
-                                 </div>
-                              </div>
-                              <div class="i-opening__list-item col col--md-2 pl-0.5">
-                                 <picture class="is-invisible--js is-hidden--no-js img-full" data-plugin="appear "
-                                    draggable="false">
-                                    <source
-                                       data-srcset="media/cache/infrastructure_opening_slider_img_xxxl/assets/images/media/infrastructure/4.opening/image-2%40xxxl.webp"
-                                       srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22210%22%20height=%22257%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20210%20257%22%3E%3C/svg%3E"
-                                       media="(min-width: 1920px) and (min-height: 700px)" width="210" height="257">
-                                    <source
-                                       data-srcset="media/cache/infrastructure_opening_slider_img_xxl/assets/images/media/infrastructure/4.opening/image-2%40xxxl.webp"
-                                       srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22210%22%20height=%22257%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20210%20257%22%3E%3C/svg%3E"
-                                       media="(min-width: 1440px) and (min-height: 700px)" width="210" height="257">
-                                    <source
-                                       data-srcset="media/cache/infrastructure_opening_slider_img_md/assets/images/media/infrastructure/4.opening/image-2%40xxxl.webp"
-                                       srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22210%22%20height=%22257%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20210%20257%22%3E%3C/svg%3E"
-                                       media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                       width="210" height="257">
-                                    <img
-                                       data-src="media/cache/infrastructure_opening_slider_img_xs/assets/images/media/infrastructure/4.opening/image-2%40xxxl.webp"
-                                       src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22210%22%20height=%22257%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20210%20257%22%3E%3C/svg%3E"
-                                       alt="" width="210" height="257" draggable="false">
-                                 </picture>
-                                 <noscript>
-                                    <picture class=" img-full" draggable="false">
-                                       <source
-                                          srcset="media/cache/infrastructure_opening_slider_img_xxxl/assets/images/media/infrastructure/4.opening/image-2%40xxxl.webp"
-                                          media="(min-width: 1920px) and (min-height: 700px)" width="210" height="257">
-                                       <source
-                                          srcset="media/cache/infrastructure_opening_slider_img_xxl/assets/images/media/infrastructure/4.opening/image-2%40xxxl.webp"
-                                          media="(min-width: 1440px) and (min-height: 700px)" width="210" height="257">
-                                       <source
-                                          srcset="media/cache/infrastructure_opening_slider_img_md/assets/images/media/infrastructure/4.opening/image-2%40xxxl.webp"
-                                          media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                          width="210" height="257">
-                                       <img
-                                          src="media/cache/infrastructure_opening_slider_img_xs/assets/images/media/infrastructure/4.opening/image-2%40xxxl.webp"
-                                          alt="" width="210" height="257" draggable="false">
-                                    </picture>
-                                 </noscript>
-                                 <div class="i-opening__list-item__text text-c2 leading-trim ml-0.5">
-                                    Decorative flowerbeds
-                                 </div>
-                              </div>
-                              <div class="i-opening__list-item col col--md-2 pl-0.5">
-                                 <picture class="is-invisible--js is-hidden--no-js img-full" data-plugin="appear "
-                                    draggable="false">
-                                    <source
-                                       data-srcset="media/cache/infrastructure_opening_slider_img_xxxl/assets/images/media/infrastructure/4.opening/image-3%40xxxl.webp"
-                                       srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22210%22%20height=%22257%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20210%20257%22%3E%3C/svg%3E"
-                                       media="(min-width: 1920px) and (min-height: 700px)" width="210" height="257">
-                                    <source
-                                       data-srcset="media/cache/infrastructure_opening_slider_img_xxl/assets/images/media/infrastructure/4.opening/image-3%40xxxl.webp"
-                                       srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22210%22%20height=%22257%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20210%20257%22%3E%3C/svg%3E"
-                                       media="(min-width: 1440px) and (min-height: 700px)" width="210" height="257">
-                                    <source
-                                       data-srcset="media/cache/infrastructure_opening_slider_img_md/assets/images/media/infrastructure/4.opening/image-3%40xxxl.webp"
-                                       srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22210%22%20height=%22257%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20210%20257%22%3E%3C/svg%3E"
-                                       media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                       width="210" height="257">
-                                    <img
-                                       data-src="media/cache/infrastructure_opening_slider_img_xs/assets/images/media/infrastructure/4.opening/image-3%40xxxl.webp"
-                                       src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22210%22%20height=%22257%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20210%20257%22%3E%3C/svg%3E"
-                                       alt="" width="210" height="257" draggable="false">
-                                 </picture>
-                                 <noscript>
-                                    <picture class=" img-full" draggable="false">
-                                       <source
-                                          srcset="media/cache/infrastructure_opening_slider_img_xxxl/assets/images/media/infrastructure/4.opening/image-3%40xxxl.webp"
-                                          media="(min-width: 1920px) and (min-height: 700px)" width="210" height="257">
-                                       <source
-                                          srcset="media/cache/infrastructure_opening_slider_img_xxl/assets/images/media/infrastructure/4.opening/image-3%40xxxl.webp"
-                                          media="(min-width: 1440px) and (min-height: 700px)" width="210" height="257">
-                                       <source
-                                          srcset="media/cache/infrastructure_opening_slider_img_md/assets/images/media/infrastructure/4.opening/image-3%40xxxl.webp"
-                                          media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                          width="210" height="257">
-                                       <img
-                                          src="media/cache/infrastructure_opening_slider_img_xs/assets/images/media/infrastructure/4.opening/image-3%40xxxl.webp"
-                                          alt="" width="210" height="257" draggable="false">
-                                    </picture>
-                                 </noscript>
-                                 <div class="i-opening__list-item__text text-c2 leading-trim ml-0.5">
-                                    Botanical zones
-                                 </div>
-                              </div>
-                           </div> -->
                            <div class="mt-5">
-    <?php
-    $i = 0;
-    foreach ($interior_images as $image):
-        $i++;
-        if ($i > 3) {
-            break;
-        }
-    ?>
-
-        <div class="i-opening__list-item col col--md-2 pl-0.5"
-             data-content-animation-item="<?php echo $i; ?>"
-             aria-hidden="false">
-
-            <picture class="is-invisible--js is-hidden--no-js img-full"
-                     data-plugin="appear"
-                     draggable="false">
-
-                <source
-                    data-srcset="<?php echo $image['image']; ?>"
-                    srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22210%22%20height=%22257%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20210%20257%22%3E%3C/svg%3E"
-                    media="(min-width: 1920px) and (min-height: 700px)"
-                    width="210" height="257">
-
-                <source
-                    data-srcset="<?php echo $image['image']; ?>"
-                    srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22210%22%20height=%22257%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20210%20257%22%3E%3C/svg%3E"
-                    media="(min-width: 1440px) and (min-height: 700px)"
-                    width="210" height="257">
-
-                <source
-                    data-srcset="<?php echo $image['image']; ?>"
-                    srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22210%22%20height=%22257%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20210%20257%22%3E%3C/svg%3E"
-                    media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                    width="210" height="257">
-
-                <img
-                    data-src="<?php echo $image['image']; ?>"
-                    src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22210%22%20height=%22257%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20210%20257%22%3E%3C/svg%3E"
-                    alt="<?php echo htmlspecialchars($image['title'] ?? '', ENT_QUOTES, 'UTF-8'); ?>"
-                    width="210" height="257"
-                    draggable="false">
-
-            </picture>
-
-            <noscript>
-                <picture class="img-full" draggable="false">
-
-                    <source
-                        srcset="<?php echo $image['image']; ?>"
-                        media="(min-width: 1920px) and (min-height: 700px)"
-                        width="210" height="257">
-
-                    <source
-                        srcset="<?php echo $image['image']; ?>"
-                        media="(min-width: 1440px) and (min-height: 700px)"
-                        width="210" height="257">
-
-                    <source
-                        srcset="<?php echo $image['image']; ?>"
-                        media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                        width="210" height="257">
-
-                    <img
-                        src="<?php echo $image['image']; ?>"
-                        alt="<?php echo htmlspecialchars($image['title'] ?? '', ENT_QUOTES, 'UTF-8'); ?>"
-                        width="210" height="257"
-                        draggable="false">
-
-                </picture>
-            </noscript>
-
-            <div class="i-opening__list-item__text text-c2 leading-trim ml-0.5">
-                <?php //echo htmlspecialchars($image['title'] ?? '', ENT_QUOTES, 'UTF-8'); ?>
-            </div>
-
-        </div>
-
-    <?php endforeach; ?>
-</div>
+                              <?php
+                              $i = 0;
+                              foreach ($interior_images as $image):
+                                 $i++;
+                                 if ($i > 3) { break; }
+                              ?>
+                                 <div class="i-opening__list-item col col--md-2 pl-0.5" data-content-animation-item="<?php echo $i; ?>" aria-hidden="false">
+                                       <picture class="is-invisible--js is-hidden--no-js img-full" data-plugin="appear" draggable="false">
+                                          <source
+                                             data-srcset="<?php echo $image['image']; ?>"
+                                             srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22210%22%20height=%22257%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20210%20257%22%3E%3C/svg%3E"
+                                             media="(min-width: 1920px) and (min-height: 700px)"
+                                             width="210" height="257">
+                                          <source
+                                             data-srcset="<?php echo $image['image']; ?>"
+                                             srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22210%22%20height=%22257%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20210%20257%22%3E%3C/svg%3E"
+                                             media="(min-width: 1440px) and (min-height: 700px)"
+                                             width="210" height="257">
+                                          <source
+                                             data-srcset="<?php echo $image['image']; ?>"
+                                             srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22210%22%20height=%22257%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20210%20257%22%3E%3C/svg%3E"
+                                             media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
+                                             width="210" height="257">
+                                          <img
+                                             data-src="<?php echo $image['image']; ?>"
+                                             src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22210%22%20height=%22257%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20210%20257%22%3E%3C/svg%3E"
+                                             alt="<?php echo htmlspecialchars($image['title'] ?? '', ENT_QUOTES, 'UTF-8'); ?>"
+                                             width="210" height="257"
+                                             draggable="false">
+                                       </picture>
+                                       <noscript>
+                                          <picture class="img-full" draggable="false">
+                                             <source
+                                                   srcset="<?php echo $image['image']; ?>"
+                                                   media="(min-width: 1920px) and (min-height: 700px)"
+                                                   width="210" height="257">
+                                             <source
+                                                   srcset="<?php echo $image['image']; ?>"
+                                                   media="(min-width: 1440px) and (min-height: 700px)"
+                                                   width="210" height="257">
+                                             <source
+                                                   srcset="<?php echo $image['image']; ?>"
+                                                   media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
+                                                   width="210" height="257">
+                                             <img
+                                                   src="<?php echo $image['image']; ?>"
+                                                   alt="<?php echo htmlspecialchars($image['title'] ?? '', ENT_QUOTES, 'UTF-8'); ?>"
+                                                   width="210" height="257"
+                                                   draggable="false">
+                                          </picture>
+                                       </noscript>
+                                       <div class="i-opening__list-item__text text-c2 leading-trim ml-0.5">
+                                          <?php //echo htmlspecialchars($image['title'] ?? '', ENT_QUOTES, 'UTF-8'); ?>
+                                       </div>
+                                 </div>
+                              <?php endforeach; ?>
+                           </div>
                         </div>
                      </div>
                   </div>
@@ -1072,1464 +919,62 @@
                            </p>
                         </div>
                         <ul class="mobile-scrollable mt-2">
+                           <?php
+                              $i = 0;
+                              foreach ($interior_images as $image):
+                                 $i++;
+                                 if ($i > 3) { break; }
+                              ?>
                            <li class="i-opening__list-item mobile-scrollable__item">
                               <picture class="is-invisible--js is-hidden--no-js img-cover" data-plugin="appear "
                                  draggable="false">
                                  <source
-                                    data-srcset="media/cache/infrastructure_opening_slider_img_xxxl/assets/images/media/infrastructure/4.opening/image-1%40xxxl.webp"
+                                    data-srcset="<?php echo $image['image']; ?>"
                                     srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%20900%22%3E%3C/svg%3E"
                                     media="(min-width: 1920px) and (min-height: 700px)" width="720" height="900">
                                  <source
-                                    data-srcset="media/cache/infrastructure_opening_slider_img_xxl/assets/images/media/infrastructure/4.opening/image-1%40xxxl.webp"
+                                    data-srcset="<?php echo $image['image']; ?>"
                                     srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%20900%22%3E%3C/svg%3E"
                                     media="(min-width: 1440px) and (min-height: 700px)" width="720" height="900">
                                  <source
-                                    data-srcset="media/cache/infrastructure_opening_slider_img_md/assets/images/media/infrastructure/4.opening/image-1%40xxxl.webp"
-                                    srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%20900%22%3E%3C/svg%3E"
+                                    data-srcset="<?php echo $image['image']; ?>"
+                                    srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%2２%２０width=%２２7２０％２０height=%２２9００％２０preserveAspectRatio=%２２xMinYMax％２０meet％２０viewBox=%２２0％２０0％２０7２０％２０9００％２２%３E%３C/svg%３E"
                                     media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
                                     width="720" height="900">
                                  <img
-                                    data-src="media/cache/infrastructure_opening_slider_img_xs/assets/images/media/infrastructure/4.opening/image-1%40xxxl.webp"
+                                    data-src="<?php echo $image['image']; ?>"
                                     src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%20900%22%3E%3C/svg%3E"
                                     alt="" width="720" height="900" decoding="async" draggable="false">
                               </picture>
                               <noscript>
                                  <picture class=" img-cover" draggable="false">
                                     <source
-                                       srcset="media/cache/infrastructure_opening_slider_img_xxxl/assets/images/media/infrastructure/4.opening/image-1%40xxxl.webp"
+                                       data-srcset="<?php echo $image['image']; ?>"
                                        media="(min-width: 1920px) and (min-height: 700px)" width="720" height="900">
                                     <source
-                                       srcset="media/cache/infrastructure_opening_slider_img_xxl/assets/images/media/infrastructure/4.opening/image-1%40xxxl.webp"
+                                       data-srcset="<?php echo $image['image']; ?>"
                                        media="(min-width: 1440px) and (min-height: 700px)" width="720" height="900">
                                     <source
-                                       srcset="media/cache/infrastructure_opening_slider_img_md/assets/images/media/infrastructure/4.opening/image-1%40xxxl.webp"
+                                       data-srcset="<?php echo $image['image']; ?>"
                                        media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
                                        width="720" height="900">
                                     <img
-                                       src="media/cache/infrastructure_opening_slider_img_xs/assets/images/media/infrastructure/4.opening/image-1%40xxxl.webp"
+                                       data-src="<?php echo $image['image']; ?>"
+                                       src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%20900%22%3E%3C/svg%3E"
                                        alt="" width="720" height="900" decoding="async" draggable="false">
                                  </picture>
                               </noscript>
                               <div class="i-opening__list-item__text text-c2 leading-trim">
-                                 Luscious trees
+                                 <?php //echo htmlspecialchars($image['title'] ?? '', ENT_QUOTES, 'UTF-8'); ?>
                               </div>
                            </li>
-                           <li class="i-opening__list-item mobile-scrollable__item">
-                              <picture class="is-invisible--js is-hidden--no-js img-cover" data-plugin="appear "
-                                 draggable="false">
-                                 <source
-                                    data-srcset="media/cache/infrastructure_opening_slider_img_xxxl/assets/images/media/infrastructure/4.opening/image-2%40xxxl.webp"
-                                    srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%20900%22%3E%3C/svg%3E"
-                                    media="(min-width: 1920px) and (min-height: 700px)" width="720" height="900">
-                                 <source
-                                    data-srcset="media/cache/infrastructure_opening_slider_img_xxl/assets/images/media/infrastructure/4.opening/image-2%40xxxl.webp"
-                                    srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%20900%22%3E%3C/svg%3E"
-                                    media="(min-width: 1440px) and (min-height: 700px)" width="720" height="900">
-                                 <source
-                                    data-srcset="media/cache/infrastructure_opening_slider_img_md/assets/images/media/infrastructure/4.opening/image-2%40xxxl.webp"
-                                    srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%20900%22%3E%3C/svg%3E"
-                                    media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                    width="720" height="900">
-                                 <img
-                                    data-src="media/cache/infrastructure_opening_slider_img_xs/assets/images/media/infrastructure/4.opening/image-2%40xxxl.webp"
-                                    src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%20900%22%3E%3C/svg%3E"
-                                    alt="" width="720" height="900" decoding="async" draggable="false">
-                              </picture>
-                              <noscript>
-                                 <picture class=" img-cover" draggable="false">
-                                    <source
-                                       srcset="media/cache/infrastructure_opening_slider_img_xxxl/assets/images/media/infrastructure/4.opening/image-2%40xxxl.webp"
-                                       media="(min-width: 1920px) and (min-height: 700px)" width="720" height="900">
-                                    <source
-                                       srcset="media/cache/infrastructure_opening_slider_img_xxl/assets/images/media/infrastructure/4.opening/image-2%40xxxl.webp"
-                                       media="(min-width: 1440px) and (min-height: 700px)" width="720" height="900">
-                                    <source
-                                       srcset="media/cache/infrastructure_opening_slider_img_md/assets/images/media/infrastructure/4.opening/image-2%40xxxl.webp"
-                                       media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                       width="720" height="900">
-                                    <img
-                                       src="media/cache/infrastructure_opening_slider_img_xs/assets/images/media/infrastructure/4.opening/image-2%40xxxl.webp"
-                                       alt="" width="720" height="900" decoding="async" draggable="false">
-                                 </picture>
-                              </noscript>
-                              <div class="i-opening__list-item__text text-c2 leading-trim">
-                                 Decorative flowerbeds
-                              </div>
-                           </li>
-                           <li class="i-opening__list-item mobile-scrollable__item">
-                              <picture class="is-invisible--js is-hidden--no-js img-cover" data-plugin="appear "
-                                 draggable="false">
-                                 <source
-                                    data-srcset="media/cache/infrastructure_opening_slider_img_xxxl/assets/images/media/infrastructure/4.opening/image-3%40xxxl.webp"
-                                    srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%20900%22%3E%3C/svg%3E"
-                                    media="(min-width: 1920px) and (min-height: 700px)" width="720" height="900">
-                                 <source
-                                    data-srcset="media/cache/infrastructure_opening_slider_img_xxl/assets/images/media/infrastructure/4.opening/image-3%40xxxl.webp"
-                                    srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%20900%22%3E%3C/svg%3E"
-                                    media="(min-width: 1440px) and (min-height: 700px)" width="720" height="900">
-                                 <source
-                                    data-srcset="media/cache/infrastructure_opening_slider_img_md/assets/images/media/infrastructure/4.opening/image-3%40xxxl.webp"
-                                    srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%20900%22%3E%3C/svg%3E"
-                                    media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                    width="720" height="900">
-                                 <img
-                                    data-src="media/cache/infrastructure_opening_slider_img_xs/assets/images/media/infrastructure/4.opening/image-3%40xxxl.webp"
-                                    src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%20900%22%3E%3C/svg%3E"
-                                    alt="" width="720" height="900" decoding="async" draggable="false">
-                              </picture>
-                              <noscript>
-                                 <picture class=" img-cover" draggable="false">
-                                    <source
-                                       srcset="media/cache/infrastructure_opening_slider_img_xxxl/assets/images/media/infrastructure/4.opening/image-3%40xxxl.webp"
-                                       media="(min-width: 1920px) and (min-height: 700px)" width="720" height="900">
-                                    <source
-                                       srcset="media/cache/infrastructure_opening_slider_img_xxl/assets/images/media/infrastructure/4.opening/image-3%40xxxl.webp"
-                                       media="(min-width: 1440px) and (min-height: 700px)" width="720" height="900">
-                                    <source
-                                       srcset="media/cache/infrastructure_opening_slider_img_md/assets/images/media/infrastructure/4.opening/image-3%40xxxl.webp"
-                                       media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                       width="720" height="900">
-                                    <img
-                                       src="media/cache/infrastructure_opening_slider_img_xs/assets/images/media/infrastructure/4.opening/image-3%40xxxl.webp"
-                                       alt="" width="720" height="900" decoding="async" draggable="false">
-                                 </picture>
-                              </noscript>
-                              <div class="i-opening__list-item__text text-c2 leading-trim">
-                                 Botanical zones
-                              </div>
-                           </li>
+                           <?php endforeach; ?>
                         </ul>
                      </div>
                      <div class="i-opening__gradient blur-fix">
                         <div></div>
                      </div>
                   </div>
-                  <!-- <div
-                     class="ui-dark ui-background-light i-nature sticky sticky--full-height sticky--under-previous sticky--under-next"
-                     id="i-nature" data-scroll-snap-point='[
-                        { "viewport": -100, "element": 0}
-                        ]'>
-                     <div data-themed-class="ui-dark" class="i-anchor"></div>
-                     <div class="sticky__layer sticky__layer--sticky sticky--full-height" data-scroll data-scroll-sticky
-                        data-scroll-target="#i-nature">
-                        <div class="i-nature__content pl-layout pr-layout pr-0:lg pt-1 pb-layout:lg pt-layout:lg">
-                           <div class="background background--cover">
-                              <picture class="is-invisible--js is-hidden--no-js img-cover parallax-image-move"
-                                 data-plugin="appear " draggable="false">
-                                 <source
-                                    data-srcset="media/cache/infrastructure_nature_xxxl/assets/images/media/infrastructure/5.nature/nature-md-1%40xxxl.webp"
-                                    srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%221440%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%201440%20900%22%3E%3C/svg%3E"
-                                    media="(min-width: 1920px) and (min-height: 700px)" width="1440" height="900">
-                                 <source
-                                    data-srcset="media/cache/infrastructure_nature_xxl/assets/images/media/infrastructure/5.nature/nature-md-1%40xxxl.webp"
-                                    srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%221440%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%201440%20900%22%3E%3C/svg%3E"
-                                    media="(min-width: 1440px) and (min-height: 700px)" width="1440" height="900">
-                                 <source
-                                    data-srcset="media/cache/infrastructure_nature_md/assets/images/media/infrastructure/5.nature/nature-md-1%40xxxl.webp"
-                                    srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%221440%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%201440%20900%22%3E%3C/svg%3E"
-                                    media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                    width="1440" height="900">
-                                 <img
-                                    data-src="media/cache/infrastructure_nature_xs/assets/images/media/infrastructure/5.nature/nature-xs-1%40xs.webp"
-                                    src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%221440%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%201440%20900%22%3E%3C/svg%3E"
-                                    alt="" width="1440" height="900" data-plugin="parallax"
-                                    data-parallax-enable-mq="null" data-measure-selector=".sticky"
-                                    data-parallax-clamp="true"
-                                    data-parallax-100-0="{&quot;transform&quot;: &quot;scale(1.2)&quot;}"
-                                    data-parallax--200-0="{&quot;transform&quot;: &quot;scale(1.0)&quot;}"
-                                    draggable="false">
-                              </picture>
-                              <noscript>
-                                 <picture class=" img-cover parallax-image-move" draggable="false">
-                                    <source
-                                       srcset="media/cache/infrastructure_nature_xxxl/assets/images/media/infrastructure/5.nature/nature-md-1%40xxxl.webp"
-                                       media="(min-width: 1920px) and (min-height: 700px)" width="1440" height="900">
-                                    <source
-                                       srcset="media/cache/infrastructure_nature_xxl/assets/images/media/infrastructure/5.nature/nature-md-1%40xxxl.webp"
-                                       media="(min-width: 1440px) and (min-height: 700px)" width="1440" height="900">
-                                    <source
-                                       srcset="media/cache/infrastructure_nature_md/assets/images/media/infrastructure/5.nature/nature-md-1%40xxxl.webp"
-                                       media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                       width="1440" height="900">
-                                    <img
-                                       src="media/cache/infrastructure_nature_xs/assets/images/media/infrastructure/5.nature/nature-xs-1%40xs.webp"
-                                       alt="" width="1440" height="900" data-plugin="parallax"
-                                       data-parallax-enable-mq="null" data-measure-selector=".sticky"
-                                       data-parallax-clamp="true"
-                                       data-parallax-100-0="{&quot;transform&quot;: &quot;scale(1.2)&quot;}"
-                                       data-parallax--200-0="{&quot;transform&quot;: &quot;scale(1.0)&quot;}"
-                                       draggable="false">
-                                 </picture>
-                              </noscript>
-                           </div>
-                           <div class="i-nature__caption p-relative mr-6:lg" data-reveal="text">
-                              <h3 class="h2 leading-trim mt-0.5 mt-0:lg mb-1">
-                                 Yoga Lawn
-                              </h3>
-                              <p class="text-c1 leading-trim">
-                                 Reconnect with your mind and body in a tranquil yoga lawn surrounded by nature.The
-                                 perfect setting for wellness, meditation, and inner peace.
-                              </p>
-                           </div>
-                           <div class="i-nature__gradient flicker-fix">
-                              <div></div>
-                           </div>
-                        </div>
-                     </div>
-                  </div>
-                  <div
-                     class="ui-light ui-background i-interiors sticky sticky--under-previous sticky--under-previous:lg-up sticky--under-next sticky--under-next:lg-up"
-                     id="i-interiors" data-scroll-snap-point='[
-                        { "viewport": -100, "element": 0},
-                        { "viewport": -200, "element": 0},
-                        { "viewport": -300, "element": 0},
-                        { "viewport": -400, "element": 0}
-                        ]'>
-                     <div data-themed-class="ui-light" class="i-anchor"></div>
-                     <div class="sticky__layer sticky__layer--sticky sticky--full-height" data-scroll data-scroll-sticky
-                        data-scroll-target="#i-interiors">
-                        <div data-plugin="parallax" data-parallax-measure-selector=".sticky"
-                           data-parallax-enable-mq="lg-up" data-parallax-clamp="true"
-                           data-parallax-200-100='{"transform": "translateY(0svh)"}'
-                           data-parallax-100-100='{"transform": "translateY(-50svh)"}'>
-                           <div class="i-interiors__content">
-                              <div class="i-interiors__caption px-layout pt-3 pb-layout py-layout:lg p-relative"
-                                 data-plugin="parallax" data-parallax-pattern="interiorsScroll">
-                                 <div class="js-slider-content" data-plugin="contentAnimation"
-                                    data-content-animation-animations='{
-                                       "changeShow": {"name": "text"},
-                                       "changeHide": {"name": "fadeOut", "duration": "fast"}
-                                       }' data-content-animation-plugins="controller events height counter"
-                                    class="js-wellness-controller-selector">
-                                    <div class="content-animation">
-                                       <div data-content-animation-item="1" class="" aria-hidden="false">
-                                          <div class="i-interiors__caption__title col col--lg-5 px-1 px-0:lg">
-                                             <h3 class="h1 leading-trim text-center text-left:lg">
-                                                Sit down&nbsp;to&nbsp;read under&nbsp;ivy-covered awning
-                                             </h3>
-                                          </div>
-                                       </div>
-                                       <div data-content-animation-item="2" class="is-hidden" aria-hidden="true">
-                                          <div class="i-interiors__caption__title col col--lg-5 px-1 px-0:lg">
-                                             <h3 class="h1 leading-trim text-center text-left:lg">
-                                                Bring the&nbsp;little ones to&nbsp;a&nbsp;landscaped playground
-                                             </h3>
-                                          </div>
-                                       </div>
-                                       <div data-content-animation-item="3" class="is-hidden" aria-hidden="true">
-                                          <div class="i-interiors__caption__title col col--lg-5 px-1 px-0:lg">
-                                             <h3 class="h1 leading-trim text-center text-left:lg">
-                                                Meditate on&nbsp;our softest lawns
-                                             </h3>
-                                          </div>
-                                       </div>
-                                       <div data-content-animation-item="4" class="is-hidden" aria-hidden="true">
-                                          <div
-                                             class="i-interiors__caption__title i-interiors__caption__title--last col col--md-6 mx-0 mx-auto:lg pb-1:lg px-1 px-0.5:lg">
-                                             <h3 class="h3 leading-trim text-center is-hidden--lg-up">
-                                                BST Developers creates a&nbsp;mosaic<br>
-                                                of&nbsp;beautiful reality.
-                                             </h3>
-                                          </div>
-                                       </div>
-                                    </div>
-                                 </div>
-                              </div>
-                              <div class="i-interiors__text is-hidden--md-down" data-plugin="parallax"
-                                 data-parallax-pattern="interiorsText">
-                                 <div class="col col--md-6 mx-0 mx-auto:lg pb-2:lg px-1 px-0.5:lg">
-                                    <h3 class="h3 leading-trim text-center">
-                                       BST Developers creates a&nbsp;mosaic<br>
-                                       of&nbsp;beautiful reality.
-                                    </h3>
-                                 </div>
-                              </div>
-                              <div class="i-interiors__images background background--cover ui-dark is-hidden--sm-down">
-                                 <div
-                                    class="i-interiors__images__item col col--xs-4 col--md-6 js-interiors-image px-0.5 py-0.5"
-                                    data-plugin="parallax" data-parallax-pattern="interiors1Image">
-                                    <div class="background background--cover">
-                                       <picture class="is-invisible--js is-hidden--no-js img-cover parallax-image-move"
-                                          data-plugin="appear " draggable="false">
-                                          <source
-                                             data-srcset="media/cache/infrastructure_interiors_xxxl/assets/images/media/infrastructure/6.interiors/interiors-md-1%40xxxl.webp"
-                                             srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%22420%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%20420%22%3E%3C/svg%3E"
-                                             media="(min-width: 1920px) and (min-height: 700px)" width="720"
-                                             height="420">
-                                          <source
-                                             data-srcset="media/cache/infrastructure_interiors_xxl/assets/images/media/infrastructure/6.interiors/interiors-md-1%40xxxl.webp"
-                                             srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%22420%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%20420%22%3E%3C/svg%3E"
-                                             media="(min-width: 1440px) and (min-height: 700px)" width="720"
-                                             height="420">
-                                          <source
-                                             data-srcset="media/cache/infrastructure_interiors_md/assets/images/media/infrastructure/6.interiors/interiors-md-1%40xxxl.webp"
-                                             srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%22420%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%20420%22%3E%3C/svg%3E"
-                                             media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                             width="720" height="420">
-                                          <img
-                                             data-src="media/cache/infrastructure_interiors_xs/assets/images/media/infrastructure/6.interiors/interiors-xs-1%40xs.webp"
-                                             src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%22420%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%20420%22%3E%3C/svg%3E"
-                                             alt="" width="720" height="420" draggable="false">
-                                       </picture>
-                                       <noscript>
-                                          <picture class=" img-cover parallax-image-move" draggable="false">
-                                             <source
-                                                srcset="media/cache/infrastructure_interiors_xxxl/assets/images/media/infrastructure/6.interiors/interiors-md-1%40xxxl.webp"
-                                                media="(min-width: 1920px) and (min-height: 700px)" width="720"
-                                                height="420">
-                                             <source
-                                                srcset="media/cache/infrastructure_interiors_xxl/assets/images/media/infrastructure/6.interiors/interiors-md-1%40xxxl.webp"
-                                                media="(min-width: 1440px) and (min-height: 700px)" width="720"
-                                                height="420">
-                                             <source
-                                                srcset="media/cache/infrastructure_interiors_md/assets/images/media/infrastructure/6.interiors/interiors-md-1%40xxxl.webp"
-                                                media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                                width="720" height="420">
-                                             <img
-                                                src="media/cache/infrastructure_interiors_xs/assets/images/media/infrastructure/6.interiors/interiors-xs-1%40xs.webp"
-                                                alt="" width="720" height="420" draggable="false">
-                                          </picture>
-                                       </noscript>
-                                    </div>
-                                    <div class="background i-interiors__images__item-dim"></div>
-                                    <div class="dim" data-plugin="parallax" data-parallax-enable-mq="null"
-                                       data-parallax-clamp="true" data-parallax-measure-selector=".sticky"
-                                       data-parallax--100-0='{"opacity": "0"}' data-parallax--200-0='{"opacity": "0.4"}'
-                                       data-parallax--300-0='{"opacity": "0.6"}'></div>
-                                    <div
-                                       class="i-interiors__images__text text-right:lg p-relative text-c2 leading-trim mr-0:lg ml-auto:lg">
-                                       <p>
-                                          Permanent outdoor recreation spaces
-                                       </p>
-                                    </div>
-                                 </div>
-                                 <div class="i-interiors__images__item col col--xs-4 col--md-6 px-0.5 py-0.5"
-                                    data-plugin="parallax" data-parallax-pattern="interiors2Image">
-                                    <div class="background background--cover">
-                                       <picture class="is-invisible--js is-hidden--no-js img-cover parallax-image-move"
-                                          data-plugin="appear " draggable="false">
-                                          <source
-                                             data-srcset="media/cache/infrastructure_interiors_xxxl/assets/images/media/infrastructure/6.interiors/interiors-md-2%40xxxl.webp"
-                                             srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%22420%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%20420%22%3E%3C/svg%3E"
-                                             media="(min-width: 1920px) and (min-height: 700px)" width="720"
-                                             height="420">
-                                          <source
-                                             data-srcset="media/cache/infrastructure_interiors_xxl/assets/images/media/infrastructure/6.interiors/interiors-md-2%40xxxl.webp"
-                                             srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%22420%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%20420%22%3E%3C/svg%3E"
-                                             media="(min-width: 1440px) and (min-height: 700px)" width="720"
-                                             height="420">
-                                          <source
-                                             data-srcset="media/cache/infrastructure_interiors_md/assets/images/media/infrastructure/6.interiors/interiors-md-2%40xxxl.webp"
-                                             srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%22420%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%20420%22%3E%3C/svg%3E"
-                                             media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                             width="720" height="420">
-                                          <img
-                                             data-src="media/cache/infrastructure_interiors_xs/assets/images/media/infrastructure/6.interiors/interiors-xs-2%40xs.webp"
-                                             src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%22420%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%20420%22%3E%3C/svg%3E"
-                                             alt="" width="720" height="420" draggable="false">
-                                       </picture>
-                                       <noscript>
-                                          <picture class=" img-cover parallax-image-move" draggable="false">
-                                             <source
-                                                srcset="media/cache/infrastructure_interiors_xxxl/assets/images/media/infrastructure/6.interiors/interiors-md-2%40xxxl.webp"
-                                                media="(min-width: 1920px) and (min-height: 700px)" width="720"
-                                                height="420">
-                                             <source
-                                                srcset="media/cache/infrastructure_interiors_xxl/assets/images/media/infrastructure/6.interiors/interiors-md-2%40xxxl.webp"
-                                                media="(min-width: 1440px) and (min-height: 700px)" width="720"
-                                                height="420">
-                                             <source
-                                                srcset="media/cache/infrastructure_interiors_md/assets/images/media/infrastructure/6.interiors/interiors-md-2%40xxxl.webp"
-                                                media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                                width="720" height="420">
-                                             <img
-                                                src="media/cache/infrastructure_interiors_xs/assets/images/media/infrastructure/6.interiors/interiors-xs-2%40xs.webp"
-                                                alt="" width="720" height="420" draggable="false">
-                                          </picture>
-                                       </noscript>
-                                    </div>
-                                    <div class="dim" data-plugin="parallax" data-parallax-enable-mq="null"
-                                       data-parallax-clamp="true" data-parallax-measure-selector=".sticky"
-                                       data-parallax--300-0='{"opacity": "0"}'
-                                       data-parallax--400-0='{"opacity": "0.4"}'></div>
-                                    <div class="background i-interiors__images__item-dim"></div>
-                                    <div
-                                       class="i-interiors__images__text text-right:lg p-relative text-c2 leading-trim mr-0:lg ml-auto:lg">
-                                       <p>
-                                          Video-monitored<br>
-                                          playgrounds
-                                       </p>
-                                    </div>
-                                 </div>
-                                 <div class="i-interiors__images__item col col--xs-4 col--md-6 px-0.5 py-0.5"
-                                    data-plugin="parallax" data-parallax-pattern="interiors3Image">
-                                    <div class="background background--cover">
-                                       <picture class="is-invisible--js is-hidden--no-js img-cover parallax-image-move"
-                                          data-plugin="appear " draggable="false">
-                                          <source
-                                             data-srcset="media/cache/infrastructure_interiors_xxxl/assets/images/media/infrastructure/6.interiors/interiors-md-3%40xxxl.webp"
-                                             srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%22420%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%20420%22%3E%3C/svg%3E"
-                                             media="(min-width: 1920px) and (min-height: 700px)" width="720"
-                                             height="420">
-                                          <source
-                                             data-srcset="media/cache/infrastructure_interiors_xxl/assets/images/media/infrastructure/6.interiors/interiors-md-3%40xxxl.webp"
-                                             srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%22420%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%20420%22%3E%3C/svg%3E"
-                                             media="(min-width: 1440px) and (min-height: 700px)" width="720"
-                                             height="420">
-                                          <source
-                                             data-srcset="media/cache/infrastructure_interiors_md/assets/images/media/infrastructure/6.interiors/interiors-md-3%40xxxl.webp"
-                                             srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%22420%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%20420%22%3E%3C/svg%3E"
-                                             media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                             width="720" height="420">
-                                          <img
-                                             data-src="media/cache/infrastructure_interiors_xs/assets/images/media/infrastructure/6.interiors/interiors-xs-3%40xs.webp"
-                                             src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%22420%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%20420%22%3E%3C/svg%3E"
-                                             alt="" width="720" height="420" draggable="false">
-                                       </picture>
-                                       <noscript>
-                                          <picture class=" img-cover parallax-image-move" draggable="false">
-                                             <source
-                                                srcset="media/cache/infrastructure_interiors_xxxl/assets/images/media/infrastructure/6.interiors/interiors-md-3%40xxxl.webp"
-                                                media="(min-width: 1920px) and (min-height: 700px)" width="720"
-                                                height="420">
-                                             <source
-                                                srcset="media/cache/infrastructure_interiors_xxl/assets/images/media/infrastructure/6.interiors/interiors-md-3%40xxxl.webp"
-                                                media="(min-width: 1440px) and (min-height: 700px)" width="720"
-                                                height="420">
-                                             <source
-                                                srcset="media/cache/infrastructure_interiors_md/assets/images/media/infrastructure/6.interiors/interiors-md-3%40xxxl.webp"
-                                                media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                                width="720" height="420">
-                                             <img
-                                                src="media/cache/infrastructure_interiors_xs/assets/images/media/infrastructure/6.interiors/interiors-xs-3%40xs.webp"
-                                                alt="" width="720" height="420" draggable="false">
-                                          </picture>
-                                       </noscript>
-                                    </div>
-                                    <div class="background i-interiors__images__item-dim"></div>
-                                    <div
-                                       class="i-interiors__images__text text-right:lg p-relative text-c2 leading-trim mr-0:lg ml-auto:lg">
-                                       <p>
-                                          Portable<br>
-                                          outdoor furniture
-                                       </p>
-                                    </div>
-                                 </div>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div class="i-interiors__images__item-sticky sticky__layer sticky__layer--sticky is-hidden--md-up"
-                        style="--exquisite-index: 0;" data-scroll data-scroll-sticky data-scroll-target="#i-interiors"
-                        data-plugin="stickyBottom">
-                        <div class="i-interiors__images__item-container" data-plugin="parallax"
-                           data-parallax-pattern="interiorsMobCard">
-                           <div class="i-interiors__images__item p-relative px-0.5 py-0.5 ui-dark">
-                              <div class="background background--cover">
-                                 <picture class="is-invisible--js is-hidden--no-js img-cover parallax-image-move"
-                                    data-plugin="appear " draggable="false">
-                                    <source
-                                       data-srcset="media/cache/infrastructure_interiors_xxxl/assets/images/media/infrastructure/6.interiors/interiors-md-1%40xxxl.webp"
-                                       srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%22420%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%20420%22%3E%3C/svg%3E"
-                                       media="(min-width: 1920px) and (min-height: 700px)" width="720" height="420">
-                                    <source
-                                       data-srcset="media/cache/infrastructure_interiors_xxl/assets/images/media/infrastructure/6.interiors/interiors-md-1%40xxxl.webp"
-                                       srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%22420%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%20420%22%3E%3C/svg%3E"
-                                       media="(min-width: 1440px) and (min-height: 700px)" width="720" height="420">
-                                    <source
-                                       data-srcset="media/cache/infrastructure_interiors_md/assets/images/media/infrastructure/6.interiors/interiors-md-1%40xxxl.webp"
-                                       srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%22420%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%20420%22%3E%3C/svg%3E"
-                                       media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                       width="720" height="420">
-                                    <img
-                                       data-src="media/cache/infrastructure_interiors_xs/assets/images/media/infrastructure/6.interiors/interiors-xs-1%40xs.webp"
-                                       src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%22420%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%20420%22%3E%3C/svg%3E"
-                                       alt="" width="720" height="420" draggable="false">
-                                 </picture>
-                                 <noscript>
-                                    <picture class=" img-cover parallax-image-move" draggable="false">
-                                       <source
-                                          srcset="media/cache/infrastructure_interiors_xxxl/assets/images/media/infrastructure/6.interiors/interiors-md-1%40xxxl.webp"
-                                          media="(min-width: 1920px) and (min-height: 700px)" width="720" height="420">
-                                       <source
-                                          srcset="media/cache/infrastructure_interiors_xxl/assets/images/media/infrastructure/6.interiors/interiors-md-1%40xxxl.webp"
-                                          media="(min-width: 1440px) and (min-height: 700px)" width="720" height="420">
-                                       <source
-                                          srcset="media/cache/infrastructure_interiors_md/assets/images/media/infrastructure/6.interiors/interiors-md-1%40xxxl.webp"
-                                          media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                          width="720" height="420">
-                                       <img
-                                          src="media/cache/infrastructure_interiors_xs/assets/images/media/infrastructure/6.interiors/interiors-xs-1%40xs.webp"
-                                          alt="" width="720" height="420" draggable="false">
-                                    </picture>
-                                 </noscript>
-                              </div>
-                              <div class="background i-interiors__images__item-dim"></div>
-                              <div class="dim" data-plugin="parallax" data-parallax-pattern="interiorsMobDim"></div>
-                              <div
-                                 class="i-interiors__images__text text-right:lg p-relative text-c2 leading-trim mr-0:lg ml-auto:lg">
-                                 <p>
-                                    Permanent outdoor recreation spaces
-                                 </p>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div class="i-interiors__images__item-sticky sticky__layer sticky__layer--sticky is-hidden--md-up"
-                        style="--exquisite-index: 1;" data-scroll data-scroll-sticky data-scroll-target="#i-interiors"
-                        data-plugin="stickyBottom">
-                        <div class="i-interiors__images__item-container" data-plugin="parallax"
-                           data-parallax-pattern="interiorsMobCard">
-                           <div class="i-interiors__images__item p-relative px-0.5 py-0.5 ui-dark">
-                              <div class="background background--cover">
-                                 <picture class="is-invisible--js is-hidden--no-js img-cover parallax-image-move"
-                                    data-plugin="appear " draggable="false">
-                                    <source
-                                       data-srcset="media/cache/infrastructure_interiors_xxxl/assets/images/media/infrastructure/6.interiors/interiors-md-2%40xxxl.webp"
-                                       srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%22420%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%20420%22%3E%3C/svg%3E"
-                                       media="(min-width: 1920px) and (min-height: 700px)" width="720" height="420">
-                                    <source
-                                       data-srcset="media/cache/infrastructure_interiors_xxl/assets/images/media/infrastructure/6.interiors/interiors-md-2%40xxxl.webp"
-                                       srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%22420%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%20420%22%3E%3C/svg%3E"
-                                       media="(min-width: 1440px) and (min-height: 700px)" width="720" height="420">
-                                    <source
-                                       data-srcset="media/cache/infrastructure_interiors_md/assets/images/media/infrastructure/6.interiors/interiors-md-2%40xxxl.webp"
-                                       srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%22420%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%20420%22%3E%3C/svg%3E"
-                                       media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                       width="720" height="420">
-                                    <img
-                                       data-src="media/cache/infrastructure_interiors_xs/assets/images/media/infrastructure/6.interiors/interiors-xs-2%40xs.webp"
-                                       src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%22420%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%20420%22%3E%3C/svg%3E"
-                                       alt="" width="720" height="420" draggable="false">
-                                 </picture>
-                                 <noscript>
-                                    <picture class=" img-cover parallax-image-move" draggable="false">
-                                       <source
-                                          srcset="media/cache/infrastructure_interiors_xxxl/assets/images/media/infrastructure/6.interiors/interiors-md-2%40xxxl.webp"
-                                          media="(min-width: 1920px) and (min-height: 700px)" width="720" height="420">
-                                       <source
-                                          srcset="media/cache/infrastructure_interiors_xxl/assets/images/media/infrastructure/6.interiors/interiors-md-2%40xxxl.webp"
-                                          media="(min-width: 1440px) and (min-height: 700px)" width="720" height="420">
-                                       <source
-                                          srcset="media/cache/infrastructure_interiors_md/assets/images/media/infrastructure/6.interiors/interiors-md-2%40xxxl.webp"
-                                          media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                          width="720" height="420">
-                                       <img
-                                          src="media/cache/infrastructure_interiors_xs/assets/images/media/infrastructure/6.interiors/interiors-xs-2%40xs.webp"
-                                          alt="" width="720" height="420" draggable="false">
-                                    </picture>
-                                 </noscript>
-                              </div>
-                              <div class="background i-interiors__images__item-dim"></div>
-                              <div class="dim" data-plugin="parallax" data-parallax-pattern="interiorsMobDim"></div>
-                              <div
-                                 class="i-interiors__images__text text-right:lg p-relative text-c2 leading-trim mr-0:lg ml-auto:lg">
-                                 <p>
-                                    Video-monitored<br>
-                                    playgrounds
-                                 </p>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div class="i-interiors__images__item-sticky sticky__layer sticky__layer--sticky is-hidden--md-up"
-                        style="--exquisite-index: 2;" data-scroll data-scroll-sticky data-scroll-target="#i-interiors"
-                        data-plugin="stickyBottom">
-                        <div class="i-interiors__images__item-container" data-plugin="parallax"
-                           data-parallax-pattern="interiorsMobCard">
-                           <div class="i-interiors__images__item p-relative px-0.5 py-0.5 ui-dark">
-                              <div class="background background--cover">
-                                 <picture class="is-invisible--js is-hidden--no-js img-cover parallax-image-move"
-                                    data-plugin="appear " draggable="false">
-                                    <source
-                                       data-srcset="media/cache/infrastructure_interiors_xxxl/assets/images/media/infrastructure/6.interiors/interiors-md-3%40xxxl.webp"
-                                       srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%22420%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%20420%22%3E%3C/svg%3E"
-                                       media="(min-width: 1920px) and (min-height: 700px)" width="720" height="420">
-                                    <source
-                                       data-srcset="media/cache/infrastructure_interiors_xxl/assets/images/media/infrastructure/6.interiors/interiors-md-3%40xxxl.webp"
-                                       srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%22420%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%20420%22%3E%3C/svg%3E"
-                                       media="(min-width: 1440px) and (min-height: 700px)" width="720" height="420">
-                                    <source
-                                       data-srcset="media/cache/infrastructure_interiors_md/assets/images/media/infrastructure/6.interiors/interiors-md-3%40xxxl.webp"
-                                       srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%22420%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%20420%22%3E%3C/svg%3E"
-                                       media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                       width="720" height="420">
-                                    <img
-                                       data-src="media/cache/infrastructure_interiors_xs/assets/images/media/infrastructure/6.interiors/interiors-xs-3%40xs.webp"
-                                       src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%22420%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%20420%22%3E%3C/svg%3E"
-                                       alt="" width="720" height="420" draggable="false">
-                                 </picture>
-                                 <noscript>
-                                    <picture class=" img-cover parallax-image-move" draggable="false">
-                                       <source
-                                          srcset="media/cache/infrastructure_interiors_xxxl/assets/images/media/infrastructure/6.interiors/interiors-md-3%40xxxl.webp"
-                                          media="(min-width: 1920px) and (min-height: 700px)" width="720" height="420">
-                                       <source
-                                          srcset="media/cache/infrastructure_interiors_xxl/assets/images/media/infrastructure/6.interiors/interiors-md-3%40xxxl.webp"
-                                          media="(min-width: 1440px) and (min-height: 700px)" width="720" height="420">
-                                       <source
-                                          srcset="media/cache/infrastructure_interiors_md/assets/images/media/infrastructure/6.interiors/interiors-md-3%40xxxl.webp"
-                                          media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                          width="720" height="420">
-                                       <img
-                                          src="media/cache/infrastructure_interiors_xs/assets/images/media/infrastructure/6.interiors/interiors-xs-3%40xs.webp"
-                                          alt="" width="720" height="420" draggable="false">
-                                    </picture>
-                                 </noscript>
-                              </div>
-                              <div class="background i-interiors__images__item-dim"></div>
-                              <div class="dim" data-plugin="parallax" data-parallax-pattern="interiorsMobDim"></div>
-                              <div
-                                 class="i-interiors__images__text text-right:lg p-relative text-c2 leading-trim mr-0:lg ml-auto:lg">
-                                 <p>
-                                    Portable<br>
-                                    outdoor furniture
-                                 </p>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                  </div>
-                  <div
-                     class="ui-dark ui-background i-forest sticky sticky--full-height sticky--under-previous sticky--under-next sticky--under-next:lg-up"
-                     id="i-forest"
-                     data-scroll-snap-point='[{ "viewport": 0, "element": 25}, { "viewport": 0, "element": 50}]'>
-                     <div class="is-hidden--sm-down" data-themed-class="ui-dark" class="i-anchor"></div>
-                     <div class="is-hidden--md-up" data-themed-class="ui-dark" class="i-anchor-double"></div>
-                     <div class="sticky__layer sticky__layer--sticky sticky--full-height" data-scroll data-scroll-sticky
-                        data-scroll-target="#i-forest">
-                        <div class="i-forest__gradient is-hidden--md-down">
-                           <div></div>
-                        </div>
-                        <div class="i-forest__content p-relative">
-                           <div class="background background--cover" data-plugin="parallax"
-                              data-parallax-pattern="forestImage">
-                              <div class="background background--cover is-hidden--sm-down">
-                                 <picture class="is-invisible--js is-hidden--no-js img-cover" data-plugin="appear "
-                                    draggable="false">
-                                    <source data-srcset="assets/images/media/infrastructure/7.forest/video-md@xxxl.webp"
-                                       srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%221440%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%201440%20900%22%3E%3C/svg%3E"
-                                       media="(min-width: 1920px) and (min-height: 700px)" width="1440" height="900">
-                                    <source data-srcset="assets/images/media/infrastructure/7.forest/video-md@xxl.webp"
-                                       srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%221440%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%201440%20900%22%3E%3C/svg%3E"
-                                       media="(min-width: 1440px) and (min-height: 700px)" width="1440" height="900">
-                                    <img data-src="assets/images/media/infrastructure/7.forest/video-md@md.webp"
-                                       src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%221440%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%201440%20900%22%3E%3C/svg%3E"
-                                       alt="" width="1440" height="900" draggable="false">
-                                 </picture>
-                                 <noscript>
-                                    <picture class=" img-cover" draggable="false">
-                                       <source srcset="assets/images/media/infrastructure/7.forest/video-md@xxxl.webp"
-                                          media="(min-width: 1920px) and (min-height: 700px)" width="1440" height="900">
-                                       <source srcset="assets/images/media/infrastructure/7.forest/video-md@xxl.webp"
-                                          media="(min-width: 1440px) and (min-height: 700px)" width="1440" height="900">
-                                       <img src="assets/images/media/infrastructure/7.forest/video-md%40md.webp" alt=""
-                                          width="1440" height="900" draggable="false">
-                                    </picture>
-                                 </noscript>
-                              </div>
-                              <div class="background background--cover is-hidden--md-up">
-                                 <picture class="is-invisible--js is-hidden--no-js img-cover" data-plugin="appear "
-                                    draggable="false">
-                                    <img data-src="assets/images/media/infrastructure/7.forest/video-xs@xs.webp"
-                                       src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%221280%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%201280%22%3E%3C/svg%3E"
-                                       alt="" width="720" height="1280" draggable="false">
-                                 </picture>
-                                 <noscript>
-                                    <picture class=" img-cover" draggable="false">
-                                       <img src="assets/images/media/infrastructure/7.forest/video-xs%40xs.webp" alt=""
-                                          width="720" height="1280" draggable="false">
-                                    </picture>
-                                 </noscript>
-                              </div>
-                              <div class="vimeo-background background background--cover is-hidden--sm-down">
-                                 <iframe
-                                    style="--ratio: 1.7777777777778; --aspect-ratio: 640 / 360; overflow: hidden; border: none;"
-                                    width="640" height="360" loading="lazy"
-                                    src="https://player.vimeo.com/video/1086359303?loop=1&amp;muted=1&amp;autoplay=1&amp;autopause=0&amp;background=1"
-                                    allow="autoplay; encrypted-media" allowfullscreen></iframe>
-                              </div>
-                              <div class="vimeo-background background background--cover is-hidden--md-up">
-                                 <iframe
-                                    style="--ratio: 0.5625; --aspect-ratio: 360 / 640; overflow: hidden; border: none;"
-                                    width="360" height="640" loading="lazy"
-                                    src="https://player.vimeo.com/video/1086359261?loop=1&amp;muted=1&amp;autoplay=1&amp;autopause=0&amp;background=1"
-                                    allow="autoplay; encrypted-media" allowfullscreen></iframe>
-                              </div>
-                           </div>
-                           <div class="i-forest__caption" data-plugin="parallax"
-                              data-parallax-pattern="forestCaption forestCaptionOpacity" data-reveal-group>
-                              <div class="i-forest__caption-text leading-trim ml-auto mr-1:lg pt-3:lg px-layout px-0:lg"
-                                 data-reveal="text">
-                                 <p class="text-c1">
-                                    Embrace a healthier lifestyle with a scenic jogging track designed for your daily
-                                    fitness routine.Start every morning with fresh air, energy, and motivation.
-                                 </p>
-                              </div>
-                              <div class="i-forest__caption-title pt-2.5 pt-0:lg px-layout px-0:lg" data-reveal="text">
-                                 <h2 class="h0 leading-trim mt-0.5 mt-0:lg">
-                                    Jogging<br>
-                                    Track
-                                 </h2>
-                              </div>
-                           </div>
-                        </div>
-                        <div class="i-forest__bottom-row flicker-fix is-hidden--md-down">
-                           <div class=" row row--bottom-xs pt-layout pb-2">
-                              <div class="i-forest__slider-container col col--xs-4 col--md-6" data-plugin="parallax"
-                                 data-parallax-pattern="forestBottomSlider">
-                                 <div
-                                    class="i-forest__slider mx-auto ui-background ui-light px-0.5:lg py-0.5:lg p-relative">
-                                    <div class="i-forest__slider-image" data-plugin="contentAnimation"
-                                       data-content-animation-animations='{
-                                          "changeShow": {"name": "imageClipRight", "duration": "slow"}
-                                          }' data-content-animation-plugins="controller height"
-                                       data-content-animation-controller-selector=":root .js-forest-controller-selector">
-                                       <div class="content-animation">
-                                          <div data-content-animation-item="1" class=" " aria-hidden="false">
-                                             <picture class="is-invisible--js is-hidden--no-js img-full"
-                                                data-plugin="appear " draggable="false">
-                                                <source
-                                                   data-srcset="media/cache/infrastructure_forest_xxxl/assets/images/media/infrastructure/7.forest/forest-1%40xxxl.webp"
-                                                   srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22340%22%20height=%22400%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20340%20400%22%3E%3C/svg%3E"
-                                                   media="(min-width: 1920px) and (min-height: 700px)" width="340"
-                                                   height="400">
-                                                <source
-                                                   data-srcset="media/cache/infrastructure_forest_xxl/assets/images/media/infrastructure/7.forest/forest-1%40xxxl.webp"
-                                                   srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22340%22%20height=%22400%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20340%20400%22%3E%3C/svg%3E"
-                                                   media="(min-width: 1440px) and (min-height: 700px)" width="340"
-                                                   height="400">
-                                                <source
-                                                   data-srcset="media/cache/infrastructure_forest_md/assets/images/media/infrastructure/7.forest/forest-1%40xxxl.webp"
-                                                   srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22340%22%20height=%22400%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20340%20400%22%3E%3C/svg%3E"
-                                                   media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                                   width="340" height="400">
-                                                <img
-                                                   data-src="media/cache/infrastructure_forest_xs/assets/images/media/infrastructure/7.forest/forest-1%40xxxl.webp"
-                                                   src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22340%22%20height=%22400%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20340%20400%22%3E%3C/svg%3E"
-                                                   alt="" width="340" height="400" draggable="false">
-                                             </picture>
-                                             <noscript>
-                                                <picture class=" img-full" draggable="false">
-                                                   <source
-                                                      srcset="media/cache/infrastructure_forest_xxxl/assets/images/media/infrastructure/7.forest/forest-1%40xxxl.webp"
-                                                      media="(min-width: 1920px) and (min-height: 700px)" width="340"
-                                                      height="400">
-                                                   <source
-                                                      srcset="media/cache/infrastructure_forest_xxl/assets/images/media/infrastructure/7.forest/forest-1%40xxxl.webp"
-                                                      media="(min-width: 1440px) and (min-height: 700px)" width="340"
-                                                      height="400">
-                                                   <source
-                                                      srcset="media/cache/infrastructure_forest_md/assets/images/media/infrastructure/7.forest/forest-1%40xxxl.webp"
-                                                      media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                                      width="340" height="400">
-                                                   <img
-                                                      src="media/cache/infrastructure_forest_xs/assets/images/media/infrastructure/7.forest/forest-1%40xxxl.webp"
-                                                      alt="" width="340" height="400" draggable="false">
-                                                </picture>
-                                             </noscript>
-                                          </div>
-                                          <div data-content-animation-item="2" class="is-hidden " aria-hidden="true">
-                                             <picture class="is-invisible--js is-hidden--no-js img-full"
-                                                data-plugin="appear " draggable="false">
-                                                <source
-                                                   data-srcset="media/cache/infrastructure_forest_xxxl/assets/images/media/infrastructure/7.forest/forest-2%40xxxl.webp"
-                                                   srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22340%22%20height=%22400%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20340%20400%22%3E%3C/svg%3E"
-                                                   media="(min-width: 1920px) and (min-height: 700px)" width="340"
-                                                   height="400">
-                                                <source
-                                                   data-srcset="media/cache/infrastructure_forest_xxl/assets/images/media/infrastructure/7.forest/forest-2%40xxxl.webp"
-                                                   srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22340%22%20height=%22400%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20340%20400%22%3E%3C/svg%3E"
-                                                   media="(min-width: 1440px) and (min-height: 700px)" width="340"
-                                                   height="400">
-                                                <source
-                                                   data-srcset="media/cache/infrastructure_forest_md/assets/images/media/infrastructure/7.forest/forest-2%40xxxl.webp"
-                                                   srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22340%22%20height=%22400%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20340%20400%22%3E%3C/svg%3E"
-                                                   media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                                   width="340" height="400">
-                                                <img
-                                                   data-src="media/cache/infrastructure_forest_xs/assets/images/media/infrastructure/7.forest/forest-2%40xxxl.webp"
-                                                   src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22340%22%20height=%22400%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20340%20400%22%3E%3C/svg%3E"
-                                                   alt="" width="340" height="400" draggable="false">
-                                             </picture>
-                                             <noscript>
-                                                <picture class=" img-full" draggable="false">
-                                                   <source
-                                                      srcset="media/cache/infrastructure_forest_xxxl/assets/images/media/infrastructure/7.forest/forest-2%40xxxl.webp"
-                                                      media="(min-width: 1920px) and (min-height: 700px)" width="340"
-                                                      height="400">
-                                                   <source
-                                                      srcset="media/cache/infrastructure_forest_xxl/assets/images/media/infrastructure/7.forest/forest-2%40xxxl.webp"
-                                                      media="(min-width: 1440px) and (min-height: 700px)" width="340"
-                                                      height="400">
-                                                   <source
-                                                      srcset="media/cache/infrastructure_forest_md/assets/images/media/infrastructure/7.forest/forest-2%40xxxl.webp"
-                                                      media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                                      width="340" height="400">
-                                                   <img
-                                                      src="media/cache/infrastructure_forest_xs/assets/images/media/infrastructure/7.forest/forest-2%40xxxl.webp"
-                                                      alt="" width="340" height="400" draggable="false">
-                                                </picture>
-                                             </noscript>
-                                          </div>
-                                          <div data-content-animation-item="3" class="is-hidden " aria-hidden="true">
-                                             <picture class="is-invisible--js is-hidden--no-js img-full"
-                                                data-plugin="appear " draggable="false">
-                                                <source
-                                                   data-srcset="media/cache/infrastructure_forest_xxxl/assets/images/media/infrastructure/7.forest/forest-3%40xxxl.webp"
-                                                   srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22340%22%20height=%22400%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20340%20400%22%3E%3C/svg%3E"
-                                                   media="(min-width: 1920px) and (min-height: 700px)" width="340"
-                                                   height="400">
-                                                <source
-                                                   data-srcset="media/cache/infrastructure_forest_xxl/assets/images/media/infrastructure/7.forest/forest-3%40xxxl.webp"
-                                                   srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22340%22%20height=%22400%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20340%20400%22%3E%3C/svg%3E"
-                                                   media="(min-width: 1440px) and (min-height: 700px)" width="340"
-                                                   height="400">
-                                                <source
-                                                   data-srcset="media/cache/infrastructure_forest_md/assets/images/media/infrastructure/7.forest/forest-3%40xxxl.webp"
-                                                   srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22340%22%20height=%22400%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20340%20400%22%3E%3C/svg%3E"
-                                                   media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                                   width="340" height="400">
-                                                <img
-                                                   data-src="media/cache/infrastructure_forest_xs/assets/images/media/infrastructure/7.forest/forest-3%40xxxl.webp"
-                                                   src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22340%22%20height=%22400%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20340%20400%22%3E%3C/svg%3E"
-                                                   alt="" width="340" height="400" draggable="false">
-                                             </picture>
-                                             <noscript>
-                                                <picture class=" img-full" draggable="false">
-                                                   <source
-                                                      srcset="media/cache/infrastructure_forest_xxxl/assets/images/media/infrastructure/7.forest/forest-3%40xxxl.webp"
-                                                      media="(min-width: 1920px) and (min-height: 700px)" width="340"
-                                                      height="400">
-                                                   <source
-                                                      srcset="media/cache/infrastructure_forest_xxl/assets/images/media/infrastructure/7.forest/forest-3%40xxxl.webp"
-                                                      media="(min-width: 1440px) and (min-height: 700px)" width="340"
-                                                      height="400">
-                                                   <source
-                                                      srcset="media/cache/infrastructure_forest_md/assets/images/media/infrastructure/7.forest/forest-3%40xxxl.webp"
-                                                      media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                                      width="340" height="400">
-                                                   <img
-                                                      src="media/cache/infrastructure_forest_xs/assets/images/media/infrastructure/7.forest/forest-3%40xxxl.webp"
-                                                      alt="" width="340" height="400" draggable="false">
-                                                </picture>
-                                             </noscript>
-                                          </div>
-                                       </div>
-                                    </div>
-                                    <div class="i-forest__slider-text js-forest-controller-selector"
-                                       data-plugin="contentAnimation" data-content-animation-fixed-height="false"
-                                       data-content-animation-animations='{
-                                          "changeShow": {"name": "text"},
-                                          "changeHide": {"name": "fadeOut", "duration": "fast"}
-                                          }' data-content-animation-plugins="controller events height counter">
-                                       <div class="content-animation">
-                                          <div data-content-animation-item="1" class="" aria-hidden="false">
-                                             <p class="text-c1 leading-trim">
-                                                Neutral palette<br>
-                                                of&nbsp;blossoms
-                                             </p>
-                                          </div>
-                                          <div data-content-animation-item="2" class="is-hidden" aria-hidden="true">
-                                             <p class="text-c1 leading-trim">
-                                                Private<br>
-                                                forest park
-                                             </p>
-                                          </div>
-                                          <div data-content-animation-item="3" class="is-hidden" aria-hidden="true">
-                                             <p class="text-c1 leading-trim">
-                                                Multiple<br>
-                                                forest layers
-                                             </p>
-                                          </div>
-                                       </div>
-                                       <div class="group group--small group--right mt-1">
-                                          <a class="btn btn--outline btn--sm btn--square js-content-animation-prev"
-                                             tabindex="0" role="button">
-                                             <span class="btn__content">
-                                                <span class="btn__icon ">
-                                                   <svg class="icon icon-arrow-left" width="14" height="16"
-                                                      aria-hidden="true" viewBox="0 0 14 16"
-                                                      style="--icon-width: 14; --icon-height: 16;">
-                                                      <use href="assets/images/icons.svg#arrow-left"
-                                                         xlink:href="assets/images/icons.svg#arrow-left"></use>
-                                                   </svg>
-                                                </span>
-                                             </span>
-                                          </a>
-                                          <a class="btn btn--outline btn--sm btn--square js-content-animation-next"
-                                             tabindex="0" role="button">
-                                             <span class="btn__content">
-                                                <span class="btn__icon ">
-                                                   <svg class="icon icon-arrow-right" width="14" height="16"
-                                                      aria-hidden="true" viewBox="0 0 14 16"
-                                                      style="--icon-width: 14; --icon-height: 16;">
-                                                      <use href="assets/images/icons.svg#arrow-right"
-                                                         xlink:href="assets/images/icons.svg#arrow-right"></use>
-                                                   </svg>
-                                                </span>
-                                             </span>
-                                          </a>
-                                       </div>
-                                    </div>
-                                 </div>
-                              </div>
-                              <div class="col col--xs-4 col--md-6 px-layout" data-reveal="text" data-plugin="parallax"
-                                 data-parallax-pattern="forestBottomClip">
-                                 <h3 class="h3 leading-trim">
-                                    Man-made forest garden features towering pine trees adorned with&nbsp;bushy crowns,
-                                    verdant juniper, and delicate clusters of&nbsp;fieldfares. Step
-                                    out&nbsp;of&nbsp;the&nbsp;shimmering shade into&nbsp;a&nbsp;forest clearing and hold
-                                    the&nbsp;sunshine in&nbsp;your hands.
-                                 </h3>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                  </div>
-                  <div class="i-forest__bottom-row flicker-fix is-hidden--lg-up" data-plugin="parallax"
-                     data-parallax-enable-mq="md-down" data-parallax-clamp="true"
-                     data-parallax-100-0='{"transform": "translateY(20%)"}'
-                     data-parallax-100-50='{"transform": "translateY(0%)"}'>
-                     <div class="i-forest__gradient">
-                        <div></div>
-                        <div></div>
-                     </div>
-                     <div class="p-relative px-layout">
-                        <div class="i-forest__slider mx-auto ui-background ui-light px-layout py-layout">
-                           <div class="i-forest__slider-image" data-plugin="contentAnimation"
-                              data-content-animation-animations='{
-                                 "changeShow": {"name": "imageClipIn", "duration": "slow"}
-                                 }' data-content-animation-plugins="controller height"
-                              data-content-animation-controller-selector=":root .js-forest-controller-selector">
-                              <div class="content-animation">
-                                 <div data-content-animation-item="1" class=" " aria-hidden="false">
-                                    <picture class="is-invisible--js is-hidden--no-js img-full" data-plugin="appear "
-                                       draggable="false">
-                                       <source
-                                          data-srcset="media/cache/infrastructure_forest_xxxl/assets/images/media/infrastructure/7.forest/forest-1%40xxxl.webp"
-                                          srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22340%22%20height=%22400%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20340%20400%22%3E%3C/svg%3E"
-                                          media="(min-width: 1920px) and (min-height: 700px)" width="340" height="400">
-                                       <source
-                                          data-srcset="media/cache/infrastructure_forest_xxl/assets/images/media/infrastructure/7.forest/forest-1%40xxxl.webp"
-                                          srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22340%22%20height=%22400%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20340%20400%22%3E%3C/svg%3E"
-                                          media="(min-width: 1440px) and (min-height: 700px)" width="340" height="400">
-                                       <source
-                                          data-srcset="media/cache/infrastructure_forest_md/assets/images/media/infrastructure/7.forest/forest-1%40xxxl.webp"
-                                          srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22340%22%20height=%22400%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20340%20400%22%3E%3C/svg%3E"
-                                          media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                          width="340" height="400">
-                                       <img
-                                          data-src="media/cache/infrastructure_forest_xs/assets/images/media/infrastructure/7.forest/forest-1%40xxxl.webp"
-                                          src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22340%22%20height=%22400%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20340%20400%22%3E%3C/svg%3E"
-                                          alt="" width="340" height="400" draggable="false">
-                                    </picture>
-                                    <noscript>
-                                       <picture class=" img-full" draggable="false">
-                                          <source
-                                             srcset="media/cache/infrastructure_forest_xxxl/assets/images/media/infrastructure/7.forest/forest-1%40xxxl.webp"
-                                             media="(min-width: 1920px) and (min-height: 700px)" width="340"
-                                             height="400">
-                                          <source
-                                             srcset="media/cache/infrastructure_forest_xxl/assets/images/media/infrastructure/7.forest/forest-1%40xxxl.webp"
-                                             media="(min-width: 1440px) and (min-height: 700px)" width="340"
-                                             height="400">
-                                          <source
-                                             srcset="media/cache/infrastructure_forest_md/assets/images/media/infrastructure/7.forest/forest-1%40xxxl.webp"
-                                             media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                             width="340" height="400">
-                                          <img
-                                             src="media/cache/infrastructure_forest_xs/assets/images/media/infrastructure/7.forest/forest-1%40xxxl.webp"
-                                             alt="" width="340" height="400" draggable="false">
-                                       </picture>
-                                    </noscript>
-                                 </div>
-                                 <div data-content-animation-item="2" class="is-hidden " aria-hidden="true">
-                                    <picture class="is-invisible--js is-hidden--no-js img-full" data-plugin="appear "
-                                       draggable="false">
-                                       <source
-                                          data-srcset="media/cache/infrastructure_forest_xxxl/assets/images/media/infrastructure/7.forest/forest-2%40xxxl.webp"
-                                          srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22340%22%20height=%22400%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20340%20400%22%3E%3C/svg%3E"
-                                          media="(min-width: 1920px) and (min-height: 700px)" width="340" height="400">
-                                       <source
-                                          data-srcset="media/cache/infrastructure_forest_xxl/assets/images/media/infrastructure/7.forest/forest-2%40xxxl.webp"
-                                          srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22340%22%20height=%22400%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20340%20400%22%3E%3C/svg%3E"
-                                          media="(min-width: 1440px) and (min-height: 700px)" width="340" height="400">
-                                       <source
-                                          data-srcset="media/cache/infrastructure_forest_md/assets/images/media/infrastructure/7.forest/forest-2%40xxxl.webp"
-                                          srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22340%22%20height=%22400%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20340%20400%22%3E%3C/svg%3E"
-                                          media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                          width="340" height="400">
-                                       <img
-                                          data-src="media/cache/infrastructure_forest_xs/assets/images/media/infrastructure/7.forest/forest-2%40xxxl.webp"
-                                          src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22340%22%20height=%22400%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20340%20400%22%3E%3C/svg%3E"
-                                          alt="" width="340" height="400" draggable="false">
-                                    </picture>
-                                    <noscript>
-                                       <picture class=" img-full" draggable="false">
-                                          <source
-                                             srcset="media/cache/infrastructure_forest_xxxl/assets/images/media/infrastructure/7.forest/forest-2%40xxxl.webp"
-                                             media="(min-width: 1920px) and (min-height: 700px)" width="340"
-                                             height="400">
-                                          <source
-                                             srcset="media/cache/infrastructure_forest_xxl/assets/images/media/infrastructure/7.forest/forest-2%40xxxl.webp"
-                                             media="(min-width: 1440px) and (min-height: 700px)" width="340"
-                                             height="400">
-                                          <source
-                                             srcset="media/cache/infrastructure_forest_md/assets/images/media/infrastructure/7.forest/forest-2%40xxxl.webp"
-                                             media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                             width="340" height="400">
-                                          <img
-                                             src="media/cache/infrastructure_forest_xs/assets/images/media/infrastructure/7.forest/forest-2%40xxxl.webp"
-                                             alt="" width="340" height="400" draggable="false">
-                                       </picture>
-                                    </noscript>
-                                 </div>
-                                 <div data-content-animation-item="3" class="is-hidden " aria-hidden="true">
-                                    <picture class="is-invisible--js is-hidden--no-js img-full" data-plugin="appear "
-                                       draggable="false">
-                                       <source
-                                          data-srcset="media/cache/infrastructure_forest_xxxl/assets/images/media/infrastructure/7.forest/forest-3%40xxxl.webp"
-                                          srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22340%22%20height=%22400%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20340%20400%22%3E%3C/svg%3E"
-                                          media="(min-width: 1920px) and (min-height: 700px)" width="340" height="400">
-                                       <source
-                                          data-srcset="media/cache/infrastructure_forest_xxl/assets/images/media/infrastructure/7.forest/forest-3%40xxxl.webp"
-                                          srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22340%22%20height=%22400%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20340%20400%22%3E%3C/svg%3E"
-                                          media="(min-width: 1440px) and (min-height: 700px)" width="340" height="400">
-                                       <source
-                                          data-srcset="media/cache/infrastructure_forest_md/assets/images/media/infrastructure/7.forest/forest-3%40xxxl.webp"
-                                          srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22340%22%20height=%22400%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20340%20400%22%3E%3C/svg%3E"
-                                          media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                          width="340" height="400">
-                                       <img
-                                          data-src="media/cache/infrastructure_forest_xs/assets/images/media/infrastructure/7.forest/forest-3%40xxxl.webp"
-                                          src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22340%22%20height=%22400%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20340%20400%22%3E%3C/svg%3E"
-                                          alt="" width="340" height="400" draggable="false">
-                                    </picture>
-                                    <noscript>
-                                       <picture class=" img-full" draggable="false">
-                                          <source
-                                             srcset="media/cache/infrastructure_forest_xxxl/assets/images/media/infrastructure/7.forest/forest-3%40xxxl.webp"
-                                             media="(min-width: 1920px) and (min-height: 700px)" width="340"
-                                             height="400">
-                                          <source
-                                             srcset="media/cache/infrastructure_forest_xxl/assets/images/media/infrastructure/7.forest/forest-3%40xxxl.webp"
-                                             media="(min-width: 1440px) and (min-height: 700px)" width="340"
-                                             height="400">
-                                          <source
-                                             srcset="media/cache/infrastructure_forest_md/assets/images/media/infrastructure/7.forest/forest-3%40xxxl.webp"
-                                             media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                             width="340" height="400">
-                                          <img
-                                             src="media/cache/infrastructure_forest_xs/assets/images/media/infrastructure/7.forest/forest-3%40xxxl.webp"
-                                             alt="" width="340" height="400" draggable="false">
-                                       </picture>
-                                    </noscript>
-                                 </div>
-                              </div>
-                           </div>
-                           <div class="i-forest__slider-text js-forest-controller-selector"
-                              data-plugin="contentAnimation" data-content-animation-fixed-height="false"
-                              data-content-animation-animations='{
-                                 "changeShow": {"name": "text"},
-                                 "changeHide": {"name": "fadeOut", "duration": "fast"}
-                                 }' data-content-animation-plugins="controller events height counter">
-                              <div class="content-animation">
-                                 <div data-content-animation-item="1" class="" aria-hidden="false">
-                                    <p class="text-c1 leading-trim">
-                                       Neutral palette<br>
-                                       of&nbsp;blossoms
-                                    </p>
-                                 </div>
-                                 <div data-content-animation-item="2" class="is-hidden" aria-hidden="true">
-                                    <p class="text-c1 leading-trim">
-                                       Private<br>
-                                       forest park
-                                    </p>
-                                 </div>
-                                 <div data-content-animation-item="3" class="is-hidden" aria-hidden="true">
-                                    <p class="text-c1 leading-trim">
-                                       Multiple<br>
-                                       forest layers
-                                    </p>
-                                 </div>
-                              </div>
-                              <div class="group group--small group--right mt-1">
-                                 <a class="btn btn--outline btn--sm btn--square js-content-animation-prev" tabindex="0"
-                                    role="button">
-                                    <span class="btn__content">
-                                       <span class="btn__icon ">
-                                          <svg class="icon icon-arrow-left" width="14" height="16" aria-hidden="true"
-                                             viewBox="0 0 14 16" style="--icon-width: 14; --icon-height: 16;">
-                                             <use href="assets/images/icons.svg#arrow-left"
-                                                xlink:href="assets/images/icons.svg#arrow-left"></use>
-                                          </svg>
-                                       </span>
-                                    </span>
-                                 </a>
-                                 <a class="btn btn--outline btn--sm btn--square js-content-animation-next" tabindex="0"
-                                    role="button">
-                                    <span class="btn__content">
-                                       <span class="btn__icon ">
-                                          <svg class="icon icon-arrow-right" width="14" height="16" aria-hidden="true"
-                                             viewBox="0 0 14 16" style="--icon-width: 14; --icon-height: 16;">
-                                             <use href="assets/images/icons.svg#arrow-right"
-                                                xlink:href="assets/images/icons.svg#arrow-right"></use>
-                                          </svg>
-                                       </span>
-                                    </span>
-                                 </a>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div class="ui-dark p-relative mt-2 pb-4 px-layout">
-                        <h3 class="h3 leading-trim">
-                           Man-made forest garden features towering pine trees adorned with&nbsp;bushy crowns, verdant
-                           juniper, and delicate clusters of&nbsp;fieldfares. Step out&nbsp;of&nbsp;the&nbsp;shimmering
-                           shade into&nbsp;a&nbsp;forest clearing and hold the&nbsp;sunshine in&nbsp;your hands.
-                        </h3>
-                     </div>
-                  </div>
-                  <div
-                     class="ui-dark i-terrace p-relative sticky sticky--full-height  sticky--under-previous sticky--under-next sticky--under-next:lg-up"
-                     id="i-terrace" data-scroll-snap-point='[{ "viewport": 0, "element": 33.3}]'>
-                     <div data-themed-class="ui-dark" class="i-anchor"></div>
-                     <div class="sticky__layer sticky__layer--sticky sticky--full-height" data-scroll data-scroll-sticky
-                        data-scroll-target="#i-terrace">
-                        <div class="i-terrace__background background background--cover">
-                           <picture class="is-invisible--js is-hidden--no-js img-cover" data-plugin="appear "
-                              draggable="false">
-                              <source
-                                 data-srcset="media/cache/infrastructure_terrace_xxxl/assets/images/media/infrastructure/8.terrace/terrace-md%40xxxl.webp"
-                                 srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%221440%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%201440%20900%22%3E%3C/svg%3E"
-                                 media="(min-width: 1920px) and (min-height: 700px)" width="1440" height="900">
-                              <source
-                                 data-srcset="media/cache/infrastructure_terrace_xxl/assets/images/media/infrastructure/8.terrace/terrace-md%40xxxl.webp"
-                                 srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%221440%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%201440%20900%22%3E%3C/svg%3E"
-                                 media="(min-width: 1440px) and (min-height: 700px)" width="1440" height="900">
-                              <source
-                                 data-srcset="media/cache/infrastructure_terrace_md/assets/images/media/infrastructure/8.terrace/terrace-md%40xxxl.webp"
-                                 srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%221440%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%201440%20900%22%3E%3C/svg%3E"
-                                 media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                 width="1440" height="900">
-                              <img
-                                 data-src="media/cache/infrastructure_terrace_xs/assets/images/media/infrastructure/8.terrace/terrace-xs%40xs.webp"
-                                 src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%221280%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%201280%22%3E%3C/svg%3E"
-                                 alt="" width="720" height="1280" draggable="false">
-                           </picture>
-                           <noscript>
-                              <picture class=" img-cover" draggable="false">
-                                 <source
-                                    srcset="media/cache/infrastructure_terrace_xxxl/assets/images/media/infrastructure/8.terrace/terrace-md%40xxxl.webp"
-                                    media="(min-width: 1920px) and (min-height: 700px)" width="1440" height="900">
-                                 <source
-                                    srcset="media/cache/infrastructure_terrace_xxl/assets/images/media/infrastructure/8.terrace/terrace-md%40xxxl.webp"
-                                    media="(min-width: 1440px) and (min-height: 700px)" width="1440" height="900">
-                                 <source
-                                    srcset="media/cache/infrastructure_terrace_md/assets/images/media/infrastructure/8.terrace/terrace-md%40xxxl.webp"
-                                    media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                    width="1440" height="900">
-                                 <img
-                                    src="media/cache/infrastructure_terrace_xs/assets/images/media/infrastructure/8.terrace/terrace-xs%40xs.webp"
-                                    alt="" width="720" height="1280" draggable="false">
-                              </picture>
-                           </noscript>
-                        </div>
-                        <div
-                           class="i-terrace__title p-relative pt-2.5 pt-2:lg offset--lg-5 col--lg-7 pl-layout pl-0:lg pr-layout text-right text-left:lg"
-                           data-reveal="title">
-                           <p class="h0 leading-trim text-right:lg">
-                              Panoramic<br>Terraces
-                           </p>
-                        </div>
-                        <div class="i-terrace__text" data-reveal="text">
-                           <p class="leading-trim">
-                              Light plays delicately across&nbsp;the&nbsp;viewing terraces, hiding among&nbsp;flowers,
-                              shimmering in&nbsp;treetops, arranging a&nbsp;quiet dance of&nbsp;shadows. Let nothing
-                              distract you from&nbsp;the&nbsp;twinkle of&nbsp;distant stars or the&nbsp;loving sparks
-                              in&nbsp;the&nbsp;eyes of&nbsp;your close ones.
-                           </p>
-                        </div>
-                        <div class="i-terrace__pins">
-                           <div class="i-terrace__pin i-terrace__pin--1"
-                              style="--left: 33.333%; --top: 68.444%; --left-mobile: 12.777%; --top-mobile: 73.125%;">
-                              <span class="btn i-terrace__pin-button btn--square btn--outline">
-                                 <span class="btn__content">
-                                    <span class="btn__icon ">
-                                       <svg class="icon icon-flower" width="16" height="16" aria-hidden="true"
-                                          viewBox="0 0 16 16" style="--icon-width: 16; --icon-height: 16;">
-                                          <use href="assets/images/icons.svg#flower"
-                                             xlink:href="assets/images/icons.svg#flower"></use>
-                                       </svg>
-                                    </span>
-                                 </span>
-                              </span>
-                              <div class="i-terrace__pin-tooltip px-0.5 pt-3 pb-layout pb-0.5:lg ui-dark ui-background"
-                                 data-reveal="text">
-                                 <p class="text-c2 leading-trim">
-                                    Decorative climbing plants
-                                 </p>
-                              </div>
-                           </div>
-                           <div class="i-terrace__pin i-terrace__pin--2"
-                              style="--left: 40.97222%; --top: 53.33333%; --left-mobile: 30.277%; --top-mobile: 53.906%;">
-                              <span class="btn i-terrace__pin-button btn--square btn--outline">
-                                 <span class="btn__content">
-                                    <span class="btn__icon ">
-                                       <svg class="icon icon-glass" width="16" height="16" aria-hidden="true"
-                                          viewBox="0 0 16 16" style="--icon-width: 16; --icon-height: 16;">
-                                          <use href="assets/images/icons.svg#glass"
-                                             xlink:href="assets/images/icons.svg#glass"></use>
-                                       </svg>
-                                    </span>
-                                 </span>
-                              </span>
-                              <div class="i-terrace__pin-tooltip px-0.5 pt-3 pb-layout pb-0.5:lg ui-dark ui-background"
-                                 data-reveal="text">
-                                 <p class="text-c2 leading-trim">
-                                    Transparent panoramic railing
-                                 </p>
-                              </div>
-                           </div>
-                           <div class="i-terrace__pin i-terrace__pin--3"
-                              style="--left: 67.36111%; --top: 70%; --left-mobile: 81.944%; --top-mobile: 71.093%;">
-                              <span class="btn i-terrace__pin-button btn--square btn--outline">
-                                 <span class="btn__content">
-                                    <span class="btn__icon ">
-                                       <svg class="icon icon-light" width="16" height="16" aria-hidden="true"
-                                          viewBox="0 0 16 16" style="--icon-width: 16; --icon-height: 16;">
-                                          <use href="assets/images/icons.svg#light"
-                                             xlink:href="assets/images/icons.svg#light"></use>
-                                       </svg>
-                                    </span>
-                                 </span>
-                              </span>
-                              <div class="i-terrace__pin-tooltip px-0.5 pt-3 pb-layout pb-0.5:lg ui-dark ui-background"
-                                 data-reveal="text">
-                                 <p class="text-c2 leading-trim">
-                                    Integrated lighting
-                                 </p>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                  </div>
-                  <div
-                     class="ui-dark ui-light-background i-parking sticky sticky--full-height sticky--under-previous sticky--under-next sticky--under-next:lg-up"
-                     id="i-parking" data-scroll-snap-point='[
-                        {"viewport": -100, "element": 0},
-                        {"viewport": -150, "element": 0},
-                        {"viewport": -180, "element": 0}
-                        ]'>
-                     <div data-themed-class="ui-dark" class="i-anchor"></div>
-                     <div class="is-hidden--md-down" data-themed-class='{"left": "ui-dark", "right": "ui-light"} '
-                        class="i-anchor-half"></div>
-                     <div class="sticky__layer sticky__layer--sticky sticky--full-height" data-scroll data-scroll-sticky
-                        data-scroll-target="#i-parking">
-                        <div class="i-parking__content px-layout py-1 p-relative" data-plugin="parallax"
-                           data-parallax-clamp="true" data-parallax-measure-selector=".sticky"
-                           data-parallax-enable-mq="md-down" data-parallax--100-0='{"height": "calc(100 * var(--svh))"}'
-                           data-parallax--150-0='{"height": "calc(65 * var(--svh))"}'>
-                           <div class="background background--cover" data-plugin="parallax"
-                              data-parallax-pattern="parkingImage">
-                              <picture class="is-invisible--js is-hidden--no-js img-cover parallax-image-move"
-                                 data-plugin="appear " draggable="false">
-                                 <source
-                                    data-srcset="media/cache/infrastructure_parking_xxxl/assets/images/media/infrastructure/9.parking/parking-md%40xxxl.webp"
-                                    srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%221440%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%201440%20900%22%3E%3C/svg%3E"
-                                    media="(min-width: 1920px) and (min-height: 700px)" width="1440" height="900">
-                                 <source
-                                    data-srcset="media/cache/infrastructure_parking_xxl/assets/images/media/infrastructure/9.parking/parking-md%40xxxl.webp"
-                                    srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%221440%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%201440%20900%22%3E%3C/svg%3E"
-                                    media="(min-width: 1440px) and (min-height: 700px)" width="1440" height="900">
-                                 <source
-                                    data-srcset="media/cache/infrastructure_parking_md/assets/images/media/infrastructure/9.parking/parking-md%40xxxl.webp"
-                                    srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%221440%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%201440%20900%22%3E%3C/svg%3E"
-                                    media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                    width="1440" height="900">
-                                 <img
-                                    data-src="media/cache/infrastructure_parking_xs/assets/images/media/infrastructure/9.parking/parking-xs%40xs.webp"
-                                    src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%221440%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%201440%20900%22%3E%3C/svg%3E"
-                                    alt="" width="1440" height="900" data-plugin="parallax"
-                                    data-parallax-enable-mq="lg-up" data-parallax-clamp="true"
-                                    data-parallax-100-0="{&quot;transform&quot;: &quot;scale(1.2)&quot;}"
-                                    data-parallax-0-300="{&quot;transform&quot;: &quot;scale(1.0)&quot;}"
-                                    draggable="false">
-                              </picture>
-                              <noscript>
-                                 <picture class=" img-cover parallax-image-move" draggable="false">
-                                    <source
-                                       srcset="media/cache/infrastructure_parking_xxxl/assets/images/media/infrastructure/9.parking/parking-md%40xxxl.webp"
-                                       media="(min-width: 1920px) and (min-height: 700px)" width="1440" height="900">
-                                    <source
-                                       srcset="media/cache/infrastructure_parking_xxl/assets/images/media/infrastructure/9.parking/parking-md%40xxxl.webp"
-                                       media="(min-width: 1440px) and (min-height: 700px)" width="1440" height="900">
-                                    <source
-                                       srcset="media/cache/infrastructure_parking_md/assets/images/media/infrastructure/9.parking/parking-md%40xxxl.webp"
-                                       media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                       width="1440" height="900">
-                                    <img
-                                       src="media/cache/infrastructure_parking_xs/assets/images/media/infrastructure/9.parking/parking-xs%40xs.webp"
-                                       alt="" width="1440" height="900" data-plugin="parallax"
-                                       data-parallax-enable-mq="lg-up" data-parallax-clamp="true"
-                                       data-parallax-100-0="{&quot;transform&quot;: &quot;scale(1.2)&quot;}"
-                                       data-parallax-0-300="{&quot;transform&quot;: &quot;scale(1.0)&quot;}"
-                                       draggable="false">
-                                 </picture>
-                              </noscript>
-                           </div>
-                           <div class="i-parking__caption p-relative" data-plugin="parallax"
-                              data-parallax-pattern="parkingCaption" data-reveal="text">
-                              <h2 class="h0 leading-trim mt-0.5 mt-0:lg text-right text-left:lg">
-                                 Park-like&nbsp;Parking
-                              </h2>
-                           </div>
-                        </div>
-                        <div
-                           class="i-parking__text col col--lg-6 mr-0 ml-auto ui-light px-layout py-layout is-hidden--md-down"
-                           data-plugin="parallax" data-parallax-pattern="parkingText">
-                           <div class="i-parking__text-text">
-                              <p class="leading-trim">
-                                 At&nbsp;BST Developers, everything has been marked by&nbsp;designer’s hand that turned
-                                 utility
-                                 spaces aesthetic objects. Our two-level designer car park is framed
-                                 with&nbsp;a&nbsp;natural stone fence, its textures subtly accentuated
-                                 by&nbsp;a&nbsp;chain of&nbsp;opalescent sconces. Encircled by&nbsp;trees and dramatic
-                                 silhouettes of&nbsp;flowerbeds, this parking will make your car sparkle
-                                 like&nbsp;a&nbsp;jewel meant for&nbsp;the&nbsp;opulent lifestyle.
-                              </p>
-                           </div>
-                           <div>
-                              <div class="i-parking__list-item  py-0.5:lg">
-                                 <p class="h3 leading-trim">
-                                    Designed interior
-                                 </p>
-                              </div>
-                              <div class="i-parking__list-item  py-0.5:lg">
-                                 <p class="h3 leading-trim">
-                                    Two levels
-                                 </p>
-                              </div>
-                              <div class="i-parking__list-item  pt-0.5:lg">
-                                 <p class="h3 leading-trim">
-                                    176 parking spaces
-                                 </p>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                  </div>
-                  <div
-                     class="i-parking__text ui-light-background col col--lg-6 mr-0 ml-auto ui-light px-layout pt-1 pb-3 is-hidden--lg-up"
-                     data-themed-class="ui-light">
-                     <div class="i-parking__text-text mb-2">
-                        <p class="leading-trim">
-                           At&nbsp;BST Developers, everything has been marked by&nbsp;designer’s hand that turned
-                           utility
-                           spaces aesthetic objects. Our two-level designer car park is framed with&nbsp;a&nbsp;natural
-                           stone fence, its textures subtly accentuated by&nbsp;a&nbsp;chain of&nbsp;opalescent sconces.
-                           Encircled by&nbsp;trees and dramatic silhouettes of&nbsp;flowerbeds, this parking will make
-                           your car sparkle like&nbsp;a&nbsp;jewel meant for&nbsp;the&nbsp;opulent lifestyle.
-                        </p>
-                     </div>
-                     <div class="i-parking__list-item  py-1 py-0.5:lg">
-                        <p class="h3 leading-trim">
-                           Designed interior
-                        </p>
-                     </div>
-                     <div class="i-parking__list-item  py-1 py-0.5:lg">
-                        <p class="h3 leading-trim">
-                           Two levels
-                        </p>
-                     </div>
-                     <div class="i-parking__list-item  pt-1 pt-0.5:lg">
-                        <p class="h3 leading-trim">
-                           176 parking spaces
-                        </p>
-                     </div>
-                  </div>
-                  <div
-                     class="ui-dark ui-background-light more-block  sticky sticky:lg-up sticky--full-height sticky--under-previous"
-                     id="i-more" data-scroll-snap-point='[{ "viewport": 0, "element": 0}]' data-plugin="reveal">
-                     <div data-themed-class="ui-dark" class="i-anchor"></div>
-                     <div class="sticky__layer sticky__layer--sticky sticky--full-height" data-scroll data-scroll-sticky
-                        data-scroll-target="#i-more">
-                        <div class="more-block__content py-6 py-layout:lg p-relative">
-                           <div class="background background--cover ">
-                              <picture class="is-invisible--js is-hidden--no-js img-cover parallax-image-move"
-                                 data-plugin="appear " draggable="false">
-                                 <source
-                                    data-srcset="media/cache/infrastructure_more_xxxl/assets/images/media/infrastructure/10.more/more-md-1%40xxxl.webp"
-                                    srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%221440%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%201440%20900%22%3E%3C/svg%3E"
-                                    media="(min-width: 1920px) and (min-height: 700px)" width="1440" height="900">
-                                 <source
-                                    data-srcset="media/cache/infrastructure_more_xxl/assets/images/media/infrastructure/10.more/more-md-1%40xxxl.webp"
-                                    srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%221440%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%201440%20900%22%3E%3C/svg%3E"
-                                    media="(min-width: 1440px) and (min-height: 700px)" width="1440" height="900">
-                                 <source
-                                    data-srcset="media/cache/infrastructure_more_md/assets/images/media/infrastructure/10.more/more-md-1%40xxxl.webp"
-                                    srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%221440%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%201440%20900%22%3E%3C/svg%3E"
-                                    media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                    width="1440" height="900">
-                                 <img
-                                    data-src="media/cache/infrastructure_more_xs/assets/images/media/infrastructure/10.more/more-xs-1.webp"
-                                    src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%22840%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%20840%22%3E%3C/svg%3E"
-                                    alt="" width="720" height="840" data-plugin="parallax"
-                                    data-parallax-enable-mq="null" data-parallax-clamp="true"
-                                    data-parallax-100-0="{&quot;transform&quot;: &quot;scale(1.2)&quot;}"
-                                    data-parallax--100-0="{&quot;transform&quot;: &quot;scale(1.0)&quot;}"
-                                    draggable="false">
-                              </picture>
-                              <noscript>
-                                 <picture class=" img-cover parallax-image-move" draggable="false">
-                                    <source
-                                       srcset="media/cache/infrastructure_more_xxxl/assets/images/media/infrastructure/10.more/more-md-1%40xxxl.webp"
-                                       media="(min-width: 1920px) and (min-height: 700px)" width="1440" height="900">
-                                    <source
-                                       srcset="media/cache/infrastructure_more_xxl/assets/images/media/infrastructure/10.more/more-md-1%40xxxl.webp"
-                                       media="(min-width: 1440px) and (min-height: 700px)" width="1440" height="900">
-                                    <source
-                                       srcset="media/cache/infrastructure_more_md/assets/images/media/infrastructure/10.more/more-md-1%40xxxl.webp"
-                                       media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                       width="1440" height="900">
-                                    <img
-                                       src="media/cache/infrastructure_more_xs/assets/images/media/infrastructure/10.more/more-xs-1.webp"
-                                       alt="" width="720" height="840" data-plugin="parallax"
-                                       data-parallax-enable-mq="null" data-parallax-clamp="true"
-                                       data-parallax-100-0="{&quot;transform&quot;: &quot;scale(1.2)&quot;}"
-                                       data-parallax--100-0="{&quot;transform&quot;: &quot;scale(1.0)&quot;}"
-                                       draggable="false">
-                                 </picture>
-                              </noscript>
-                           </div>
-                           <div class="pt-2:lg more-block__caption text-right px-layout">
-                              <div class="text-c1 leading-trim p-relative " data-reveal="text"
-                                 data-reveal-distance="100px 0px">
-                                 <p>
-                                    Natural Oasis in&nbsp;the&nbsp;heart of&nbsp;the&nbsp;City
-                                 </p>
-                              </div>
-                              <h3 class="g1 leading-trim mt-0.3 mt-0:lg p-relative " data-reveal="text"
-                                 data-reveal-distance="100px 0px">
-                                 Location
-                              </h3>
-                              <a class="btn more-block__button btn--outline btn--square btn--lg " href="location.html"
-                                 data-reveal="fade-in" data-reveal-distance="100px 0px">
-                                 <span class="btn__content">
-                                    <span class="btn__icon ">
-                                       <svg class="icon icon-arrow-right" width="17" height="16" aria-hidden="true"
-                                          viewBox="0 0 17 16" style="--icon-width: 17; --icon-height: 16;">
-                                          <use href="assets/images/icons.svg#arrow-right"
-                                             xlink:href="assets/images/icons.svg#arrow-right"></use>
-                                       </svg>
-                                    </span>
-                                 </span>
-                              </a>
-                           </div>
-                        </div>
-                     </div>
-                  </div> -->
                </section>
             </main>
             <?php $this->load->view('common/footer'); ?>

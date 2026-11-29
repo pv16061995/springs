@@ -39,26 +39,22 @@
 
             <div class="page-content js-page-content">
                 <main id="top">
-                    <section class="section ui-dark" data-scroll-section
-                        data-themed-class="ui-dak">
+                    <section class="section ui-dark" data-scroll-section data-themed-class="ui-dak">
                         <div class="project-green-bhoomi ">
-                            <div class="project-hero-section bgimage">
+                            <?php if(!empty($intro)): ?>
+                            <div class="project-hero-section bgimage" style="background-image: linear-gradient(90deg,rgba(0, 75, 65, 0.95) 0%,rgba(0, 85, 72, 0.85) 4%,rgba(0, 85, 72, 0.65) 21%,transparent 82%) ,    url('<?php echo base_url($intro['image_xxxl']); ?>');">
                                 <div class="row row--middle-lg">
                                     <div class="col col--lg-6 col--md-6 col--12 project-hero-content pl-1">
                                         <div class="tag-container">
                                             <span class="tag-line"></span>
-                                            <span class="tag-text">INVESTOR GUIDE</span>
+                                            <span class="tag-text"><?php echo !empty($intro['title']) ? $intro['title'] : ''; ?></span>
                                         </div>
-                                        <h1 class="h1  ml-1 leading-trim">
-                                            A Smarter
-                                        </h1>
-                                          <h1 class="h1 ml-1 leading-trim">
-                                            Tomorrow
-                                        </h1>
-                                         <h1 class="h1 ml-1 leading-trim" data-reveal="text" style="color: #d7ab3e !important;">Begins Here.</h1>
-
+                                        <!-- <h1 class="h1  ml-1 leading-trim">A Smarter</h1>
+                                        <h1 class="h1 ml-1 leading-trim">Tomorrow</h1>
+                                        <h1 class="h1 ml-1 leading-trim" data-reveal="text" style="color: #d7ab3e !important;">Begins Here.</h1> -->
+                                        <h1 class="h1  ml-1 leading-trim"><?php echo $intro['sub_title']; ?></h1>
                                         <p class="fs24 leading-trim  ml-1 pt-0.5 pb-0.5">
-                                            Explore opportunities, growth potential and <br> a future-ready destination with BST.
+                                             <?php echo $intro['description']; ?>
                                         </p>
 
                                         <!-- <div class="project-actions  ml-1 ">
@@ -87,7 +83,7 @@
                                     </div>
                                 </div>
                             </div>
-
+                            <?php endif; ?>
                             <div class="project-360 bgclwht">
                                 <div class="row row--middle-lg">
                                     <div class="col col--lg-6 col--md-6 col--12 project-about-content pl-1">
@@ -95,7 +91,6 @@
                                             <span class="tag-line"></span>
                                             <span class="tag-text" style="color: #162d24;">WHY BST?</span>
                                         </div>
-                                        
                                         <h2 class="h1 leading-trim blkfc pt-1 pb-1">
                                             Built for <br>Long-Term Value
                                         </h2>
@@ -198,56 +193,56 @@
                                         </div>
                                         <!-- RIGHT: THREE VISIBLE IMAGES -->
                                        
-<div class="slider-area">
-    <div class="vertical-slider" id="verticalSlider">
-        <div class="vertical-track" id="verticalTrack">
+                                    <div class="slider-area">
+                                        <div class="vertical-slider" id="verticalSlider">
+                                            <div class="vertical-track" id="verticalTrack">
 
-            <!-- Bhiwadi: 2 Images -->
-            <div class="slide">
-                <img src="assets/images/media/investor_guide/bhiwadi/xxxl.webp"
-                     alt="Bhiwadi real estate development">
-            </div>
+                                                <!-- Bhiwadi: 2 Images -->
+                                                <div class="slide">
+                                                    <img src="assets/images/media/investor_guide/bhiwadi/xxxl.webp"
+                                                        alt="Bhiwadi real estate development">
+                                                </div>
 
-            <div class="slide">
-                <img src="assets/images/media/investor_guide/bhiwadi/xxxl_1.webp"
-                     alt="Bhiwadi industrial warehouse">
-            </div>
+                                                <div class="slide">
+                                                    <img src="assets/images/media/investor_guide/bhiwadi/xxxl_1.webp"
+                                                        alt="Bhiwadi industrial warehouse">
+                                                </div>
 
-            <!-- Gurgaon: 2 Images -->
-            <div class="slide">
-                <img src="assets/images/media/investor_guide/gurgoan/xxxl.webp"
-                     alt="Gurgaon commercial office">
-            </div>
+                                                <!-- Gurgaon: 2 Images -->
+                                                <div class="slide">
+                                                    <img src="assets/images/media/investor_guide/gurgoan/xxxl.webp"
+                                                        alt="Gurgaon commercial office">
+                                                </div>
 
-            <div class="slide">
-                <img src="assets/images/media/investor_guide/gurgoan/xxxl_1.webp"
-                     alt="Gurgaon residential property">
-            </div>
+                                                <div class="slide">
+                                                    <img src="assets/images/media/investor_guide/gurgoan/xxxl_1.webp"
+                                                        alt="Gurgaon residential property">
+                                                </div>
 
-            <!-- Jhajjar: 2 Images -->
-            <div class="slide">
-                <img src="assets/images/media/investor_guide/jhajjar/xxxl.webp"
-                     alt="Jhajjar real estate development">
-            </div>
+                                                <!-- Jhajjar: 2 Images -->
+                                                <div class="slide">
+                                                    <img src="assets/images/media/investor_guide/jhajjar/xxxl.webp"
+                                                        alt="Jhajjar real estate development">
+                                                </div>
 
-            <div class="slide">
-                <img src="assets/images/media/investor_guide/jhajjar/xxxl_1.webp"
-                     alt="Jhajjar industrial warehouse">
-            </div>
+                                                <div class="slide">
+                                                    <img src="assets/images/media/investor_guide/jhajjar/xxxl_1.webp"
+                                                        alt="Jhajjar industrial warehouse">
+                                                </div>
 
-        </div>
-    </div>
+                                            </div>
+                                        </div>
 
-    <div class="slider-buttons">
-        <button type="button" id="prevBtn" aria-label="Previous slide">
-            &uarr;
-        </button>
+                                        <div class="slider-buttons">
+                                            <button type="button" id="prevBtn" aria-label="Previous slide">
+                                                &uarr;
+                                            </button>
 
-        <button type="button" id="nextBtn" aria-label="Next slide">
-            &darr;
-        </button>
-    </div>
-</div>
+                                            <button type="button" id="nextBtn" aria-label="Next slide">
+                                                &darr;
+                                            </button>
+                                        </div>
+                                    </div>
 
                                     </section>
                                       <div class="col col--lg-12 col--md-12 col--12 pr-1 pl-1 pt-0.5">

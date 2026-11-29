@@ -40,27 +40,23 @@
                                         <div></div>
                                         <div></div>
                                     </div>
+                                     <?php if(!empty($intro)): ?>
                                     <div class="lo-intro__content h1 px-layout py-layout p-relative overlayshadow" data-plugin="parallax" data-parallax-clamp="true" data-parallax-measure-selector=".sticky" data-parallax-enable-mq="md-down" data-parallax-0-0='{"height": "100svh"}' data-parallax--50-0='{"height": "60svh"}'>
                                         <div class="background background--cover" data-plugin="parallax" data-parallax-enable-mq="lg-up" data-parallax-clamp="true" data-parallax-measure-selector=".sticky" data-parallax-0-0='{"clip-path": "polygon(0% 0%, 100% 0%, 100% calc(100% - var(--space-bottom) * 0), 0% calc(100% - var(--space-bottom) * 0))"}'
                                         data-parallax--100-0='{"clip-path": "polygon(50% 0%, 89% 0%, 89% calc(100% - var(--space-bottom) * 1), 50% calc(100% - var(--space-bottom) * 1))"}' data-parallax--200-0='{"clip-path": "polygon(52% 0%, 87% 0%, 87% calc(98% - var(--space-bottom) * 1), 52% calc(98% - var(--space-bottom) * 1))"}'>
                                             <picture class=" img-cover" data-parallax-enable-mq="lg-up" data-parallax-clamp="true" data-parallax-measure-selector=".sticky" data-parallax-0-0="{ &quot;transform&quot;: &quot;scale(1.1)&quot;}" data-parallax--100-0="{ &quot;transform&quot;: &quot;scale(1.02)&quot;}"
                                             data-parallax--200-0="{ &quot;transform&quot;: &quot;scale(1)&quot;}" data-plugin=" parallax" draggable="false" style="width: 96% !important;">
-                                                <source srcset="assets/images/g-bg.jpg" media="(min-width: 1920px) and (min-height: 700px)" width="1920" height="1180 ">
-                                                <source srcset="assets/images/g-bg.jpg" media="(min-width: 1440px) and (min-height: 700px)" width="1440" height="900">
-                                                <source srcset="assets/images/g-bg.jpg" media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)" width="1440" height="900">
-                                                <img src="assets/images/g-bg.jpg" alt="" width="1440" height="900" decoding="async" fetchpriority="high" data-reveal="image-zoom" draggable="false">
+                                                <source srcset="<?php echo $intro['image_xxxl'];?>" media="(min-width: 1920px) and (min-height: 700px)" width="1920" height="1180 ">
+                                                <source srcset="<?php echo $intro['image_xxl'];?>" media="(min-width: 1440px) and (min-height: 700px)" width="1440" height="900">
+                                                <source srcset="<?php echo $intro['image_md'];?>" media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)" width="1440" height="900">
+                                                <img src="<?php echo $intro['image_xs'];?>" alt="" width="1440" height="900" decoding="async" fetchpriority="high" data-reveal="image-zoom" draggable="false">
                                             </picture>
                                             <div class="dim is-hidden--md-down"></div>
                                         </div>
                                         <div class="lo-intro__caption p-relative" data-plugin="parallax" data-parallax-enable-mq="null" data-parallax-clamp="true" data-parallax-measure-selector=".sticky" data-parallax-0-0='{"opacity": "1", "transform": "translateY(0%)"}' data-parallax--50-0='{"opacity": "0", "transform": "translateY(-50%)"}'>
-                                            <h1 class="h1-sm goldenColor leading-trim mt-0.5 mt-0:lg " data-reveal="text">
-                                            Gallery
-                                        </h1>
-                                           
+                                            <h1 class="h1-sm goldenColor leading-trim mt-0.5 mt-0:lg " data-reveal="text"><?php echo $intro['title'];?></h1>
                                             <div class="text-a1 leading-trim mt-1 mt-0.5:lg" data-reveal="text" data-reveal-distance="100px">
-                                                <p>
-                                                   Visual Stories & Captured Moments
-                                                </p>
+                                                <p><?php echo $intro['sub_title'];?></p>
                                             </div>
                                             <a class="btn lo-intro__next btn--outline btn--square btn--sm is-hidden--sm-down" href="#lo-video">
                                                 <span class="btn__content">
@@ -90,6 +86,7 @@
                                             </a>
                                         </div>
                                     </div>
+                                    <?php endif; ?>
                                 </div>
                                
                                

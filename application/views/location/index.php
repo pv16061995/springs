@@ -163,7 +163,7 @@
                                 </div>
                                 <div class="sticky__layer sticky__layer--sticky sticky--full-height is-hidden--sm-down" data-scroll data-scroll-sticky data-scroll-target="#lo-video">
                                     <div class="background background--cover lo-video__overlay" data-scroll-snap-point='[
-            { "viewport": 0, "element": 100},{ "viewport": 0, "element": 150}]'>
+                                        { "viewport": 0, "element": 100},{ "viewport": 0, "element": 150}]'>
                                         <div class="background background--cover">
                                             <picture class="is-invisible--js is-hidden--no-js img-cover" data-plugin="appear " draggable="false">
                                                 <source data-srcset="assets/images/media/location/2.video/video-md@xxxl.webp" srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%221440%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%201440%20900%22%3E%3C/svg%3E"

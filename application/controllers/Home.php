@@ -74,6 +74,7 @@ public function test($name = '')
             $view = 'amenities/index';
             $data = [
                 'interior_images'    => $this->common_model->getInteriorImages(),
+                'intro'         => $this->common_model->getSliders('AMENTIES_HERO', 'AMENTIES'),
             ];
             break;
         case 'applicationform':
@@ -107,6 +108,10 @@ public function test($name = '')
             $view = 'bhiwadi/gurgoan';
             break;
         case 'investor':
+            $data = [
+                // 'interior_images'    => $this->common_model->getInteriorImages(),
+                'intro'         => $this->common_model->getSliders('INVESTOR_GUIDE_HERO', 'INVESTOR_GUIDE'),
+            ];
             $view = 'project/index';
             break;
 
@@ -117,12 +122,19 @@ public function test($name = '')
             $view = 'location/index';
             break;
         case 'news':
+            $data = [
+                'intro'=>$this->common_model->getSliders('NEWS_HERO','NEWS')
+            ];
             $view = 'news/index';
             break;
         case 'privacy':
             $view = 'privacy/index';
             break;
         case 'gallery':
+            $data = [
+                // 'interior_images'    => $this->common_model->getInteriorImages(),
+                'intro' => $this->common_model->getSliders('GALLERY_HERO', 'GALLERY'),
+            ];
             $view = 'galleries/index';
             break;
         case 'projects':

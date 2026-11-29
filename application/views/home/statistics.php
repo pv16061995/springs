@@ -118,6 +118,7 @@
         data-parallax-60-0='{"clip-path": "polygon(0% 100%, 100% 100%, 100% 100%, 0% 100%)"}'
         data-parallax-0-0='{"clip-path": "polygon(0% 100%, 100% 100%, 100% 0%, 0% 0%)"}'>
         <?php 
+       
         if(!empty($statistics)):
             $svg_placeholder = "data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22440%22%20height=%22427%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20440%20427%22%3E%3C/svg%3E";
             foreach ($statistics as $statistic): 
@@ -443,11 +444,11 @@ endif; ?>
     </noscript>
     </div>
     <h3 class="l-place-description__title overlayshadow leading-trim h3 px-layout pt-0.5 pb-3">
-    We are helping people find the right property with confidence. Our growing presence across 100+ prime locations reflects our commitment to making real estate simple, transparent, and accessible for everyone. With trusted guidance and a wide range of opportunities, we make every property journey easier and more rewarding.
+        We are helping people find the right property with confidence. Our growing presence across 100+ prime locations reflects our commitment to making real estate simple, transparent, and accessible for everyone. With trusted guidance and a wide range of opportunities, we make every property journey easier and more rewarding.
     </h3>
     <div class="l-place-description__gradient"></div>
 </div>
-<div class="sticky sticky--full-height sticky--under-previous sticky--under-next is-hidden--lg-up" id="l-place-sticky-mobile-1">
+<!-- <div class="sticky sticky--full-height sticky--under-previous sticky--under-next is-hidden--lg-up" id="l-place-sticky-mobile-1">
     <div class="sticky__layer sticky__layer--sticky" data-scroll data-scroll-sticky
     data-scroll-target="#l-place-sticky-mobile-1">
     <div class="l-place-video">
@@ -734,4 +735,8 @@ endif; ?>
         </div>
     </div>
     </div>
-</div>
+</div> -->
+<?php 
+ echo "test";
+print_r($statistics);
+      ?>
