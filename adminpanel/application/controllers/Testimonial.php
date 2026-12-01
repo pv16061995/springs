@@ -1,23 +1,18 @@
-
-
 <?php
 defined('BASEPATH') OR exit('No direct script access allowed');
 
 class Testimonial extends CI_Controller {
-
     function __construct() {
         parent::__construct();
         $this->load->model('testimonial_model');
         is_login();
     }
-
 	public function index()
 	{
         $data = array();
         $data['testimonials_list'] = $this->testimonial_model->getTestimonialsList();
         $this->load->view('testimonial/list', $data);
 	}
-   
     public function add() {
         $data = array(
             'property_types' => $this->testimonial_model->getPropertyTypesList(),
@@ -26,7 +21,6 @@ class Testimonial extends CI_Controller {
         );
         $this->load->view('testimonial/add', $data);
     }
-
     public function save() {
         $data = $this->input->post();
         if (isset($data['testimonial_id'])) {

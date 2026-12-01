@@ -6,31 +6,31 @@ class Statistics_model extends CI_Model {
     {
         return $this->db
             ->select('*')
-            ->from('statistics t')
+            ->from('home_statistics t')
             ->order_by('t.created_at', 'DESC')
             ->get()
             ->result_array();
     }
 
     public function save($data) {
-        $this->db->insert('statistics', $data);
+        $this->db->insert('home_statistics', $data);
     }
 
     public function delete($id) {
-        $this->db->where('id', $id)->delete('statistics');
+        $this->db->where('id', $id)->delete('home_statistics');
     }
 
     public function getById($id) {
         return $this->db
             ->select('*')
-            ->from('statistics')
+            ->from('home_statistics')
             ->where('id', $id)
             ->get()
             ->row_array();
     }
 
     public function update($data) {
-        $this->db->where('id', $data['id'])->update('statistics', $data);
+        $this->db->where('id', $data['id'])->update('home_statistics', $data);
     }
 }
 ?>
