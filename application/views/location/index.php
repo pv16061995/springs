@@ -46,17 +46,17 @@
                                         data-parallax--100-0='{"clip-path": "polygon(50% 0%, 89% 0%, 89% calc(100% - var(--space-bottom) * 1), 50% calc(100% - var(--space-bottom) * 1))"}' data-parallax--200-0='{"clip-path": "polygon(52% 0%, 87% 0%, 87% calc(98% - var(--space-bottom) * 1), 52% calc(98% - var(--space-bottom) * 1))"}'>
                                             <picture class=" img-cover" data-parallax-enable-mq="lg-up" data-parallax-clamp="true" data-parallax-measure-selector=".sticky" data-parallax-0-0="{ &quot;transform&quot;: &quot;scale(1.1)&quot;}" data-parallax--100-0="{ &quot;transform&quot;: &quot;scale(1.02)&quot;}"
                                             data-parallax--200-0="{ &quot;transform&quot;: &quot;scale(1)&quot;}" data-plugin=" parallax" draggable="false" style="width: 96% !important;">
-                                                <source srcset="assets/images/media/location/1.intro/hero@xxxl.webp" media="(min-width: 1920px) and (min-height: 700px)" width="1920" height="1180 ">
-                                                <source srcset="assets/images/media/location/1.intro/hero@md.webp" media="(min-width: 1440px) and (min-height: 700px)" width="1440" height="900">
-                                                <source srcset="assets/images/media/location/1.intro/hero@md.webp" media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)" width="1440" height="900">
-                                                <img src="assets/images/media/location/1.intro/hero@xs.webp" alt="" width="1440" height="900" decoding="async" fetchpriority="high" data-reveal="image-zoom" draggable="false">
+                                                <source srcset="<?php echo $hero['image_xxxl'];?>" media="(min-width: 1920px) and (min-height: 700px)" width="1920" height="1180 ">
+                                                <source srcset="<?php echo $hero['image_xxl'];?>" media="(min-width: 1440px) and (min-height: 700px)" width="1440" height="900">
+                                                <source srcset="<?php echo $hero['image_md'];?>" media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)" width="1440" height="900">
+                                                <img src="<?php echo $hero['image_xs'];?>" alt="" width="1440" height="900" decoding="async" fetchpriority="high" data-reveal="image-zoom" draggable="false">
                                             </picture>
                                             <div class="dim is-hidden--md-down"></div>
                                         </div>
                                         <div class="lo-intro__caption p-relative" data-plugin="parallax" data-parallax-enable-mq="null" data-parallax-clamp="true" data-parallax-measure-selector=".sticky" data-parallax-0-0='{"opacity": "1", "transform": "translateY(0%)"}' data-parallax--50-0='{"opacity": "0", "transform": "translateY(-50%)"}'>
                                             <h1 class="h1-sm goldenColor leading-trim mt-0.5 mt-0:lg is-hidden--md-down" data-reveal="text">
-                                            Location
-                                        </h1>
+                                                <?php echo $hero['title'];?>
+                                            </h1>
                                             <div class="h0 leading-trim mt-0.5 mt-0:lg is-hidden--lg-up pr-3">
                                                 <picture class="is-invisible--js is-hidden--no-js img-full" data-plugin="appear " draggable="false">
                                                     <img data-src="assets/images/media/location/1.intro/title-en.svg" src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22320%22%20height=%2243%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20320%2043%22%3E%3C/svg%3E"
@@ -70,8 +70,7 @@
                                             </div>
                                             <div class="text-a1 leading-trim mt-1 mt-0.5:lg" data-reveal="text" data-reveal-distance="100px">
                                                 <p>
-                                                    Natural Oasis
-                                                    <br class="is-hidden--md-up"> in&nbsp;the&nbsp;Heart of&nbsp;the&nbsp;City
+                                                    <?php echo $hero['sub_title'];?>
                                                 </p>
                                             </div>
                                             <a class="btn lo-intro__next btn--outline btn--square btn--sm is-hidden--sm-down" href="#lo-video">
@@ -121,9 +120,9 @@
                                     <div></div>
                                 </div>
                                 <h3 class="h1 leading-tri p-relative">
-                                All the&nbsp;colors of&nbsp;the&nbsp;clear Western District sky are reflected
-                                in&nbsp;the&nbsp;glowing windows of&nbsp;BST Developers.
-                            </h3>
+                                    All the&nbsp;colors of&nbsp;the&nbsp;clear Western District sky are reflected
+                                    in&nbsp;the&nbsp;glowing windows of&nbsp;BST Developers.
+                                </h3>
                             </div>
                             <div class=" ui-dark ui-background lo-video sticky sticky--under-previous sticky--under-next sticky--full-height" data-themed-class="ui-dark" id="lo-video">
                                 <div class="sticky__layer sticky__layer--sticky is-hidden--md-up" data-scroll data-scroll-sticky data-scroll-target="#lo-video">

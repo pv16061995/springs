@@ -1,3 +1,4 @@
+<?php if (!empty($intro)): ?>
 <div class="a-intro sticky sticky--full-height sticky--under-next" id="intro" data-plugin="reveal" data-scroll-snap-point='[{ "viewport": 0, "element": 0 }]'>
     <div class="sticky__layer sticky__layer--sticky" data-scroll data-scroll-sticky data-scroll-target="#intro">
         <div class="a-intro__inner px-layout pb-layout">
@@ -5,27 +6,27 @@
                 <div class="dim dim--about"></div>
                 <picture class="is-invisible--js is-hidden--no-js img-cover parallax-image-move" data-parallax-clamp="true" data-parallax-enable-mq="null" data-parallax-0-0="{&quot;transform&quot;: &quot;scale(1.1)&quot;}" data-parallax--100-0="{&quot;transform&quot;: &quot;scale(1)&quot;}"
                 data-plugin="appear  parallax" draggable="false">
-                    <source data-srcset="assets/images/media/about/1.intro/background%40xxxl.webp" srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%221440%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%201440%20900%22%3E%3C/svg%3E"
+                    <source data-srcset="<?php echo $intro['image_xxxl'];?>" srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%221440%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%201440%20900%22%3E%3C/svg%3E"
                     media="(min-width: 1920px) and (min-height: 700px)" width="1440" height="900">
-                    <source data-srcset="assets/images/media/about/1.intro/background%40xxxl.webp" srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%221440%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%201440%20900%22%3E%3C/svg%3E"
+                    <source data-srcset="<?php echo $intro['image_xxl'];?>" srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%221440%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%201440%20900%22%3E%3C/svg%3E"
                     media="(min-width: 1440px) and (min-height: 700px)" width="1440" height="900">
-                    <source data-srcset="assets/images/media/about/1.intro/background%40xxxl.webp" srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%221440%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%201440%20900%22%3E%3C/svg%3E"
+                    <source data-srcset="<?php echo $intro['image_md'];?>" srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%2２1440%２　height=%２900%２　preserveAspectRatio=%２xMinYMax%２　viewBox=%２0%２　0%２　1440%２　900%２　%3E%3C/svg%3E"
                     media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)" width="1440" height="900">
-                    <img data-src="assets/images/media/about/1.intro/background-xs%40xs.webp" src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%221280%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%201280%22%3E%3C/svg%3E"
+                    <img data-src="<?php echo $intro['image_xs'];?>" src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%221280%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%201280%22%3E%3C/svg%3E"
                     alt="" width="720" height="1280" draggable="false">
                 </picture>
                 <noscript>
                     <picture class=" img-cover parallax-image-move" data-parallax-clamp="true" data-parallax-enable-mq="null" data-parallax-0-0="{&quot;transform&quot;: &quot;scale(1.1)&quot;}" data-parallax--100-0="{&quot;transform&quot;: &quot;scale(1)&quot;}" data-plugin=" parallax"
                     draggable="false">
-                        <source srcset="assets/images/media/about/1.intro/background%40xxxl.webp" media="(min-width: 1920px) and (min-height: 700px)" width="1440" height="900">
-                        <source srcset="assets/images/media/about/1.intro/background%40xxxl.webp" media="(min-width: 1440px) and (min-height: 700px)" width="1440" height="900">
-                        <source srcset="assets/images/media/about/1.intro/background%40xxxl.webp" media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)" width="1440" height="900">
-                        <img src="assets/images/media/about/1.intro/background-xs%40xs.webp" alt="" width="720" height="1280" draggable="false">
+                        <source srcset="<?php echo $intro['image_xxxl'];?>" media="(min-width: 1920px) and (min-height: 700px)" width="1440" height="900">
+                        <source srcset="<?php echo $intro['image_xxl'];?>" media="(min-width: 1440px) and (min-height: 700px)" width="1440" height="900">
+                        <source srcset="<?php echo $intro['image_md'];?>" media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)" width="1440" height="900">
+                        <img src="<?php echo $intro['image_xs'];?>" alt="" width="720" height="1280" draggable="false">
                     </picture>
                 </noscript>
             </div>
             <div class="a-intro__content p-relative overlayshadow">
-                <h1 class="h1-sm leading-trim is-hidden--md-down goldenColor" data-reveal="title">Reserve Your Space Online</h1>
+                <h1 class="h1-sm leading-trim is-hidden--md-down goldenColor" data-reveal="title"><?php echo $intro['title'];?></h1>
                
                 <picture class="is-invisible--js is-hidden--no-js is-hidden--lg-up img-full pr-6" data-plugin="appear " draggable="false">
                     <img data-src="assets/images/media/about/1.intro/about-title-en.svg" src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22320%22%20height=%2270%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20320%2070%22%3E%3C/svg%3E"
@@ -36,7 +37,7 @@
                     </picture>
                 </noscript>
                 <div class="a-intro__subtitle mt-1  pr-6">
-                    <p class="text-a1 leading-trim" data-reveal="title" data-reveal-distance="100px">Reserve Your Space Online</p>
+                    <p class="text-a1 leading-trim" data-reveal="title" data-reveal-distance="100px"><?php echo $intro['sub_title'];?></p>
                 </div>
             </div>
             <a class="btn a-intro__next btn--outline btn--square btn--sm p-relative" href="#a-about" aria-label="К следующей секции">
@@ -55,3 +56,4 @@
         </div>
     </div>
 </div>
+<?php endif; ?>

@@ -57,27 +57,28 @@ public function test($name = '')
                 'statistics_slider'  => $this->common_model->getSliders('HOME_STATISTICS', 'HOME'),
                 'our_projects_slider'=> $this->common_model->getSliders('HOME_OUR_PROJECTS', 'HOME'),
             ];
-
             $view = 'home/index';
             break;
         case 'about':
             $data = [
-                'hero'          => $this->common_model->getSliders('ABOUT_HERO', 'ABOUT'),
+                'hero'          => $this->common_model->getSliders('HERO', 'ABOUT'),
                 'intro'         => $this->common_model->getSliders('ABOUT_INTRO', 'ABOUT'),
                 'chairmen_msg'  => $this->common_model->getChairmenMsg(),
                 'philosophies'  => $this->common_model->getPhilosophies('ABOUT'),
             ];
-
             $view = 'about/index';
             break;
         case 'amenities':
             $view = 'amenities/index';
             $data = [
                 'interior_images'    => $this->common_model->getInteriorImages(),
-                'intro'         => $this->common_model->getSliders('AMENTIES_HERO', 'AMENTIES'),
+                'intro'         => $this->common_model->getSliders('HERO', 'AMENTIES'),
             ];
             break;
         case 'applicationform':
+            $data = [
+                'intro' => $this->common_model->getSliders('HERO', 'APPLICATION_FORM'),
+            ];
             $view = 'applicationform/index';
             break;
         case 'why_bhiwadi':
@@ -90,11 +91,14 @@ public function test($name = '')
             $view = 'blog/detail';
             break;
         case 'career':
+            $data = [
+                'hero'=>$this->common_model->getSliders('HERO','CAREERS')
+            ];
             $view = 'career/index';
             break;
         case 'channelpartner':
             $data = [
-                'hero'=>$this->common_model->getSliders('CHANNEL_PARTNERS_HERO','CHANNEL_PARTNERS')
+                'hero'=>$this->common_model->getSliders('HERO','CHANNEL_PARTNERS')
             ];
             $view = 'channelpartner/index';
             break;
@@ -110,7 +114,7 @@ public function test($name = '')
         case 'investor':
             $data = [
                 // 'interior_images'    => $this->common_model->getInteriorImages(),
-                'intro'         => $this->common_model->getSliders('INVESTOR_GUIDE_HERO', 'INVESTOR_GUIDE'),
+                'intro'         => $this->common_model->getSliders('HERO', 'INVESTOR_GUIDE'),
             ];
             $view = 'project/index';
             break;
@@ -119,11 +123,14 @@ public function test($name = '')
             $view = 'bhiwadi/jhajjar';
             break;
         case 'location':
+            $data = [
+                'hero'=>$this->common_model->getSliders('HERO','LOCATION')
+            ];
             $view = 'location/index';
             break;
         case 'news':
             $data = [
-                'intro'=>$this->common_model->getSliders('NEWS_HERO','NEWS')
+                'intro'=>$this->common_model->getSliders('HERO','NEWS')
             ];
             $view = 'news/index';
             break;
@@ -133,7 +140,7 @@ public function test($name = '')
         case 'gallery':
             $data = [
                 // 'interior_images'    => $this->common_model->getInteriorImages(),
-                'intro' => $this->common_model->getSliders('GALLERY_HERO', 'GALLERY'),
+                'intro' => $this->common_model->getSliders('HERO', 'GALLERY'),
             ];
             $view = 'galleries/index';
             break;

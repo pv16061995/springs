@@ -23,7 +23,6 @@
         }
     </script>
 </head>
-
 <body data-barba="wrapper">
     <?php $this->load->view("common/preloader"); ?>
     <div class="page-content-wrapper ui-light-background" data-barba="container" data-barba-namespace="page" data-plugin="utmSave">
