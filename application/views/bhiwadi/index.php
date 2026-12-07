@@ -43,65 +43,78 @@
                     <section class="section ui-dark" data-scroll-section
                         data-themed-class="ui-dak">
                         <div class="project-green-bhoomi ">
-
-                            <div class="project-hero-section bgimage">
+                            <div class="project-hero-section bgimage" style="background-image: linear-gradient(90deg,rgba(0, 75, 65, 0.95) 0%,rgba(0, 85, 72, 0.85) 25%,rgba(0, 85, 72, 0.65) 55%,transparent 71%) ,url('<?php echo base_url($page['background_image']); ?>') !important;">
                                 <div class="row row--middle-lg">
                                     <div class="col col--lg-6 col--md-6 col--12 project-hero-content pl-1">
                                         <div class="tag-container">
                                             <span class="tag-line"></span>
-                                            <span class="tag-text">WHY BHIWADI</span>
+                                            <span class="tag-text"> <?php echo html_escape($page['tag_name'] ?? ''); ?></span>
                                         </div>
-                                        <h1 class="h1  ml-1 leading-trim" style="line-height: 1.4;" >
-                                          Why Invest in
-                                        </h1>
-                                         
-                                         <h1 class="h1 ml-1 leading-trim" data-reveal="text" style="color: #d7ab3e !important;"> Bhiwadi?</h1>
-
+                                        <h1 class="h1  ml-1 leading-trim" style="line-height: 1.4;" ><?php echo html_escape($page['hero_heading'] ?? ''); ?></h1>
+                                        <h1 class="h1 ml-1 leading-trim" data-reveal="text" style="color: #d7ab3e !important;"> <?php echo html_escape($page['hero_highlight'] ?? ''); ?></h1>
                                         <p class="fs24 leading-trim  ml-1 pt-0.5 pb-0.5">
-                                            The emerging investment destination of NCR, <br>where industrial growth meets affordable <br>real estate opportunities.
+                                            <?php echo nl2br(html_escape($page['hero_description'] ?? '')); ?>
                                         </p>
-                                      
                                             <div class="stats-container pt-1">
+                                                <?php if (!empty($statistics)): ?>
+                                                    <?php foreach ($statistics as $stat): ?>
+                                                        <div class="stat-item">
+
+                                                            <?php if (!empty($stat['icon_svg'])): ?>
+                                                                <?php echo $stat['icon_svg']; ?>
+                                                            <?php endif; ?>
+
+                                                            <div class="stat-content">
+                                                                <span class="stat-title">
+                                                                    <?php echo html_escape($stat['stat_title']); ?>
+                                                                </span>
+
+                                                                <span class="stat-subtitle">
+                                                                    <?php echo html_escape($stat['stat_subtitle']); ?>
+                                                                </span>
+                                                            </div>
+
+                                                        </div>
+                                                    <?php endforeach; ?>
+                                                <?php endif; ?>
                                                 <!-- Item 1: Distance -->
-                                                <div class="stat-item">
-                                                <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                                    <path d="M12 21s-6-5.33-6-10a6 6 0 0 1 12 0c0 4.67-6 10-6 10z"/>
-                                                    <circle cx="12" cy="11" r="2"/>
-                                                    <ellipse cx="12" cy="21" rx="7" ry="2"/>
-                                                </svg>
-                                                <div class="stat-content">
-                                                    <span class="stat-title">~40 km</span>
-                                                    <span class="stat-subtitle">from Gurugram</span>
-                                                </div>
-                                                </div>
-
-                                                <!-- Item 2: Highway -->
-                                                <div class="stat-item">
-                                                <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                                    <path d="M4 22L8 2h8l4 20"/>
-                                                    <line x1="12" y1="4" x2="12" y2="7"/>
-                                                    <line x1="12" y1="11" x2="12" y2="14"/>
-                                                    <line x1="12" y1="18" x2="12" y2="21"/>
-                                                </svg>
-                                                <div class="stat-content">
-                                                    <span class="stat-title">NH-48</span>
-                                                    <span class="stat-subtitle">Excellent connectivity</span>
-                                                </div>
+                                                <!-- <div class="stat-item">
+                                                    <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                                        <path d="M12 21s-6-5.33-6-10a6 6 0 0 1 12 0c0 4.67-6 10-6 10z"/>
+                                                        <circle cx="12" cy="11" r="2"/>
+                                                        <ellipse cx="12" cy="21" rx="7" ry="2"/>
+                                                    </svg>
+                                                    <div class="stat-content">
+                                                        <span class="stat-title">~40 km</span>
+                                                        <span class="stat-subtitle">from Gurugram</span>
+                                                    </div>
                                                 </div>
 
-                                                <!-- Item 3: Industrial Units -->
                                                 <div class="stat-item">
-                                                <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                                    <path d="M2 20h20"/>
-                                                    <path d="M6 20V10l4 3V10l4 3V6l6 4v10"/>
-                                                    <circle cx="17" cy="4" r="1"/>
-                                                    <circle cx="19" cy="2" r="1"/>
-                                                </svg>
-                                                <div class="stat-content">
-                                                    <span class="stat-title">5,000+</span>
-                                                    <span class="stat-subtitle">industrial units</span>
+                                                    <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                                        <path d="M4 22L8 2h8l4 20"/>
+                                                        <line x1="12" y1="4" x2="12" y2="7"/>
+                                                        <line x1="12" y1="11" x2="12" y2="14"/>
+                                                        <line x1="12" y1="18" x2="12" y2="21"/>
+                                                    </svg>
+                                                    <div class="stat-content">
+                                                        <span class="stat-title">NH-48</span>
+                                                        <span class="stat-subtitle">Excellent connectivity</span>
+                                                    </div>
                                                 </div>
-                                                </div>
+
+                                                <div class="stat-item">
+                                                    <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                                        <path d="M2 20h20"/>
+                                                        <path d="M6 20V10l4 3V10l4 3V6l6 4v10"/>
+                                                        <circle cx="17" cy="4" r="1"/>
+                                                        <circle cx="19" cy="2" r="1"/>
+                                                    </svg>
+                                                    <div class="stat-content">
+                                                        <span class="stat-title">5,000+</span>
+                                                        <span class="stat-subtitle">industrial units</span>
+                                                    </div>
+                                                </div> -->
                                             </div>
                                            
                                         
@@ -130,206 +143,172 @@
                                 <div class="row row--middle-lg">
                                     <div class="col col--lg-12 col--md-12 col--12 pr-1 pt-0.5 project-about-content pl-1">
                                         <div class="tag-container">
-                                            <span class="tag-text" style=" color: #162d24; border-bottom: 2px solid; padding: 5px;  font-size: 21px;">How It Stands Out</span>
+                                            <span class="tag-text" style=" color: #162d24; border-bottom: 2px solid; padding: 5px;  font-size: 21px;"><?php echo html_escape($page['about_tag'] ?? ''); ?></span>
                                         </div>
                                         
                                         <h2 class="h1 leading-trim blkfc  pb-1">
-                                            Key Investment<br>Advantages
+                                            <?php echo nl2br(html_escape($page['about_heading'] ?? '')); ?>
                                         </h2>
                                         <div class="project-divider"></div>
                                        
                                         <div class="advantages-grid">
-      
-                                        <!-- Item 1: Strategic NCR Location -->
-                                        <div class="advantage-box">
-                                            <div class="badge-icon">
-                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                                <path d="M12 21s-6-5.33-6-10a6 6 0 0 1 12 0c0 4.67-6 10-6 10z"/>
-                                                <circle cx="12" cy="11" r="2"/>
-                                            </svg>
-                                            </div>
-                                            <div class="advantage-details">
-                                            <h3 class="advantage-heading">Strategic NCR Location</h3>
-                                            <p class="advantage-text">Just ~40 km from Gurugram and well connected via NH-48 and the NCR road network.</p>
-                                            </div>
-                                        </div>
+                                            <?php if (!empty($advantages)): ?>
+                                                <?php foreach ($advantages as $advantage): ?>
 
-                                        <!-- Item 2: Strong Industrial Ecosystem -->
-                                        <div class="advantage-box">
-                                            <div class="badge-icon">
-                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                                <path d="M2 20h20"/>
-                                                <path d="M6 20V10l4 3V10l4 3V6l6 4v10"/>
-                                                <circle cx="17" cy="4" r="1"/>
-                                                <circle cx="19" cy="2" r="1"/>
-                                            </svg>
-                                            </div>
-                                            <div class="advantage-details">
-                                            <h3 class="advantage-heading">Strong Industrial Ecosystem</h3>
-                                            <p class="advantage-text">Home to around 14 industrial clusters and ~5,000 industrial units across sectors.</p>
-                                            </div>
-                                        </div>
+                                                    <div class="advantage-box">
 
-                                        <!-- Item 3: Semiconductor Hub -->
-                                        <div class="advantage-box">
-                                            <div class="badge-icon">
-                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                                <rect x="6" y="6" width="12" height="12" rx="2"/>
-                                                <path d="M9 18v3M15 18v3M9 3v3M15 3v3M3 9h3M3 15h3M18 9h3M18 15h3"/>
-                                            </svg>
-                                            </div>
-                                            <div class="advantage-details">
-                                            <h3 class="advantage-heading">Emerging Semiconductor &amp; Electronics Hub</h3>
-                                            <p class="advantage-text">New-age industries, including semiconductors and electronics manufacturing, are expanding in the region.</p>
-                                            </div>
-                                        </div>
+                                                        <div class="badge-icon">
+                                                            <?php if (!empty($advantage['icon_svg'])): ?>
+                                                                <?php echo $advantage['icon_svg']; ?>
+                                                            <?php endif; ?>
+                                                        </div>
 
-                                        <!-- Item 4: DMIC Advantage -->
-                                        <div class="advantage-box">
-                                            <div class="badge-icon">
-                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                                <path d="M4 22L8 2h8l4 20"/>
-                                                <line x1="12" y1="4" x2="12" y2="7"/>
-                                                <line x1="12" y1="11" x2="12" y2="14"/>
-                                                <line x1="12" y1="18" x2="12" y2="21"/>
-                                            </svg>
-                                            </div>
-                                            <div class="advantage-details">
-                                            <h3 class="advantage-heading">DMIC Advantage</h3>
-                                            <p class="advantage-text">Part of the Khushkhera-Bhiwadi-Neemrana Investment Region (KBNIR), a 165 sq. km special investment region under development.</p>
-                                            </div>
-                                        </div>
+                                                        <div class="advantage-details">
+                                                            <h3>
+                                                                <?php echo html_escape($advantage['heading']); ?>
+                                                            </h3>
 
-                                        <!-- Item 5: Logistics & Commercial Opportunities -->
-                                        <div class="advantage-box">
-                                            <div class="badge-icon">
-                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                                <rect x="1" y="3" width="15" height="13"/>
-                                                <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/>
-                                                <circle cx="5.5" cy="18.5" r="2.5"/>
-                                                <circle cx="18.5" cy="18.5" r="2.5"/>
-                                            </svg>
-                                            </div>
-                                            <div class="advantage-details">
-                                            <h3 class="advantage-heading">Growing Logistics &amp; Commercial Opportunities</h3>
-                                            <p class="advantage-text">Proximity to major highways and industrial centres supports warehousing, logistics and business growth.</p>
-                                            </div>
-                                        </div>
+                                                            <p>
+                                                                <?php echo nl2br(html_escape($advantage['description'])); ?>
+                                                            </p>
+                                                        </div>
 
-                                        <!-- Item 6: Planned Residential Development -->
-                                        <div class="advantage-box">
-                                            <div class="badge-icon">
-                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                                <rect x="4" y="2" width="16" height="20" rx="2" ry="2"/>
-                                                <path d="M9 22v-4h6v4"/>
-                                                <path d="M8 6h.01M16 6h.01M8 10h.01M16 10h.01M8 14h.01M16 14h.01"/>
-                                            </svg>
-                                            </div>
-                                            <div class="advantage-details">
-                                            <h3 class="advantage-heading">Scope for Planned Residential Development</h3>
-                                            <p class="advantage-text">Increasing employment and industrial activity is creating demand for quality housing, retail, healthcare and lifestyle infrastructure.</p>
-                                            </div>
-                                        </div>
+                                                    </div>
 
+                                                <?php endforeach; ?>
+                                            <?php endif; ?>
+                                            <!-- Item 1: Strategic NCR Location -->
+                                            <!-- <div class="advantage-box">
+                                                <div class="badge-icon">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                                    <path d="M12 21s-6-5.33-6-10a6 6 0 0 1 12 0c0 4.67-6 10-6 10z"/>
+                                                    <circle cx="12" cy="11" r="2"/>
+                                                </svg>
+                                                </div>
+                                                <div class="advantage-details">
+                                                <h3 class="advantage-heading">Strategic NCR Location</h3>
+                                                <p class="advantage-text">Just ~40 km from Gurugram and well connected via NH-48 and the NCR road network.</p>
+                                                </div>
+                                            </div>
+
+                                            <div class="advantage-box">
+                                                <div class="badge-icon">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                                    <path d="M2 20h20"/>
+                                                    <path d="M6 20V10l4 3V10l4 3V6l6 4v10"/>
+                                                    <circle cx="17" cy="4" r="1"/>
+                                                    <circle cx="19" cy="2" r="1"/>
+                                                </svg>
+                                                </div>
+                                                <div class="advantage-details">
+                                                <h3 class="advantage-heading">Strong Industrial Ecosystem</h3>
+                                                <p class="advantage-text">Home to around 14 industrial clusters and ~5,000 industrial units across sectors.</p>
+                                                </div>
+                                            </div>
+
+                                            <div class="advantage-box">
+                                                <div class="badge-icon">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                                    <rect x="6" y="6" width="12" height="12" rx="2"/>
+                                                    <path d="M9 18v3M15 18v3M9 3v3M15 3v3M3 9h3M3 15h3M18 9h3M18 15h3"/>
+                                                </svg>
+                                                </div>
+                                                <div class="advantage-details">
+                                                <h3 class="advantage-heading">Emerging Semiconductor &amp; Electronics Hub</h3>
+                                                <p class="advantage-text">New-age industries, including semiconductors and electronics manufacturing, are expanding in the region.</p>
+                                                </div>
+                                            </div>
+
+                                            <div class="advantage-box">
+                                                <div class="badge-icon">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                                    <path d="M4 22L8 2h8l4 20"/>
+                                                    <line x1="12" y1="4" x2="12" y2="7"/>
+                                                    <line x1="12" y1="11" x2="12" y2="14"/>
+                                                    <line x1="12" y1="18" x2="12" y2="21"/>
+                                                </svg>
+                                                </div>
+                                                <div class="advantage-details">
+                                                <h3 class="advantage-heading">DMIC Advantage</h3>
+                                                <p class="advantage-text">Part of the Khushkhera-Bhiwadi-Neemrana Investment Region (KBNIR), a 165 sq. km special investment region under development.</p>
+                                                </div>
+                                            </div>
+
+                                            <div class="advantage-box">
+                                                <div class="badge-icon">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                                    <rect x="1" y="3" width="15" height="13"/>
+                                                    <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/>
+                                                    <circle cx="5.5" cy="18.5" r="2.5"/>
+                                                    <circle cx="18.5" cy="18.5" r="2.5"/>
+                                                </svg>
+                                                </div>
+                                                <div class="advantage-details">
+                                                <h3 class="advantage-heading">Growing Logistics &amp; Commercial Opportunities</h3>
+                                                <p class="advantage-text">Proximity to major highways and industrial centres supports warehousing, logistics and business growth.</p>
+                                                </div>
+                                            </div>
+
+                                            <div class="advantage-box">
+                                                <div class="badge-icon">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                                    <rect x="4" y="2" width="16" height="20" rx="2" ry="2"/>
+                                                    <path d="M9 22v-4h6v4"/>
+                                                    <path d="M8 6h.01M16 6h.01M8 10h.01M16 10h.01M8 14h.01M16 14h.01"/>
+                                                </svg>
+                                                </div>
+                                                <div class="advantage-details">
+                                                <h3 class="advantage-heading">Scope for Planned Residential Development</h3>
+                                                <p class="advantage-text">Increasing employment and industrial activity is creating demand for quality housing, retail, healthcare and lifestyle infrastructure.</p>
+                                                </div>
+                                            </div> -->
                                         </div>
-                                        
                                     </div>
-                                  
-                                    
-
                                 </div>
                             </div>
-                                   
+                            <?php if (!empty($videos)): ?>   
                             <div class="project-advantages bgclwht">
-                            <div class="gallery-container">
-                                    <!-- Header -->
+                                <div class="gallery-container">
                                     <div class="gallery-header">
                                         <div class="header-title-wrapper">
                                             <div class="tag-container">
-                                                  <span class="tag-text" style=" color: #162d24; border-bottom: 2px solid; padding: 5px;  font-size: 21px;">LATEST NEWS & DEVELOPMENTS</span>
+                                                  <span class="tag-text" style=" color: #162d24; border-bottom: 2px solid; padding: 5px;  font-size: 21px;"><?php echo $videos[0]['title']; ?></span>
                                             </div>
-                                            <h2 class="main-title" style="color: #162d24;">Recent Developments in Bhiwadi</h2>
+                                            <h2 class="main-title" style="color: #162d24;"><?php echo $videos[0]['sub_title']; ?></h2>
                                         </div>
-                                    
-                                       
-                                        <a href="<?php echo base_url('gallery'); ?>" class="btn btn--secondary  golden mobbtngolden" 
-                                            style="border:none !important;display: inline-flex; align-items: center; justify-content: center; color: #2a2f31 !important;">
-                                            View All Updates <span class="blogs-view-arrow">&#8594;</span>         
-                                        </a>
                                     </div>
 
-                                    <!-- Asymmetric Grid Layout -->
+                                   
                                     <div class="video-grid">
-                                        
-                                        <!-- Card 1: Masterplan Overview (Large 8 cols) -->
-                                        <div class="video-card span-5" onclick="openVideoModal('BST Masterplan Overview')">
-                                           <div class="vimeo-video">
-                                                 <iframe
-                                                    src="https://player.vimeo.com/video/1239749674?autoplay=1&muted=1&loop=1&background=1"
-                                                    title="BST Masterplan Overview"
-                                                    allow="autoplay; fullscreen; picture-in-picture"
-                                                    allowfullscreen>
-                                                </iframe>
-                                            </div>
-                                            <div class="card-footer">
-                                                <!-- <h3 class="card-title">BST Masterplan Overview</h3> -->
-                                                
-                                            </div>
-                                        </div>
+                                        <?php if (!empty($videos)): ?>
+                                            <?php foreach ($videos as $video): ?>
+                                                <div class="video-card span-5"
+                                                    onclick="openVideoModal('<?php echo html_escape($video['video_title']); ?>')">
+                                                    <div class="vimeo-video">
+                                                        <iframe
+                                                            src="https://player.vimeo.com/video/<?php echo rawurlencode($video['vimeo_video_id']); ?>?autoplay=1&muted=1&loop=1&background=1"
+                                                            title="<?php echo html_escape($video['video_title']); ?>"
+                                                            allow="autoplay; fullscreen; picture-in-picture"
+                                                            allowfullscreen>
+                                                        </iframe>
+                                                    </div>
+                                                    <div class="card-footer">
+                                                        <!--
+                                                        <h3 class="card-title">
+                                                            <?php echo html_escape($video['video_title']); ?>
+                                                        </h3>
+                                                        -->
+                                                    </div>
 
-                                        <!-- Card 2: Luxury Villas (4 cols) -->
-                                        <div class="video-card span-5" onclick="openVideoModal('Luxury Villas at BST')">
-                                              <div class="vimeo-video">
-                                                    <iframe src="https://player.vimeo.com/video/1239749624?autoplay=1&muted=1&loop=1&background=1"
-                                                        allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
                                                 </div>
-                                            <div class="card-footer">
-                                                <!-- <h3 class="card-title">Luxury Villas at BST</h3> -->
-                                              
-                                            </div>
-                                        </div>
 
-                                        <!-- Card 3: Amenities & Lifestyle (4 cols) -->
-                                        <div class="video-card span-5" onclick="openVideoModal('Amenities & Lifestyle')">
-                                                <div class="vimeo-video">
-                                                    <iframe src="https://player.vimeo.com/video/1239749625?autoplay=1&muted=1&loop=1&background=1"
-                                                        allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-                                                </div>
-                                            <div class="card-footer">
-                                                <!-- <h3 class="card-title">Amenities & Lifestyle</h3> -->
-                                               
-                                            </div>
-                                        </div>
+                                            <?php endforeach; ?>
 
-                                        <!-- Card 4: Strategic Location (4 cols) -->
-                                        <div class="video-card span-5" onclick="openVideoModal('Strategic Location - Bhiwadi')">
-                                            <div class="vimeo-video">
-                                                <iframe src="https://player.vimeo.com/video/1239749623?autoplay=1&muted=1&loop=1&background=1"
-                                                    allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-                                            </div>
-                                            <div class="card-footer">
-                                                <!-- <h3 class="card-title">Strategic Location - Bhiwadi</h3> -->
-                                                
-                                            </div>
-                                        </div>
-
-                                        <!-- Card 5: Community Living (4 cols) -->
-                                        <div class="video-card span-5" onclick="openVideoModal('Community Living')">
-                                            <div class="vimeo-video">
-                                                <iframe src="https://player.vimeo.com/video/1239749626?autoplay=1&muted=1&loop=1&background=1"
-                                                    allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-                                            </div>
-                                            <div class="card-footer">
-                                                <!-- <h3 class="card-title">Community Living</h3> -->
-                                                
-                                            </div>
-                                        </div>
-
+                                        <?php endif; ?>
                                     </div>
                                 </div>  
-
                             </div>
-                            
+                            <?php endif; ?>
                         </div>
                     </section>
                 </main>

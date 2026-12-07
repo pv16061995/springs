@@ -196,43 +196,24 @@
                                     <div class="slider-area">
                                         <div class="vertical-slider" id="verticalSlider">
                                             <div class="vertical-track" id="verticalTrack">
-
-                                                <!-- Bhiwadi: 2 Images -->
-                                                <div class="slide">
-                                                    <img src="assets/images/media/investor_guide/bhiwadi/xxxl.webp"
-                                                        alt="Bhiwadi real estate development">
-                                                </div>
-
-                                                <div class="slide">
-                                                    <img src="assets/images/media/investor_guide/bhiwadi/xxxl_1.webp"
-                                                        alt="Bhiwadi industrial warehouse">
-                                                </div>
-
-                                                <!-- Gurgaon: 2 Images -->
-                                                <div class="slide">
-                                                    <img src="assets/images/media/investor_guide/gurgoan/xxxl.webp"
-                                                        alt="Gurgaon commercial office">
-                                                </div>
-
-                                                <div class="slide">
-                                                    <img src="assets/images/media/investor_guide/gurgoan/xxxl_1.webp"
-                                                        alt="Gurgaon residential property">
-                                                </div>
-
-                                                <!-- Jhajjar: 2 Images -->
-                                                <div class="slide">
-                                                    <img src="assets/images/media/investor_guide/jhajjar/xxxl.webp"
-                                                        alt="Jhajjar real estate development">
-                                                </div>
-
-                                                <div class="slide">
-                                                    <img src="assets/images/media/investor_guide/jhajjar/xxxl_1.webp"
-                                                        alt="Jhajjar industrial warehouse">
-                                                </div>
-
+                                                <?php if (!empty($why_invest)): ?>
+                                                    <?php foreach ($why_invest as $item): ?>
+                                                        <?php if (!empty($item['image_1'])): ?>
+                                                            <div class="slide">
+                                                                <img src="<?php echo base_url($item['image_1']); ?>"
+                                                                    alt="<?php echo html_escape($item['title']); ?>">
+                                                            </div>
+                                                        <?php endif; ?>
+                                                        <?php if (!empty($item['image_2'])): ?>
+                                                            <div class="slide">
+                                                                <img src="<?php echo base_url($item['image_2']); ?>"
+                                                                    alt="<?php echo html_escape($item['title']); ?>">
+                                                            </div>
+                                                        <?php endif; ?>
+                                                    <?php endforeach; ?>
+                                                <?php endif; ?>
                                             </div>
                                         </div>
-
                                         <div class="slider-buttons">
                                             <button type="button" id="prevBtn" aria-label="Previous slide">
                                                 &uarr;
@@ -243,7 +224,6 @@
                                             </button>
                                         </div>
                                     </div>
-
                                     </section>
                                       <div class="col col--lg-12 col--md-12 col--12 pr-1 pl-1 pt-0.5">
                                         <div class="project-feature-panel">
@@ -475,30 +455,25 @@
             }
 
             const slides = Array.from(track.querySelectorAll(".slide"));
+            const pageContent = <?php
+                    $pageContent = array_map(function ($item) {
+                        return [
+                            'subtitle'    => $item['title'],
+                            'heading'     => $item['subtitle'],
+                            'description' => $item['description'],
+                            'button'      => $item['button_title'],
+                            'link'        => base_url($item['link'])
+                        ];
+                    }, $why_invest);
 
-            const pageContent = [
-                {
-                    subtitle: "Why Invest in Bhiwadi?",
-                    heading: "The Emerging Investment Destination of NCR, Where Industrial Growth Meets Affordable Real Estate Opportunities.",
-                    description: "Strategically located at the Rajasthan-Haryana border, Bhiwadi is emerging as one of the promising industrial and real estate destinations within the wider Delhi NCR region. With its proximity to Gurugram, Delhi and major industrial corridors, the city offers a strategic advantage for businesses, homebuyers and property investors.",
-                    button: "Explore Bhiwadi",
-                    link: "<?php echo base_url('why_bhiwadi'); ?>"
-                },
-                {
-                    subtitle: "Why Invest in Gurgaon?",
-                    heading: "Where Corporate Growth, World-Class Infrastructure and Real Estate Opportunities Come Together.",
-                    description: "Gurugram has evolved into one of India's most prominent business and real estate destinations. With a strong presence of multinational corporations, IT companies, financial institutions and global businesses, the city continues to attract professionals, entrepreneurs and investors from across the country.",
-                    button: "Explore Gurgaon",
-                    link: "<?php echo base_url('why_gurgaon'); ?>"
-                },
-                {
-                    subtitle: "Why Invest in Jhajjar?",
-                    heading: "The Next Growth Frontier of NCR, Powered by Industrial Expansion and Planned Infrastructure.",
-                    description: "Strategically positioned within the Delhi NCR region, Jhajjar is emerging as an important destination for industrial, residential and commercial development. Its proximity to Gurugram, Bahadurgarh, Rohtak and Delhi, combined with connectivity through the Kundli-Manesar-Palwal Expressway, is strengthening its position on the NCR growth map.",
-                    button: "Explore Jhajjar",
-                    link: "<?php echo base_url('why_jhajjar'); ?>"
-                }
-            ];
+                    echo json_encode(
+                        $pageContent,
+                        JSON_HEX_TAG |
+                        JSON_HEX_APOS |
+                        JSON_HEX_QUOT |
+                        JSON_HEX_AMP
+                    );
+                ?>;
 
             const slidesPerPage = 2;
             let currentPage = 0;

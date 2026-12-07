@@ -81,9 +81,7 @@ public function test($name = '')
             ];
             $view = 'applicationform/index';
             break;
-        case 'why_bhiwadi':
-            $view = 'bhiwadi/index';
-            break;
+        
         case 'blog':
             $view = 'blog/index';
             break;
@@ -108,19 +106,53 @@ public function test($name = '')
         case 'greengold':
             $view = 'investor/greengold';
             break;
-        case 'why_gurgaon':
-            $view = 'bhiwadi/gurgoan';
-            break;
+
         case 'investor':
             $data = [
-                // 'interior_images'    => $this->common_model->getInteriorImages(),
+                'why_invest'    => $this->common_model->getWhyInvest(),
                 'intro'         => $this->common_model->getSliders('HERO', 'INVESTOR_GUIDE'),
             ];
             $view = 'project/index';
             break;
+        case 'why_bhiwadi':
+            $view = 'bhiwadi/index';
+            // $view = 'bhiwadi/gurgoan';
+            $page_name = 'bhiwadi';
+            $page = $this->common_model->whyInvestPages($page_name);
+            $page_id = $page['id'];
+            $data = [
+                'page'=>$page,
+                'statistics'=>$this->common_model->getWhyInvestStatistics($page_id),
+                'advantages'=>$this->common_model->getWhyInvestAdvantages($page_id),
+                'highlights'=>$this->common_model->getWhyInvestHighlights($page_id),
+                'videos'     => $this->common_model->getWhyInvestVideos($page_id)
+            ];
+            break;
+        case 'why_gurgaon':
+            $view = 'bhiwadi/gurgoan';
+            $page_name = 'gurgaon';
+            $page = $this->common_model->whyInvestPages($page_name);
+            $page_id = $page['id'];
+            $data = [
+                'page'=>$page,
+                'statistics'=>$this->common_model->getWhyInvestStatistics($page_id),
+                'advantages'=>$this->common_model->getWhyInvestAdvantages($page_id),
+                'highlights'=>$this->common_model->getWhyInvestHighlights($page_id)
+            ];
+            break;
 
         case 'why_jhajjar':
             $view = 'bhiwadi/jhajjar';
+            // $view = 'bhiwadi/gurgaon';
+            $page_name = 'jhajjar';
+            $page = $this->common_model->whyInvestPages($page_name);
+            $page_id = $page['id'];
+            $data = [
+                'page'=>$page,
+                'statistics'=>$this->common_model->getWhyInvestStatistics($page_id),
+                'advantages'=>$this->common_model->getWhyInvestAdvantages($page_id),
+                'highlights'=>$this->common_model->getWhyInvestHighlights($page_id)
+            ];
             break;
         case 'location':
             $data = [
@@ -130,7 +162,10 @@ public function test($name = '')
             break;
         case 'news':
             $data = [
-                'intro'=>$this->common_model->getSliders('HERO','NEWS')
+                'intro' => $this->common_model->getSliders('HERO','NEWS'),
+                'featuredIsMain' => $this->common_model->getFeaturedNewsIsMain(),
+                'featuredNews' => $this->common_model->getFeaturedNews(),
+                'pressNews' => $this->common_model->getPressNews(),
             ];
             $view = 'news/index';
             break;

@@ -117,26 +117,11 @@
                             <td><?php echo $testimonial['updated_at']; ?></td>
                             <td>
                                 <a href="<?php echo base_url();?>testimonial/edit/<?php echo $testimonial['testimonial_id']; ?>" class="fa fa-edit"></a>
-                                <a href="<?php echo base_url();?>testimonial/delete/<?php echo $testimonial['testimonial_id']; ?>" class="fa fa-trash"></a>
+                                <a href="<?php echo base_url('delete_record/testimonials/' . $testimonial['testimonial_id']); ?>" class="fa fa-trash"></a>
                             </td>
                           </tr>
                           <?php endforeach; ?>
                         </tbody>
-                        <tfoot>
-                          <tr>
-                            <th>#</th>
-                            <th>Client Name</th>
-                            <th>Testimonial</th>
-                            <th>Rating</th>
-                            <th>Property Type</th>
-                            <th>Transaction Type</th>
-                            <th>Display Order</th>
-                            <th>Display Status</th>
-                            <th>Created at</th>
-                            <th>Updated at</th>
-                            <th>Actions</th>
-                          </tr>
-                        </tfoot>
                       </table>
                     </div>
                   </div>

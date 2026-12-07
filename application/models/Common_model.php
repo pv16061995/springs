@@ -155,5 +155,121 @@ class Common_model extends CI_Model
         return $this->db->insert('job_applications', $data);
     }
 
+     public function get_footer_menus()
+    {
+        return $this->db
+            ->select('id, menu_section, menu_title, menu_link, sort_order')
+            ->where('status', 1)
+            ->order_by('menu_section', 'ASC')
+            ->order_by('sort_order', 'ASC')
+            ->get('footer_menus')
+            ->result_array();
+    }
+    public function get_footer_groups()
+    {
+        return $this->db
+            ->distinct()
+            ->select('menu_section')
+            ->where('status', 1)
+            // ->order_by('MIN(sort_order)', '', false)
+            ->get('footer_menus')
+            ->result_array();
+    }
+
+    public function getFeaturedNewsIsMain()
+    {
+        return $this->db
+            ->where('status', 1)
+            ->where('category','FEATURED')
+            ->where('is_main', 1)
+            ->order_by('display_order', 'ASC')
+            ->get('news_list')
+            ->row_array();
+    }
+
+    public function getFeaturedNews()
+    {
+        return $this->db
+            ->where('status', 1)
+            ->where('category','FEATURED')
+            ->where('is_main', 0)
+            ->order_by('display_order', 'ASC')
+            ->get('news_list')
+            ->result_array();
+    }
+
+    public function getPressNews()
+    {
+        return $this->db
+            ->where('status', 1)
+            ->where('category','NEWS')
+            ->order_by('display_order', 'ASC')
+            ->get('news_list')
+            ->result_array();
+    }
+
+    public function channelPartnerInsert($data)
+    {
+        $this->db->insert('channel_partner_applications', $data);
+
+        return $this->db->insert_id();
+    }
+
+    public function getWhyInvest()
+    {
+        return $this->db
+            ->where('status', 1)
+            ->order_by('sort_order', 'ASC')
+            ->get('why_invest')
+            ->result_array();
+    }
+
+    public function whyInvestPages($page_name){
+        return $this->db
+                ->where('page_name', $page_name)
+                ->where('status', 1)
+                ->get('why_invest_pages')
+                ->row_array();
+    }
+
+    public function getWhyInvestStatistics($page_id)
+    {
+        return $this->db
+            ->where('page_id', $page_id)
+            ->where('status', 1)
+            ->order_by('sort_order', 'ASC')
+            ->get('why_invest_statistics')
+            ->result_array();
+    }
+
+    public function getWhyInvestAdvantages($page_id)
+    {
+        return  $this->db
+            ->where('page_id', $page_id)
+            ->where('status', 1)
+            ->order_by('sort_order', 'ASC')
+            ->get('why_invest_advantages')
+            ->result_array();
+    }
+
+    public function getWhyInvestHighlights($page_id)
+    {
+        return  $this->db
+            ->where('page_id', $page_id)
+            ->where('status', 1)
+            ->order_by('sort_order', 'ASC')
+            ->get('why_invest_highlights')
+            ->result_array();
+    }
+
+    public function getWhyInvestVideos($page_id)
+    {
+        return $this->db
+            ->where('page_id', $page_id)
+            ->where('status', 1)
+            ->order_by('sort_order', 'ASC')
+            ->get('why_invest_videos')
+            ->result_array();
+    }
 
 }

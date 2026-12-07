@@ -6,99 +6,6 @@
                 <div></div>
                 <div></div>
             </div>
-            <!-- <div class="a-photos__images row row--top-xs pb-2 pb-0:md">
-                <div class="a-photos__img-box col col--xs-2 col--md-3 pr-0:md mx-layout:md" data-plugin="parallax" data-parallax-measure-selector=".sticky" data-parallax-clamp="true" data-parallax-enable-mq="md-up" data-parallax-100-0='{"transform": "translateY(60%)"}'
-                data-parallax--100-0='{"transform": "translateY(-60%)"}'>
-                    <picture class="is-invisible--js is-hidden--no-js a-photos__img img-cover" data-plugin="appear " draggable="false">
-                        <source data-srcset="assets/images/media/about/4.photos/image-1%40xxxl.webp" srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22360%22%20height=%22460%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20360%20460%22%3E%3C/svg%3E"
-                        media="(min-width: 1920px) and (min-height: 700px)" width="360" height="460">
-                        <source data-srcset="assets/images/media/about/4.photos/image-1%40xxxl.webp" srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22360%22%20height=%22460%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20360%20460%22%3E%3C/svg%3E"
-                        media="(min-width: 1440px) and (min-height: 700px)" width="360" height="460">
-                        <source data-srcset="assets/images/media/about/4.photos/image-1%40xxxl.webp" srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22360%22%20height=%22460%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20360%20460%22%3E%3C/svg%3E"
-                        media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)" width="360" height="460">
-                        <img data-src="assets/images/media/about/4.photos/image-1%40xxxl.webp" src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22360%22%20height=%22460%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20360%20460%22%3E%3C/svg%3E"
-                        alt="" width="360" height="460" data-plugin="parallax" data-parallax-clamp="true" data-parallax-enable-mq="null" data-parallax-100-0="{&quot;transform&quot;: &quot;scale(1.2)&quot;}" data-parallax--100-0="{&quot;transform&quot;: &quot;scale(1)&quot;}"
-                        draggable="false">
-                    </picture>
-                    <noscript>
-                        <picture class=" a-photos__img img-cover" draggable="false">
-                            <source srcset="assets/images/media/about/4.photos/image-1%40xxxl.webp" media="(min-width: 1920px) and (min-height: 700px)" width="360" height="460">
-                            <source srcset="assets/images/media/about/4.photos/image-1%40xxxl.webp" media="(min-width: 1440px) and (min-height: 700px)" width="360" height="460">
-                            <source srcset="assets/images/media/about/4.photos/image-1%40xxxl.webp" media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)" width="360" height="460">
-                            <img src="assets/images/media/about/4.photos/image-1%40xxxl.webp" alt="" width="360" height="460" data-plugin="parallax" data-parallax-clamp="true" data-parallax-enable-mq="null" data-parallax-100-0="{&quot;transform&quot;: &quot;scale(1.2)&quot;}" data-parallax--100-0="{&quot;transform&quot;: &quot;scale(1)&quot;}"
-                            draggable="false">
-                        </picture>
-                    </noscript>
-                </div>
-                <div class="a-photos__img-box col col col--xs-2 col--md-2 offset--xs-2 offset--md-0 pl-2 pl-0:md pr-layout" data-plugin="parallax" data-parallax-measure-selector=".sticky" data-parallax-clamp="true" data-parallax-enable-mq="md-up" data-parallax-100-0='{"transform": "translateY(30%)"}'
-                data-parallax--100-0='{"transform": "translateY(-30%)"}'>
-                    <picture class="is-invisible--js is-hidden--no-js a-photos__img img-cover" data-plugin="appear " draggable="false">
-                        <source data-srcset="assets/images/media/about/4.photos/image-2%40xxxl.webp" srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22180%22%20height=%22220%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20180%20220%22%3E%3C/svg%3E"
-                        media="(min-width: 1920px) and (min-height: 700px)" width="180" height="220">
-                        <source data-srcset="assets/images/media/about/4.photos/image-2%40xxxl.webp" srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22180%22%20height=%22220%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20180%20220%22%3E%3C/svg%3E"
-                        media="(min-width: 1440px) and (min-height: 700px)" width="180" height="220">
-                        <source data-srcset="assets/images/media/about/4.photos/image-2%40xxxl.webp" srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22180%22%20height=%22220%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20180%20220%22%3E%3C/svg%3E"
-                        media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)" width="180" height="220">
-                        <img data-src="assets/images/media/about/4.photos/image-2%40xxxl.webp" src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22180%22%20height=%22220%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20180%20220%22%3E%3C/svg%3E"
-                        alt="" width="180" height="220" data-plugin="parallax" data-parallax-clamp="true" data-parallax-enable-mq="null" data-parallax-100-0="{&quot;transform&quot;: &quot;scale(1.2)&quot;}" data-parallax--100-0="{&quot;transform&quot;: &quot;scale(1)&quot;}"
-                        draggable="false">
-                    </picture>
-                    <noscript>
-                        <picture class=" a-photos__img img-cover" draggable="false">
-                            <source srcset="assets/images/media/about/4.photos/image-2%40xxxl.webp" media="(min-width: 1920px) and (min-height: 700px)" width="180" height="220">
-                            <source srcset="assets/images/media/about/4.photos/image-2%40xxxl.webp" media="(min-width: 1440px) and (min-height: 700px)" width="180" height="220">
-                            <source srcset="assets/images/media/about/4.photos/image-2%40xxxl.webp" media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)" width="180" height="220">
-                            <img src="assets/images/media/about/4.photos/image-2%40xxxl.webp" alt="" width="180" height="220" data-plugin="parallax" data-parallax-clamp="true" data-parallax-enable-mq="null" data-parallax-100-0="{&quot;transform&quot;: &quot;scale(1.2)&quot;}" data-parallax--100-0="{&quot;transform&quot;: &quot;scale(1)&quot;}"
-                            draggable="false">
-                        </picture>
-                    </noscript>
-                </div>
-                <div class="a-photos__img-box col col--xs-2 col--md-2 pl-layout pr-2 px-0:md mx-layout:md" data-plugin="parallax" data-parallax-measure-selector=".sticky" data-parallax-clamp="true" data-parallax-enable-mq="md-up" data-parallax-100-0='{"transform": "translateY(40%)"}'
-                data-parallax--100-0='{"transform": "translateY(-40%)"}'>
-                    <picture class="is-invisible--js is-hidden--no-js a-photos__img img-cover" data-plugin="appear " draggable="false">
-                        <source data-srcset="assets/images/media/about/4.photos/image-3%40xxxl.webp" srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22240%22%20height=%22300%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20240%20300%22%3E%3C/svg%3E"
-                        media="(min-width: 1920px) and (min-height: 700px)" width="240" height="300">
-                        <source data-srcset="assets/images/media/about/4.photos/image-3%40xxxl.webp" srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22240%22%20height=%22300%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20240%20300%22%3E%3C/svg%3E"
-                        media="(min-width: 1440px) and (min-height: 700px)" width="240" height="300">
-                        <source data-srcset="assets/images/media/about/4.photos/image-3%40xxxl.webp" srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22240%22%20height=%22300%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20240%20300%22%3E%3C/svg%3E"
-                        media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)" width="240" height="300">
-                        <img data-src="assets/images/media/about/4.photos/image-3%40xxxl.webp" src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22240%22%20height=%22300%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20240%20300%22%3E%3C/svg%3E"
-                        alt="" width="240" height="300" data-plugin="parallax" data-parallax-clamp="true" data-parallax-enable-mq="null" data-parallax-100-0="{&quot;transform&quot;: &quot;scale(1.2)&quot;}" data-parallax--100-0="{&quot;transform&quot;: &quot;scale(1)&quot;}"
-                        draggable="false">
-                    </picture>
-                    <noscript>
-                        <picture class=" a-photos__img img-cover" draggable="false">
-                            <source srcset="assets/images/media/about/4.photos/image-3%40xxxl.webp" media="(min-width: 1920px) and (min-height: 700px)" width="240" height="300">
-                            <source srcset="assets/images/media/about/4.photos/image-3%40xxxl.webp" media="(min-width: 1440px) and (min-height: 700px)" width="240" height="300">
-                            <source srcset="assets/images/media/about/4.photos/image-3%40xxxl.webp" media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)" width="240" height="300">
-                            <img src="assets/images/media/about/4.photos/image-3%40xxxl.webp" alt="" width="240" height="300" data-plugin="parallax" data-parallax-clamp="true" data-parallax-enable-mq="null" data-parallax-100-0="{&quot;transform&quot;: &quot;scale(1.2)&quot;}" data-parallax--100-0="{&quot;transform&quot;: &quot;scale(1)&quot;}"
-                            draggable="false">
-                        </picture>
-                    </noscript>
-                </div>
-                <div class="a-photos__img-box col col--xs-4 col--md-3 pl-2 pl-0:md ml-layout ml-auto:md mr-0:md">
-                    <picture class="is-invisible--js is-hidden--no-js a-photos__img img-cover pl-layout pl-0:md" data-plugin="appear " draggable="false">
-                        <source data-srcset="assets/images/media/about/4.photos/image-4%40xxxl.webp" srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22360%22%20height=%22460%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20360%20460%22%3E%3C/svg%3E"
-                        media="(min-width: 1920px) and (min-height: 700px)" width="360" height="460">
-                        <source data-srcset="assets/images/media/about/4.photos/image-4%40xxxl.webp" srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22360%22%20height=%22460%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20360%20460%22%3E%3C/svg%3E"
-                        media="(min-width: 1440px) and (min-height: 700px)" width="360" height="460">
-                        <source data-srcset="assets/images/media/about/4.photos/image-4%40xxxl.webp" srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22360%22%20height=%22460%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20360%20460%22%3E%3C/svg%3E"
-                        media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)" width="360" height="460">
-                        <img data-src="assets/images/media/about/4.photos/image-4%40xxxl.webp" src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22360%22%20height=%22460%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20360%20460%22%3E%3C/svg%3E"
-                        alt="" width="360" height="460" data-plugin="parallax" data-parallax-clamp="true" data-parallax-enable-mq="null" data-parallax-100-0="{&quot;transform&quot;: &quot;scale(1.2)&quot;}" data-parallax--100-0="{&quot;transform&quot;: &quot;scale(1)&quot;}"
-                        draggable="false">
-                    </picture>
-                    <noscript>
-                        <picture class=" a-photos__img img-cover pl-layout pl-0:md" draggable="false">
-                            <source srcset="assets/images/media/about/4.photos/image-4%40xxxl.webp" media="(min-width: 1920px) and (min-height: 700px)" width="360" height="460">
-                            <source srcset="assets/images/media/about/4.photos/image-4%40xxxl.webp" media="(min-width: 1440px) and (min-height: 700px)" width="360" height="460">
-                            <source srcset="assets/images/media/about/4.photos/image-4%40xxxl.webp" media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)" width="360" height="460">
-                            <img src="assets/images/media/about/4.photos/image-4%40xxxl.webp" alt="" width="360" height="460" data-plugin="parallax" data-parallax-clamp="true" data-parallax-enable-mq="null" data-parallax-100-0="{&quot;transform&quot;: &quot;scale(1.2)&quot;}" data-parallax--100-0="{&quot;transform&quot;: &quot;scale(1)&quot;}"
-                            draggable="false">
-                        </picture>
-                    </noscript>
-                </div>
-            </div> -->
             <div class="a-photos__inner row" data-plugin="parallax" data-parallax-clamp="true" data-parallax-enable-mq="md-up" data-parallax-100-0='{"transform": "translateY(30%)"}' data-parallax--100-0='{"transform": "translateY(-30%)"}'>
                 <h3 class="a-photos__text h2 px-layout px-0:lg col col--md-8 mb-1 offset--md-2 leading-trim">
                   JOIN BST “𝑰𝑵𝑵𝑬𝑹 𝑪𝑰𝑹𝑪𝑳𝑬”
@@ -111,7 +18,8 @@
                
                 <div class="col col--md-10 offset--md-1  text-t1 leading-trim" data-reveal="text">
                         <div class="container glass-card">
-                            <form action="#"  method="POST">
+                            <form action="<?php echo base_url('channelpartner/submit'); ?>" method="POST" enctype="multipart/form-data">
+                                <!-- <input type="hidden" name="<?php //echo $this->security->get_csrf_token_name(); ?>" value="<?php echo $this->security->get_csrf_hash(); ?>"> -->
                                 <div class="row">
                                     <div class="col col--md-5">
                                         <div class="form-group widthfix">
@@ -152,68 +60,100 @@
                                     <div class="col col--md-5">
                                         <div class="form-group widthfix">
                                             <label for="rera-no">*RERA REGISTRATION NUMBER</label>
-                                            <input type="text" id="rera-no" name="rera-no" placeholder="RERA Registration Number" required>
+                                            <input type="text" name="rera_no" id="rera-no" required>
                                         </div>
                                     </div>
                                     <div class="col col--md-5">
                                         <div class="form-group ">
                                             <label for="region">*REGION OF OPERATION</label>
-                                            <select id="region" name="region" placeholder="Region of Operation" required>
-                                                <option value="" disabled selected>Select</option>
+                                            <select id="region" name="region" required>
+                                                <option value="" disabled selected>Select Region</option>
+                                                <option value="North India">North India</option>
+                                                <option value="South India">South India</option>
+                                                <option value="East India">East India</option>
+                                                <option value="West India">West India</option>
+                                                <option value="Central India">Central India</option>
+                                                <option value="North East India">North East India</option>
+                                                <option value="Pan India">Pan India</option>
+                                                <option value="International">International</option>
                                             </select>
                                         </div>
                                     </div>
                                     <div class="col col--md-5">
                                         <div class="form-group widthfix">
                                             <label for="pan-no">*PAN NUMBER</label>
-                                            <input type="text" id="pan-no" name="pan-no" placeholder="PAN Number" required>
+                                            <input type="text" name="pan_no" id="pan-no" required>
                                         </div>
                                     </div>
                                     <div class="col col--md-5">
                                         <div class="form-group ">
                                             <label for="member-of">MEMBER OF</label>
-                                            <select id="member-of" name="member-of" placeholder="Member of">
-                                                <option value="" disabled selected>Select</option>
+                                           <select name="member_of" id="member-of">
+                                                <option value="">Select Association</option>
+                                                <option value="NAR-India">NAR-India</option>
+                                                <option value="CREDAI">CREDAI</option>
+                                                <option value="NAREDCO">NAREDCO</option>
+                                                <option value="RERA Registered">RERA Registered Association</option>
+                                                <option value="Local Real Estate Association">Local Real Estate Association</option>
+                                                <option value="Other Association">Other</option>
+                                                <option value="None">Not a Member</option>
                                             </select>
                                         </div>
                                     </div>
                                     <div class="col col--md-5">
                                         <div class="form-group widthfix">
                                             <label>GST CERTIFICATE <span style="text-transform: none; font-weight: normal; font-size: small;" font-size: small;>(File Types: Jpg, Jpeg, Png, Pdf, Max Size: 2 MB)</span></label>
-                                                <input type="file" id="gst-file" name="gst-file" accept=".jpg,.jpeg,.png,.pdf" onchange="document.getElementById('gst-file-name').textContent = this.files[0] ? this.files[0].name : 'No file chosen'">
+                                            <input type="file" name="gst_file" id="gst-file" accept=".jpg,.jpeg,.png,.pdf">
                                         </div>
                                     </div>
                                     <div class="col col--md-5">
                                         <div class="form-group ">
                                             <label>*RERA CERTIFICATE <span style="text-transform: none; font-weight: normal; font-size: small;">(File Types: Jpg, Jpeg, Png, Pdf, Max Size: 2 MB)</span></label>
-                                                <input type="file" id="rera-file" name="rera-file" accept=".jpg,.jpeg,.png,.pdf" required onchange="document.getElementById('rera-file-name').textContent = this.files[0] ? this.files[0].name : 'No file chosen'">
+                                            <input type="file" name="rera_file" id="rera-file" accept=".jpg,.jpeg,.png,.pdf" required>
                                         </div>
                                     </div>
                                     <div class="col col--md-5">
                                         <div class="form-group widthfix">
                                             <label>*SCANNED PAN CARD <span style="text-transform: none; font-weight: normal;">(File Types: Jpg, Jpeg, Png, Pdf, Max Size: 2 MB)</span></label>
-                                                <input type="file" id="pan-file" name="pan-file" accept=".jpg,.jpeg,.png,.pdf" required onchange="document.getElementById('pan-file-name').textContent = this.files[0] ? this.files[0].name : 'No file chosen'">
+                                            <input type="file" name="pan_file" id="pan-file" accept=".jpg,.jpeg,.png,.pdf" required>
                                         </div>
                                     </div>
                                     <div class="col col--md-5">
                                         <div class="form-group ">
                                             <label for="firm-name">FIRM NAME</label>
-                                            <input type="text" id="firm-name" name="firm-name">
+                                            <input type="text" name="firm_name" id="firm-name">
                                         </div>
                                     </div>
                                     <div class="col col--md-5">
                                         <div class="form-group widthfix">
                                             <label for="sourcing-manager">SOURCING MANAGER</label>
-                                            <select id="sourcing-manager" name="sourcing-manager">
-                                                <option value="" disabled selected>Select</option>
+                                            <select name="sourcing_manager" id="sourcing-manager">
+                                                <option value="">Select Sourcing Manager</option>
+                                                <option value="Direct">Direct</option>
+                                                <option value="Sales Team">Sales Team</option>
+                                                <option value="Reference">Reference</option>
+                                                <option value="Digital Marketing">Digital Marketing</option>
+                                                <option value="Website">Website</option>
+                                                <option value="Social Media">Social Media</option>
+                                                <option value="Other">Other</option>
                                             </select>
                                         </div>
                                     </div>
                                     <div class="col col--md-5">
                                         <div class="form-group ">
                                             <label for="firm-type">*TYPE OF FIRM</label>
-                                            <select id="firm-type" name="firm-type" required>
-                                                <option value="" disabled selected>Select</option>
+                                            <select name="firm_type" id="firm-type" required>
+                                                <option value="">Select Firm Type</option>
+                                                <option value="Proprietorship">Proprietorship</option>
+                                                <option value="Partnership">Partnership Firm</option>
+                                                <option value="LLP">Limited Liability Partnership (LLP)</option>
+                                                <option value="Private Limited">Private Limited Company</option>
+                                                <option value="Public Limited">Public Limited Company</option>
+                                                <option value="Individual">Individual / Freelancer</option>
+                                                <option value="HUF">Hindu Undivided Family (HUF)</option>
+                                                <option value="Trust">Trust</option>
+                                                <option value="Society">Society</option>
+                                                <option value="Other">Other</option>
                                             </select>
                                         </div>
                                     </div>
@@ -244,9 +184,24 @@
                                                 <!-- <button class="btn btn--sm btn--primary btn--text-small is-hidden--md-up" type="submit">
                                                     <span class="btn__content"><span class="btn__text">Submit request</span></span>
                                                 </button> -->
-                                                <button type="submit" class="btn btn--secondary  golden mobbtngolden is-hidden--md-up" 
+                                                <!-- <button type="submit" class="btn btn--secondary  golden mobbtngolden is-hidden--md-up" 
                                                     style="border:none !important;display: inline-flex; align-items: center; justify-content: center; color: #2a2f31 !important;">
                                                     Submit a request   <span class="blogs-view-arrow">&#8594;</span>         
+                                                </button> -->
+                                                <button type="submit"
+                                                    class="btn btn--secondary golden mobbtngolden is-hidden--md-up"
+                                                    style="border:none !important;
+                                                        display:inline-flex;
+                                                        align-items:center;
+                                                        justify-content:center;
+                                                        color:#2a2f31 !important;
+                                                        position:relative;
+                                                        z-index:10;
+                                                        cursor:pointer;
+                                                        pointer-events:auto;">
+
+                                                    Submit a request
+                                                    <span class="blogs-view-arrow">&#8594;</span>
                                                 </button>
                                             </div>
                                     </div>

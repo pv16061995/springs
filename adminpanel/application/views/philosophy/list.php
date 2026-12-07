@@ -74,7 +74,8 @@
                 <div class="card">
                   <div class="card-header">
                     <h5>Philosophy List</h5>
-                    <a href="<?php echo base_url();?>philosophy/add" class="btn btn-primary float-end">Add Philosophy</a>
+                    <?php $page = !empty($this->input->get('page')) ? $this->input->get('page') : '';?>
+                    <a href="<?php echo base_url();?>philosophy/add?page=<?php echo $page; ?>" class="btn btn-primary float-end">Add Philosophy</a>
                   </div>
                   <div class="card-body">
                     <div class="table-responsive">
@@ -113,24 +114,11 @@
                             <td><?php echo $philosophy['updated_at']; ?></td>
                             <td>
                                 <a href="<?php echo base_url();?>philosophy/edit/<?php echo $philosophy['id']; ?>" class="fa fa-edit"></a>
-                                <a href="<?php echo base_url();?>philosophy/delete/<?php echo $philosophy['id']; ?>" class="fa fa-trash"></a>
+                                <a href="<?php echo base_url('delete_record/philosophies/' . $philosophy['id']); ?>" class="fa fa-trash"></a>
                             </td>
                           </tr>
                           <?php endforeach; ?>
                         </tbody>
-                        <tfoot>
-                          <tr>
-                            <th>#</th>
-                            <th>Short Name</th>
-                            <th>Heading</th>
-                            <th>Description</th>
-                            <th>Display Order</th>
-                            <th>Display Status</th>
-                            <th>Created at</th>
-                            <th>Updated at</th>
-                            <th>Actions</th>
-                          </tr>
-                        </tfoot>
                       </table>
                     </div>
                   </div>

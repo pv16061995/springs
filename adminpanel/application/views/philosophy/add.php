@@ -48,106 +48,204 @@
                               <h5>Add/Edit Philosophy</h5>
                            </div>
                            <div class="card-body add-post">
-                             <form class="row needs-validation" method="post" action="<?php echo base_url();?>philosophy/save" enctype="multipart/form-data">
+                                <form class="row needs-validation"
+                                    method="post"
+                                    action="<?php echo base_url('philosophy/save'); ?>"
+                                    enctype="multipart/form-data">
 
-                            <?php if (!empty($philosophy)) : ?>
-                                <input type="hidden" name="id" value="<?php echo $philosophy['id']; ?>">
-                            <?php endif; ?>
-
-                            <!-- Client Name -->
-                            <div class="col-md-6">
-                                <div class="form-group">
-                                    <label for="client_name">Short Name:</label>
-                                    <input type="text"
-                                        class="form-control"
-                                        id="short_name"
-                                        name="short_name"
-                                        placeholder="Enter Short Name"
-                                        value="<?php echo !empty($philosophy) ? htmlspecialchars($philosophy['short_name']) : ''; ?>"
-                                        required>
-                                </div>
-                            </div>
-                            <!-- Heading -->
-                            <div class="col-md-6">
-                                <div class="form-group">
-                                    <label for="heading">Heading:</label>
-                                    <input type="text"
-                                        class="form-control"
-                                        id="heading"
-                                        name="heading"
-                                        placeholder="Enter Heading"
-                                        value="<?php echo !empty($philosophy) ? htmlspecialchars($philosophy['heading']) : ''; ?>"
-                                        required>
-                                </div>
-                            </div>
-                            <!-- Description -->
-                            <div class="col-md-12">
-                                <div class="form-group">
-                                    <label for="description">Description:</label>
-                                    <textarea
-                                      class="form-control"
-                                      id="description"
-                                      name="description"
-                                      rows="5"
-                                      placeholder="Enter Description"
-                                      required><?php echo !empty($philosophy) ? htmlspecialchars($philosophy['description'], ENT_QUOTES, 'UTF-8') : ''; ?></textarea>
-                                </div>
-                            </div>
-
-                            <!-- Display Status -->
-                            <div class="col-md-6">
-                                <div class="form-group">
-                                    <label>Display Status:</label>
-                                    <div class="m-checkbox-inline">
-
-                                        <label class="f-w-500 mr-3">
-                                            <input class="radio_animated"
-                                                type="radio"
-                                                name="display_status"
-                                                value="1"
-                                                <?php echo (!empty($philosophy))
-                                                    ? ($philosophy['display_status']==1 ? 'checked' : '')
-                                                    : 'checked'; ?>>
-                                            Active
-                                        </label>
-
-                                        <label class="f-w-500">
-                                            <input class="radio_animated"
-                                                type="radio"
-                                                name="display_status"
-                                                value="0"
-                                                <?php echo (!empty($philosophy) && $philosophy['display_status']==0) ? 'checked' : ''; ?>>
-                                            Inactive
-                                        </label>
-
+                                    <?php if (!empty($philosophy)) : ?>
+                                        <input type="hidden" name="id"
+                                            value="<?php echo $philosophy['id']; ?>">
+                                    <?php endif; ?>
+                                    <?php $page = !empty($this->input->get('page')) ? $this->input->get('page') : '';?>
+                                    <!-- Page Name -->
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label for="page_name">Page Name:</label>
+                                            <input type="text"
+                                                class="form-control"
+                                                id="page_name"
+                                                name="page_name"
+                                                placeholder="Enter Page Name"
+                                                value="<?php echo !empty($philosophy) ? htmlspecialchars($philosophy['page_name'], ENT_QUOTES, 'UTF-8') : $page; ?>"
+                                                required readonly>
+                                        </div>
                                     </div>
-                                </div>
-                            </div>
 
-                            <!-- Display Order -->
-                            <div class="col-md-6">
-                                <div class="form-group">
-                                    <label for="display_order">Display Order:</label>
-                                    <input type="number"
-                                        class="form-control"
-                                        id="display_order"
-                                        name="display_order"
-                                        min="0"
-                                        value="<?php echo !empty($philosophy) ? $philosophy['display_order'] : 0; ?>">
-                                </div>
-                            </div>
+                                    <!-- Short Name -->
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label for="short_name">Short Name:</label>
+                                            <input type="text"
+                                                class="form-control"
+                                                id="short_name"
+                                                name="short_name"
+                                                placeholder="Enter Short Name"
+                                                value="<?php echo !empty($philosophy) ? htmlspecialchars($philosophy['short_name'], ENT_QUOTES, 'UTF-8') : ''; ?>"
+                                                required>
+                                        </div>
+                                    </div>
 
-                            <!-- Submit -->
-                            <div class="col-md-12">
-                                <button class="btn btn-primary" type="submit">
-                                    <?php echo !empty($philosophy) ? 'Update Philosophy' : 'Save Philosophy'; ?>
-                                </button>
+                                    <!-- Heading -->
+                                    <div class="col-md-12">
+                                        <div class="form-group">
+                                            <label for="heading">Heading:</label>
+                                            <input type="text"
+                                                class="form-control"
+                                                id="heading"
+                                                name="heading"
+                                                placeholder="Enter Heading"
+                                                value="<?php echo !empty($philosophy) ? htmlspecialchars($philosophy['heading'], ENT_QUOTES, 'UTF-8') : ''; ?>"
+                                                required>
+                                        </div>
+                                    </div>
 
-                                <button class="btn btn-light" type="reset">
-                                    Reset
-                                </button>
-                            </div>
-                        </form>
+                                    <!-- Description -->
+                                    <div class="col-md-12">
+                                        <div class="form-group">
+                                            <label for="description">Description:</label>
+                                            <textarea class="form-control"
+                                                    id="description"
+                                                    name="description"
+                                                    rows="5"
+                                                    placeholder="Enter Description"><?php echo !empty($philosophy) ? htmlspecialchars($philosophy['description'], ENT_QUOTES, 'UTF-8') : ''; ?></textarea>
+                                        </div>
+                                    </div>
+                                    <?php if($page == 'about') : ?>
+                                    <!-- Image XXXL -->
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label for="image_xxxl">Image XXXL (570 × 763):</label>
+                                            <input type="file"
+                                                class="form-control"
+                                                id="image_xxxl"
+                                                name="image_xxxl"
+                                                accept="image/jpeg,image/png,image/webp">
+
+                                            <?php if (!empty($philosophy['image_xxxl'])) : ?>
+                                                <div class="mt-2">
+                                                    <img src="<?php echo actual_url($philosophy['image_xxxl']); ?>"
+                                                        alt="Image XXXL"
+                                                        style="max-width:150px; height:auto;">
+                                                </div>
+                                            <?php endif; ?>
+                                        </div>
+                                    </div>
+
+                                    <!-- Image XXL -->
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label for="image_xxl">Image XXL (448 × 600):</label>
+                                            <input type="file"
+                                                class="form-control"
+                                                id="image_xxl"
+                                                name="image_xxl"
+                                                accept="image/jpeg,image/png,image/webp">
+
+                                            <?php if (!empty($philosophy['image_xxl'])) : ?>
+                                                <div class="mt-2">
+                                                    <img src="<?php echo actual_url($philosophy['image_xxl']); ?>"
+                                                        alt="Image XXL"
+                                                        style="max-width:150px; height:auto;">
+                                                </div>
+                                            <?php endif; ?>
+                                        </div>
+                                    </div>
+
+                                    <!-- Image MD -->
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label for="image_md">Image MD (320 × 429):</label>
+                                            <input type="file"
+                                                class="form-control"
+                                                id="image_md"
+                                                name="image_md"
+                                                accept="image/jpeg,image/png,image/webp">
+
+                                            <?php if (!empty($philosophy['image_md'])) : ?>
+                                                <div class="mt-2">
+                                                    <img src="<?php echo actual_url($philosophy['image_md']); ?>"
+                                                        alt="Image MD"
+                                                        style="max-width:150px; height:auto;">
+                                                </div>
+                                            <?php endif; ?>
+                                        </div>
+                                    </div>
+
+                                    <!-- Image XS -->
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label for="image_xs">Image XS (320 × 429):</label>
+                                            <input type="file"
+                                                class="form-control"
+                                                id="image_xs"
+                                                name="image_xs"
+                                                accept="image/jpeg,image/png,image/webp">
+
+                                            <?php if (!empty($philosophy['image_xs'])) : ?>
+                                                <div class="mt-2">
+                                                    <img src="<?php echo actual_url($philosophy['image_xs']); ?>"
+                                                        alt="Image XS"
+                                                        style="max-width:150px; height:auto;">
+                                                </div>
+                                            <?php endif; ?>
+                                        </div>
+                                    </div>
+                                    <?php endif; ?>
+                                    <!-- Display Status -->
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label>Display Status:</label>
+
+                                            <div class="m-checkbox-inline">
+                                                <label class="f-w-500 mr-3">
+                                                    <input class="radio_animated"
+                                                        type="radio"
+                                                        name="display_status"
+                                                        value="1"
+                                                        <?php echo (!empty($philosophy))
+                                                            ? ($philosophy['display_status'] == 1 ? 'checked' : '')
+                                                            : 'checked'; ?>>
+                                                    Active
+                                                </label>
+
+                                                <label class="f-w-500">
+                                                    <input class="radio_animated"
+                                                        type="radio"
+                                                        name="display_status"
+                                                        value="0"
+                                                        <?php echo (!empty($philosophy) && $philosophy['display_status'] == 0) ? 'checked' : ''; ?>>
+                                                    Inactive
+                                                </label>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Display Order -->
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label for="display_order">Display Order:</label>
+                                            <input type="number"
+                                                class="form-control"
+                                                id="display_order"
+                                                name="display_order"
+                                                min="0"
+                                                value="<?php echo !empty($philosophy) ? $philosophy['display_order'] : 0; ?>">
+                                        </div>
+                                    </div>
+
+                                    <!-- Submit -->
+                                    <div class="col-md-12">
+                                        <button class="btn btn-primary" type="submit">
+                                            <?php echo !empty($philosophy) ? 'Update Philosophy' : 'Save Philosophy'; ?>
+                                        </button>
+
+                                        <button class="btn btn-light" type="reset">
+                                            Reset
+                                        </button>
+                                    </div>
+
+                                </form>
                            </div>
                         </div>
                      </div>

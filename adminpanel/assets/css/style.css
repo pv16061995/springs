@@ -5183,7 +5183,8 @@ table tbody .border-bottom-warning td {
         color: #242934;
         margin-bottom: 0; }
     .page-wrapper.compact-wrapper .page-body-wrapper header.main-nav .sidebar-user {
-      padding: 30px;
+      /* padding: 30px; */
+      padding: 0px;
       position: relative;
       border-bottom: 1px solid #e6edef;
       margin-bottom: 20px; }
@@ -5248,7 +5249,8 @@ table tbody .border-bottom-warning td {
       display: none; }
     .page-wrapper.compact-wrapper .page-body-wrapper header.main-nav .main-navbar .nav-menu {
       border-radius: 0;
-      height: calc(100vh - 355px);
+      /* height: calc(100vh - 355px); */
+      height: calc(140vh - 381px) !important;
       left: -300px;
       z-index: 99;
       -webkit-transition: color 1s ease;

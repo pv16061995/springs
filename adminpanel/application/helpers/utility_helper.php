@@ -46,6 +46,16 @@ function is_login(){
 		
 	}
 
+	// function actual_url($path){
+	// 	return 'http://bst.maxsosha.com/' . $path;
+	// }
+	function actual_url($path = '')
+{
+    $url = rtrim(base_url(), '/') . '/' . ltrim($path, '/');
+	$url = str_replace('/adminpanel/', '/', $url);
+	return $url;
+}
+
     function setting_menu()
 {  
 	$CI = get_instance();		

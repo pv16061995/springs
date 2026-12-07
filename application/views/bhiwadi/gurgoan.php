@@ -40,32 +40,45 @@
 
             <div class="page-content js-page-content">
                 <main id="top">
-                    <section class="section ui-dark" data-scroll-section
-                        data-themed-class="ui-dak">
+                    <section class="section ui-dark" data-scroll-section data-themed-class="ui-dak">
                         <div class="project-green-bhoomi ">
-
-                            <div class="project-hero-section bgimage gurgoan_bg_img">
+                            <div class="project-hero-section bgimage gurgoan_bg_img" style="background-image: linear-gradient(90deg,rgba(0, 75, 65, 0.95) 0%,rgba(0, 85, 72, 0.85) 25%,rgba(0, 85, 72, 0.65) 55%,transparent 71%) ,url('<?php echo base_url($page['background_image']); ?>') !important;">
                                 <div class="row row--middle-lg">
                                     <div class="col col--lg-6 col--md-6 col--12 project-hero-content pl-1">
                                         <div class="tag-container">
                                             <span class="tag-line"></span>
-                                            <span class="tag-text">WHY GURGAON</span>
+                                            <span class="tag-text"><?php echo html_escape($page['tag_name']); ?></span>
                                         </div>
-                                        <h1 class="h1  ml-1 leading-trim" style="line-height: 1.4;" >
-                                          Why Invest in
-                                        </h1>
-                                         
-                                         <h1 class="h1 ml-1 leading-trim" data-reveal="text" style="color: #d7ab3e !important;"> Gurgaon?</h1>
-
-                                        <p class="fs24 leading-trim  ml-1 pt-0.5 pb-0.5">
-                                            Where Corporate Growth, World-Class </br> Infrastructure and Real Estate Opportunities</br> Come Together.
-                                        </p>
-                                      
-                                            
+                                        <h1 class="h1  ml-1 leading-trim" style="line-height: 1.4;" ><?php echo html_escape($page['hero_heading']); ?></h1>
+                                        <h1 class="h1 ml-1 leading-trim" data-reveal="text" style="color: #d7ab3e !important;"> <?php echo html_escape($page['hero_highlight']); ?></h1>
+                                        <p class="fs24 leading-trim  ml-1 pt-0.5 pb-0.5"><?php echo nl2br(html_escape($page['hero_description'])); ?></p>
                                         <div class="stats-container pt-1">
+                                            <?php if (!empty($statistics)): ?>
+                                                <?php foreach ($statistics as $stat): ?>
 
-                                            <!-- Item 1: City Population -->
-                                            <div class="stat-item">
+                                                    <div class="stat-item">
+
+                                                        <?php if (!empty($stat['icon_svg'])): ?>
+                                                            <?php echo $stat['icon_svg']; ?>
+                                                        <?php endif; ?>
+
+                                                        <div class="stat-content">
+
+                                                            <span class="stat-title">
+                                                                <?php echo html_escape($stat['stat_title']); ?>
+                                                            </span>
+
+                                                            <span class="stat-subtitle">
+                                                                <?php echo html_escape($stat['stat_subtitle']); ?>
+                                                            </span>
+
+                                                        </div>
+
+                                                    </div>
+
+                                                <?php endforeach; ?>
+                                            <?php endif; ?>
+                                            <!-- <div class="stat-item">
                                                 <svg class="stat-icon" viewBox="0 0 24 24" fill="none"
                                                     stroke="currentColor" stroke-width="2"
                                                     stroke-linecap="round" stroke-linejoin="round">
@@ -79,8 +92,6 @@
                                                     <span class="stat-subtitle">Estimated city population</span>
                                                 </div>
                                             </div>
-
-                                            <!-- Item 2: Highway Connectivity -->
                                             <div class="stat-item">
                                                 <svg class="stat-icon" viewBox="0 0 24 24" fill="none"
                                                     stroke="currentColor" stroke-width="2"
@@ -96,8 +107,6 @@
                                                     <span class="stat-subtitle">Highway connectivity</span>
                                                 </div>
                                             </div>
-
-                                            <!-- Item 3: Metro Connectivity -->
                                             <div class="stat-item">
                                                 <svg class="stat-icon" viewBox="0 0 24 24" fill="none"
                                                     stroke="currentColor" stroke-width="2"
@@ -113,255 +122,95 @@
                                                     <span class="stat-title">28.5 KM</span>
                                                     <span class="stat-subtitle">Planned Gurugram Metro</span>
                                                 </div>
-                                            </div>
-
+                                            </div> -->
                                         </div>
-                                        <!-- <div class="project-actions  ml-1 ">
-                                            <a href="#" class="btn btn--primary btn--clone btn--text-small is-hidden--sm-down btn--cloned" data-plugin=" button" data-button-clone-content="true">
-                                                <span class="btn__content">
-                                                    <span class="btn__text btn__text--clone">
-                                                       Get Investor Guide
-                                                        <svg class="icon icon-arrow-right" width="14" height="16" aria-hidden="true"
-                                                            viewBox="0 0 14 16" style="--icon-width: 14; --icon-height: 16;">
-                                                            <use href="assets/images/icons.svg#arrow-right"
-                                                                xlink:href="assets/images/icons.svg#arrow-right"></use>
-                                                        </svg>
-                                                    </span>
-                                                </span>
-                                            </a>
-                                            
-                                        </div> -->
                                     </div>
-                                   
                                 </div>
                             </div>
-
                             <div class="project-360 bgclwht">
                                 <div class="row row--middle-lg">
                                     <div class="col col--lg-12 col--md-12 col--12 pr-1 pt-0.5 project-about-content pl-1">
                                         <div class="tag-container">
-                                            <span class="tag-text" style=" color: #162d24; border-bottom: 2px solid; padding: 5px;  font-size: 21px;">How It Stands Out</span>
+                                            <span class="tag-text" style=" color: #162d24; border-bottom: 2px solid; padding: 5px;  font-size: 21px;"><?php echo html_escape($page['about_tag']); ?></span>
                                         </div>
-                                        
-                                        <h2 class="h1 leading-trim blkfc  pb-1">
-                                            Key Investment<br>Advantages
-                                        </h2>
+                                        <h2 class="h1 leading-trim blkfc  pb-1"><?php echo nl2br(html_escape($page['about_heading'])); ?></h2>
                                         <div class="project-divider"></div>
-                                       
-                                       <div class="advantages-grid">
-
-                                            <!-- Item 1: Corporate & Employment Hub -->
-                                            <div class="advantage-box">
-                                                <div class="badge-icon">
-                                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                                        <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
-                                                        <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
-                                                    </svg>
-                                                </div>
-                                                <div class="advantage-details">
-                                                    <h3 class="advantage-heading">Corporate &amp; Employment Hub</h3>
-                                                    <p class="advantage-text">Home to leading multinational companies, IT parks, financial institutions and global business centres, Gurugram has a strong employment-driven real estate ecosystem.</p>
-                                                </div>
-                                            </div>
-
-                                            <!-- Item 2: Strategic NCR Connectivity -->
-                                            <div class="advantage-box">
-                                                <div class="badge-icon">
-                                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                                        <path d="M12 21s-6-5.33-6-10a6 6 0 0 1 12 0c0 4.67-6 10-6 10z"/>
-                                                        <circle cx="12" cy="11" r="2"/>
-                                                    </svg>
-                                                </div>
-                                                <div class="advantage-details">
-                                                    <h3 class="advantage-heading">Strategic NCR Connectivity</h3>
-                                                    <p class="advantage-text">Excellent connectivity through NH-48, Dwarka Expressway, Delhi Metro, Rapid Metro and proximity to IGI Airport strengthens its regional accessibility.</p>
-                                                </div>
-                                            </div>
-
-                                            <!-- Item 3: Expanding Metro Infrastructure -->
-                                            <div class="advantage-box">
-                                                <div class="badge-icon">
-                                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                                        <rect x="4" y="3" width="16" height="16" rx="2"/>
-                                                        <path d="M6 19v2M18 19v2M8 11h8M9 15h.01M15 15h.01"/>
-                                                    </svg>
-                                                </div>
-                                                <div class="advantage-details">
-                                                    <h3 class="advantage-heading">Expanding Metro Infrastructure</h3>
-                                                    <p class="advantage-text">The 28.5-km Millennium City Centre–Cyber City metro corridor is under development, while a proposed 35.25-km Sector 56–Panchgaon corridor aims to connect emerging residential, commercial and industrial hubs.</p>
-                                                </div>
-                                            </div>
-
-                                            <!-- Item 4: Emerging Business & Commercial Districts -->
-                                            <div class="advantage-box">
-                                                <div class="badge-icon">
-                                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                                        <path d="M3 21h18"/>
-                                                        <path d="M5 21V7l8-4v18"/>
-                                                        <path d="M19 21V11l-6-3"/>
-                                                        <path d="M9 9h.01M9 12h.01M9 15h.01"/>
-                                                    </svg>
-                                                </div>
-                                                <div class="advantage-details">
-                                                    <h3 class="advantage-heading">Emerging Business &amp; Commercial Districts</h3>
-                                                    <p class="advantage-text">Developments such as Global City are expected to introduce new commercial, institutional and mixed-use opportunities to the region.</p>
-                                                </div>
-                                            </div>
-
-                                            <!-- Item 5: Growing Residential Demand -->
-                                            <div class="advantage-box">
-                                                <div class="badge-icon">
-                                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
-                                                        <polyline points="9 22 9 12 15 12 15 22"/>
-                                                    </svg>
-                                                </div>
-                                                <div class="advantage-details">
-                                                    <h3 class="advantage-heading">Growing Residential Demand</h3>
-                                                    <p class="advantage-text">A strong base of corporate professionals, business owners and working families supports demand across residential segments, from premium housing to planned communities.</p>
-                                                </div>
-                                            </div>
-
+                                        <div class="advantages-grid">
+                                            <?php if (!empty($advantages)): ?>
+                                                <?php foreach ($advantages as $advantage): ?>
+                                                    <div class="advantage-box">
+                                                        <div class="badge-icon">
+                                                            <?php if (!empty($advantage['icon_svg'])): ?>
+                                                            <?php echo $advantage['icon_svg']; ?>
+                                                            <?php endif; ?>
+                                                        </div>
+                                                        <div class="advantage-details">
+                                                            <h3 class="advantage-heading">
+                                                                <?php echo html_escape($advantage['heading']); ?>
+                                                            </h3>
+                                                            <p class="advantage-text">
+                                                                <?php echo html_escape($advantage['description']); ?>
+                                                            </p>
+                                                        </div>
+                                                    </div>
+                                                <?php endforeach; ?>
+                                            <?php endif; ?>
                                         </div>
-
                                         <!-- Latest Infrastructure & Development Highlights -->
                                         <div class="highlights-container" style="margin-top: 30px;">
-                                            <h3 class="highlights-heading" style="font-size: 20px; font-weight: 600; margin-bottom: 15px;">Latest Infrastructure &amp; Development Highlights</h3>
-                                            <ul class="highlights-list" style="list-style-type: disc; padding-left: 20px; line-height: 1.6;color: #1b3229;">
-                                                <li>In October 2026, the Haryana government cleared a ₹1,662 crore civil works package for the second phase of Gurugram Metro, covering the Sector 9–Cyber City stretch.</li>
-                                                <li>The proposed Sector 56–Panchgaon Metro corridor, spanning 35.25 km with 28 stations, is planned to connect Global City, New Gurugram, IMT Manesar and Panchgaon. Its revised DPR was under finalisation in September 2026.</li>
-                                                <li>Haryana's 2026 Budget announced major road infrastructure projects, including a 14-km elevated road corridor connecting Ghata, Vatika Chowk and NH-48.</li>
+                                            <h3 class="highlights-heading" style="font-size: 20px; font-weight: 600; margin-bottom: 15px;"><?php echo html_escape($page['highlights_heading']); ?></h3>
+                                            <ul class="highlights-list" style="list-style-type: disc; padding-left: 20px; line-height: 1.6; color: #1b3229;">
+                                                <?php if (!empty($highlights)): ?>
+                                                    <?php foreach ($highlights as $highlight): ?>
+                                                        <li><?php echo html_escape($highlight['description']); ?></li>
+                                                    <?php endforeach; ?>
+                                                <?php endif; ?>
                                             </ul>
-                                            
-                                            <p class="closing-statement" style="margin-top: 20px; font-weight: 500; font-style: italic;max-width:none;">
-                                                Gurugram is more than a real estate destination. It is an evolving economic ecosystem where infrastructure, employment and urban development continue to shape future investment opportunities.
-                                            </p>
+                                            <?php if (!empty($page['closing_statement'])): ?>
+                                                <p class="closing-statement" style="margin-top: 20px; font-weight: 500; font-style: italic; max-width: none;">
+                                                    <?php echo html_escape($page['closing_statement']); ?>
+                                                </p>
+                                            <?php endif; ?>
                                         </div>
-                                                                                
-                                                                            </div>
-                                                                        
-                                                                            
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </main>
+                <?php $this->load->view('common/footer'); ?>
+            </div>
+            <div class="js-modal">
+                <?php $this->load->view('common/modal/callback'); ?>
+                <?php $this->load->view('common/modal/favorite'); ?>
+                <?php $this->load->view('common/modal/subscribe'); ?>
+                <?php $this->load->view('common/modal/subscribe_penthouse'); ?>
+                <?php $this->load->view('common/modal/subscribe_townhouse'); ?>
+                <?php $this->load->view('common/modal/favorite_email'); ?>
+                <?php $this->load->view('common/modal/menu'); ?>
+                <?php $this->load->view('common/modal/menu_picker'); ?>
+            </div>
+        </div>
+    </div>
+    <?php $this->load->view('common/cookies'); ?>
 
-                                                                        </div>
-                                                                    </div>
-
-                                                                
-
-                                                                    
-
-                                                                        
-                                                                            
-                                                                        
-                                                                        
-                                                                    <!-- <div class="project-advantages bgclwht">
-                                                                        <div class="gallery-container">
-                                                                            <div class="gallery-header">
-                                                                                <div class="header-title-wrapper">
-                                                                                    <div class="tag-container">
-                                                                                        <span class="tag-text" style=" color: #162d24; border-bottom: 2px solid; padding: 5px;  font-size: 21px;">LATEST NEWS & DEVELOPMENTS</span>
-                                                                                    </div>
-                                                                                    <h2 class="main-title" style="color: #162d24;">Recent Developments in Gurgaon</h2>
-                                                                                </div>
-                                                                            
-                                                                            
-                                                                                <a href="<?php echo base_url('gallery'); ?>" class="btn btn--secondary  golden mobbtngolden" 
-                                                                                    style="border:none !important;display: inline-flex; align-items: center; justify-content: center; color: #2a2f31 !important;">
-                                                                                    View All Updates <span class="blogs-view-arrow">&#8594;</span>         
-                                                                                </a>
-                                                                            </div>
-
-                                                                            <div class="video-grid">
-                                                                                
-                                                                                <div class="video-card span-5" onclick="openVideoModal('BST Masterplan Overview')">
-                                                                                <div class="vimeo-video">
-                                                                                        <iframe
-                                                                                            src="https://player.vimeo.com/video/1239749674?autoplay=1&muted=1&loop=1&background=1"
-                                                                                            title="BST Masterplan Overview"
-                                                                                            allow="autoplay; fullscreen; picture-in-picture"
-                                                                                            allowfullscreen>
-                                                                                        </iframe>
-                                                                                    </div>
-                                                                                    <div class="card-footer">
-                                                                                    </div>
-                                                                                </div>
-
-                                                                                <div class="video-card span-5" onclick="openVideoModal('Luxury Villas at BST')">
-                                                                                    <div class="vimeo-video">
-                                                                                            <iframe src="https://player.vimeo.com/video/1239749624?autoplay=1&muted=1&loop=1&background=1"
-                                                                                                allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-                                                                                        </div>
-                                                                                    <div class="card-footer">
-                                                                                    </div>
-                                                                                </div>
-
-                                                                                <div class="video-card span-5" onclick="openVideoModal('Amenities & Lifestyle')">
-                                                                                        <div class="vimeo-video">
-                                                                                            <iframe src="https://player.vimeo.com/video/1239749625?autoplay=1&muted=1&loop=1&background=1"
-                                                                                                allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-                                                                                        </div>
-                                                                                    <div class="card-footer">
-                                                                                    
-                                                                                    </div>
-                                                                                </div>
-
-                                                                                <div class="video-card span-5" onclick="openVideoModal('Strategic Location - Bhiwadi')">
-                                                                                    <div class="vimeo-video">
-                                                                                        <iframe src="https://player.vimeo.com/video/1239749623?autoplay=1&muted=1&loop=1&background=1"
-                                                                                            allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-                                                                                    </div>
-                                                                                    <div class="card-footer">
-                                                                                    </div>
-                                                                                </div>
-
-                                                                                <div class="video-card span-5" onclick="openVideoModal('Community Living')">
-                                                                                    <div class="vimeo-video">
-                                                                                        <iframe src="https://player.vimeo.com/video/1239749626?autoplay=1&muted=1&loop=1&background=1"
-                                                                                            allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-                                                                                    </div>
-                                                                                    <div class="card-footer">
-                                                                                    </div>
-                                                                                </div>
-
-                                                                            </div>
-                                                                        </div>  
-                                                                    </div> -->
-                                                                    
-                                                                </div>
-                                                            </section>
-                                                        </main>
-                                                        <?php $this->load->view('common/footer'); ?>
-                                                    </div>
-                                                    <div class="js-modal">
-                                                        <?php $this->load->view('common/modal/callback'); ?>
-                                                        <?php $this->load->view('common/modal/favorite'); ?>
-                                                        <?php $this->load->view('common/modal/subscribe'); ?>
-                                                        <?php $this->load->view('common/modal/subscribe_penthouse'); ?>
-                                                        <?php $this->load->view('common/modal/subscribe_townhouse'); ?>
-                                                        <?php $this->load->view('common/modal/favorite_email'); ?>
-                                                        <?php $this->load->view('common/modal/menu'); ?>
-                                                        <?php $this->load->view('common/modal/menu_picker'); ?>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                            <?php $this->load->view('common/cookies'); ?>
-
-                                            <script fetchpriority="low" async src="assets/javascripts/browser-message/browser-message.js"></script>
-                                            <script fetchpriority="low" src="assets/javascripts/shared.js"></script>
-                                            <script>
-                                                var LOCALES = {
-                                                    'errors': {
-                                                        'email': 'Please enter a valid email address',
-                                                        'required': 'This field is required',
-                                                        'tel': 'Please enter a valid phone number',
-                                                        'minlength': 'Please enter at least {0} characters',
-                                                        'generic': 'Connection error, please try again',
-                                                        'genericCode': 'Error occurred, please try again',
-                                                        // Passwords don't match
-                                                        'equalTo': 'Passwords don\'t match'
-                                                    }
-                                                };
-                                            </script>
-                                            <script src="assets/javascripts/blogs.js"></script>
+    <script fetchpriority="low" async src="assets/javascripts/browser-message/browser-message.js"></script>
+    <script fetchpriority="low" src="assets/javascripts/shared.js"></script>
+    <script>
+        var LOCALES = {
+            'errors': {
+                'email': 'Please enter a valid email address',
+                'required': 'This field is required',
+                'tel': 'Please enter a valid phone number',
+                'minlength': 'Please enter at least {0} characters',
+                'generic': 'Connection error, please try again',
+                'genericCode': 'Error occurred, please try again',
+                // Passwords don't match
+                'equalTo': 'Passwords don\'t match'
+            }
+        };
+    </script>
+    <script src="assets/javascripts/blogs.js"></script>
 
 <script src="https://player.vimeo.com/api/player.js"></script>
 

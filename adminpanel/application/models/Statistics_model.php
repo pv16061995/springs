@@ -11,15 +11,6 @@ class Statistics_model extends CI_Model {
             ->get()
             ->result_array();
     }
-
-    public function save($data) {
-        $this->db->insert('home_statistics', $data);
-    }
-
-    public function delete($id) {
-        $this->db->where('id', $id)->delete('home_statistics');
-    }
-
     public function getById($id) {
         return $this->db
             ->select('*')
@@ -29,8 +20,5 @@ class Statistics_model extends CI_Model {
             ->row_array();
     }
 
-    public function update($data) {
-        $this->db->where('id', $data['id'])->update('home_statistics', $data);
-    }
 }
 ?>

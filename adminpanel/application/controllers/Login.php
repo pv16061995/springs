@@ -85,12 +85,16 @@ class Login extends CI_Controller {
 
         if(!isset($getPermission)){
             $getPermission = $this->permissionsusers->getPermissionByUserType($user_type);
+            // echo "test";
+            // echo "<pre>";
+            // print_r($getPermission['text']); die;
+            // $permission = json_decode($getPermission["text"],true);
         }
 
-        if(isset($getPermission)){
+        if (!empty($getPermission) && isset($getPermission['text'])) {
             $permission = json_decode($getPermission["text"],true);
         }
-
+            
         return $permission;
 
     }

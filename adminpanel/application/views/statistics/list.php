@@ -73,8 +73,8 @@
               <div class="col-sm-12">
                 <div class="card">
                   <div class="card-header">
-                    <h5>Testimonial List</h5>
-                    <a href="<?php echo base_url();?>testimonial/add" class="btn btn-primary float-end">Add Testimonial</a>
+                    <h5>Statistics List</h5>
+                    <a href="<?php echo base_url();?>statistics/add" class="btn btn-primary float-end">Add Statistics</a>
                   </div>
                   <div class="card-body">
                     <div class="table-responsive">
@@ -82,61 +82,75 @@
                         <thead>
                           <tr>
                             <th>#</th>
-                            <th>Client Name</th>
-                            <th>Testimonial</th>
-                            <th>Rating</th>
-                            <th>Property Type</th>
-                            <th>Transaction Type</th>
+                            <th>Name</th>
+                            <th>Count</th>
+                            <th>Video Link</th>
+                            <th>Image (XS)</th>
+                            <th>Image (MD)</th>
+                            <th>Image (XXL)</th>
+                            <th>Image (XXXL)</th>
                             <th>Display Order</th>
                             <th>Display Status</th>
                             <th>Created at</th>
-                            <th>Updated at</th>
                             <th>Actions</th>
                           </tr>
                         </thead>
                         <tbody>
                           <?php $i = 0; ?>
-                          <?php foreach($testimonials_list as $testimonial): ?>
+                          <?php foreach($statistics_list as $statistics): ?>
                           <?php $i++; ?>
                           <tr>
                             <td><?php echo $i; ?></td>
-                            <td><?php echo $testimonial['client_name']; ?></td>
-                            <td title="<?php echo htmlspecialchars($testimonial['testimonial']); ?>"><?php echo htmlspecialchars(mb_strimwidth($testimonial['testimonial'], 0, 50, '...')); ?></td>
-                            <td><?php echo $testimonial['rating']; ?></td>
-                            <td><?php echo $testimonial['property_type']; ?></td>
-                            <td><?php echo $testimonial['transaction_type']; ?></td>
-                            <td><?php echo $testimonial['display_order']; ?></td>
+                            <td><?php echo $statistics['name']; ?></td>
+                            <td><?php echo htmlspecialchars($statistics['count']); ?></td>
+                            <td><a href="<?php echo $statistics['video_link']; ?>" 
+                                target="_blank" 
+                                class="video-link">
+                                  <i class="fa fa-play-circle" aria-hidden="true"></i>
+                              </a>
+                            </td>
+                            <td>
+                              <img src="<?php echo actual_url($statistics['image_xs']); ?>" 
+                                  alt="Extra Small Image" 
+                                  width="80" height="60">
+                          </td>
+
+                          <td>
+                              <img src="<?php echo actual_url($statistics['image_md']); ?>" 
+                                  alt="Medium Image" 
+                                  width="80" height="60">
+                          </td>
+
+                          <td>
+                              <img src="<?php echo actual_url($statistics['image_xxl']); ?>" 
+                                  alt="XXL Image" 
+                                  width="80" height="60">
+                          </td>
+
+                          <td>
+                              <img src="<?php echo actual_url($statistics['image_xxxl']); ?>" 
+                                  alt="XXXL Image" 
+                                  width="80" height="60">
+                          </td>
+
+                          <td>
+                              <?php echo $statistics['sort_order']; ?>
+                          </td>
                             <td>
                                 <?php
-                                echo $testimonial['display_status'] == 1
+                                echo $statistics['status'] == 1
                                     ? '<span class="badge badge-success">Active</span>'
                                     : '<span class="badge badge-danger">Inactive</span>';
                                 ?>
                             </td>
-                            <td><?php echo $testimonial['created_at']; ?></td>
-                            <td><?php echo $testimonial['updated_at']; ?></td>
+                            <td><?php echo $statistics['created_at']; ?></td>
                             <td>
-                                <a href="<?php echo base_url();?>testimonial/edit/<?php echo $testimonial['testimonial_id']; ?>" class="fa fa-edit"></a>
-                                <a href="<?php echo base_url();?>testimonial/delete/<?php echo $testimonial['testimonial_id']; ?>" class="fa fa-trash"></a>
+                                <a href="<?php echo base_url();?>statistics/edit/<?php echo $statistics['id']; ?>" class="fa fa-edit"></a>
+                                <a href="<?php echo base_url('delete_record/home_statistics/' . $statistics['id']); ?>" class="fa fa-trash"></a>
                             </td>
                           </tr>
                           <?php endforeach; ?>
                         </tbody>
-                        <tfoot>
-                          <tr>
-                            <th>#</th>
-                            <th>Client Name</th>
-                            <th>Testimonial</th>
-                            <th>Rating</th>
-                            <th>Property Type</th>
-                            <th>Transaction Type</th>
-                            <th>Display Order</th>
-                            <th>Display Status</th>
-                            <th>Created at</th>
-                            <th>Updated at</th>
-                            <th>Actions</th>
-                          </tr>
-                        </tfoot>
                       </table>
                     </div>
                   </div>
