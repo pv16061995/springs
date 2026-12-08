@@ -40,8 +40,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
 
             <div class="page-content js-page-content">
                 <main id="top">
-                    <section class="section ui-dark" data-scroll-section
-                        data-themed-class="ui-dak">
+                    <section class="section ui-dark" data-scroll-section data-themed-class="ui-dak">
                         <div class="project-green-bhoomi">
                             <div class="project-hero-section">
                                 <div class="row row--middle-lg hero_section_bg_green_gold">
@@ -64,18 +63,6 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
                                             Plot Sizes: 100 – 179 Sq. Yards
                                         </div>
                                         <div class="project-actions">
-                                            <!-- <a href="#" class="btn btn--primary btn--clone btn--text-small is-hidden--sm-down btn--cloned" data-plugin=" button" data-button-clone-content="true">
-                                                <span class="btn__content">
-                                                    <span class="btn__text btn__text--clone">
-                                                        Download Brochure
-                                                        <svg class="icon icon-arrow-right" width="14" height="16" aria-hidden="true"
-                                                            viewBox="0 0 14 16" style="--icon-width: 14; --icon-height: 16;">
-                                                            <use href="assets/images/icons.svg#arrow-right"
-                                                                xlink:href="assets/images/icons.svg#arrow-right"></use>
-                                                        </svg>
-                                                    </span>
-                                                </span>
-                                            </a> -->
                                             <a href="<?php echo base_url('assets/uploads/brochure.pdf'); ?>" class="btn btn--secondary  golden mobbtngolden" 
                                                 style="border:none !important;display: inline-flex; align-items: center; justify-content: center; color: #2a2f31 !important;">
                                                 Download Brochure   <span class="blogs-view-arrow">&#8594;</span>         
@@ -94,50 +81,8 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
                                             </a>
                                         </div>
                                     </div>
-                                    <!-- <div class="col col--lg-6 col--md-6 col--12 project-hero-media-column pr-1">
-                                        <div class="project-media project-media-hero">
-                                            <div class="project-media-label">
-                                                 <picture class="is-invisible--js is-hidden--no-js img-full parallax-image-move"
-                                                data-plugin="appear " draggable="false">
-                                                    <source data-srcset="assets/images/media/green_bhomi/hero_xxxl.webp"
-                                                        srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%20900%22%3E%3C/svg%3E"
-                                                        media="(min-width: 1440px) and (min-height: 700px)" width="720" height="900">
-                                                    <source data-srcset="assets/images/media/green_bhomi/hero_xxl.webp"
-                                                        srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%20900%22%3E%3C/svg%3E"
-                                                        media="(min-width: 1200px) and (min-height: 500px)" width="720" height="900">
-                                                    <source data-srcset="assets/images/media/green_bhomi/hero_md.webp"
-                                                        srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%20900%22%3E%3C/svg%3E"
-                                                        media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                                        width="720" height="900">
-                                                    <img data-src="assets/images/media/green_bhomi/hero_xs.webp"
-                                                        src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%20900%22%3E%3C/svg%3E"
-                                                        alt="" width="720" height="900" data-plugin="parallax" data-parallax-clamp="true"
-                                                        data-parallax--200-0="{&quot;transform&quot;: &quot;scale(1.2)&quot;}"
-                                                        data-parallax--400-0="{&quot;transform&quot;: &quot;scale(1.0)&quot;}"
-                                                        draggable="false">
-                                                </picture>
-                                                <noscript>
-                                                    <picture class=" img-full parallax-image-move" draggable="false">
-                                                        <source srcset="assets/images/media/green_bhomi/hero_xxxl.webp"
-                                                        media="(min-width: 1440px) and (min-height: 700px)" width="720" height="900">
-                                                        <source srcset="assets/images/media/green_bhomi/hero_xxl.webp"
-                                                        media="(min-width: 1200px) and (min-height: 500px)" width="720" height="900">
-                                                        <source srcset="assets/images/media/green_bhomi/hero_md.webp"
-                                                        media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                                        width="720" height="900">
-                                                        <img src="assets/images/media/green_bhomi/hero_xs.webp" alt="" width="720"
-                                                        height="900" data-plugin="parallax" data-parallax-clamp="true"
-                                                        data-parallax--200-0="{&quot;transform&quot;: &quot;scale(1.2)&quot;}"
-                                                        data-parallax--400-0="{&quot;transform&quot;: &quot;scale(1.0)&quot;}"
-                                                        draggable="false">
-                                                    </picture>
-                                                </noscript>
-                                            </div>
-                                        </div>
-                                    </div> -->
                                 </div>
                             </div>
-
                             <div class="project-360">
                                 <div class="row row--middle-lg">
                                     <div class="col col--lg-6 col--md-6 col--12 project-about-content pl-1">
@@ -187,7 +132,6 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
                                     </div>
                                 </div>
                             </div>
-
                             <div class="project-speciality pl-1 pr-1">
                                 <div class="project-intro">
                                     <h2 class="h2 leading-trim" style="color: #d7ab3e;">Why Green Gold?</h2>
@@ -505,21 +449,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
                                     </div>
                                 </div>
                             </div>
-                            <style>
-                                .project-gallery-large, 
-                                .project-gallery-small {
-                                    overflow: hidden;
-                                    height: 150px; /* Adjust this height based on your design requirement */
-                                }
-
-                                .project-gallery-large img, 
-                                .project-gallery-small img {
-                                    display: block;
-                                    width: 100%;
-                                    height: 100%;
-                                    object-fit: cover;
-                                }
-                            </style>
+                            
                             <div class="project-experience">
                                 <div class="row g-3 pl-1 pr-1">
                                     <div class="col col--lg-3 col--md-6 col--12">
@@ -615,6 +545,21 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
             </div>
         </div>
     </div>
+    <style>
+                                .project-gallery-large, 
+                                .project-gallery-small {
+                                    overflow: hidden;
+                                    height: 150px; /* Adjust this height based on your design requirement */
+                                }
+
+                                .project-gallery-large img, 
+                                .project-gallery-small img {
+                                    display: block;
+                                    width: 100%;
+                                    height: 100%;
+                                    object-fit: cover;
+                                }
+                            </style>
     <?php $this->load->view('common/cookies'); ?>
 
     <script fetchpriority="low" async src="assets/javascripts/browser-message/browser-message.js"></script>

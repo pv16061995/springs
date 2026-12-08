@@ -36,6 +36,7 @@
             <div class="page-content js-page-content">
                 <main id="top">
                     <section class="section ui-dark ui-background" data-scroll-section>
+                        <?php if(!empty($intro)): ?>
                         <div class="a-intro sticky sticky--full-height sticky--under-next" id="intro" data-plugin="reveal" data-scroll-snap-point='[{ "viewport": 0, "element": 0 }]'>
                             <div class="sticky__layer sticky__layer--sticky" data-scroll data-scroll-sticky data-scroll-target="#intro">
                                 <div class="a-intro__inner px-layout pb-layout">
@@ -43,34 +44,32 @@
                                         <div class="dim dim--about"></div>
                                         <picture class="is-invisible--js is-hidden--no-js img-cover parallax-image-move" data-parallax-clamp="true" data-parallax-enable-mq="null" data-parallax-0-0="{&quot;transform&quot;: &quot;scale(1.1)&quot;}" data-parallax--100-0="{&quot;transform&quot;: &quot;scale(1)&quot;}"
                                         data-plugin="appear  parallax" draggable="false">
-                                            <source data-srcset="assets/images/media/news/hero@xxxl.webp" srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%221440%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%201440%20900%22%3E%3C/svg%3E"
+                                            <source data-srcset="<?php echo $intro['image_xxxl'];?>" srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%221440%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%201440%20900%22%3E%3C/svg%3E"
                                             media="(min-width: 1920px) and (min-height: 700px)" width="1440" height="900">
-                                            <source data-srcset="assets/images/media/news/hero@xxl.webp" srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%221440%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%201440%20900%22%3E%3C/svg%3E"
+                                            <source data-srcset="<?php echo $intro['image_xxl'];?>" srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%221440%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%201440%20900%22%3E%3C/svg%3E"
                                             media="(min-width: 1440px) and (min-height: 700px)" width="1440" height="900">
-                                            <source data-srcset="assets/images/media/news/hero@md.webp" srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%221440%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%201440%20900%22%3E%3C/svg%3E"
+                                            <source data-srcset="<?php echo $intro['image_md'];?>" srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%221440%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%201440%20900%22%3E%3C/svg%3E"
                                             media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)" width="1440" height="900">
-                                            <img data-src="assets/images/media/news/hero@md.webp" src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%221280%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%201280%22%3E%3C/svg%3E"
+                                            <img data-src="<?php echo $intro['image_xs'];?>" src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%221280%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%201280%22%3E%3C/svg%3E"
                                             alt="" width="720" height="1280" draggable="false">
                                         </picture>
                                         <noscript>
                                             <picture class=" img-cover parallax-image-move" data-parallax-clamp="true" data-parallax-enable-mq="null" data-parallax-0-0="{&quot;transform&quot;: &quot;scale(1.1)&quot;}" data-parallax--100-0="{&quot;transform&quot;: &quot;scale(1)&quot;}" data-plugin=" parallax"
                                             draggable="false">
-                                                <source srcset="assets/images/media/news/hero@xxxl.webp" media="(min-width: 1920px) and (min-height: 700px)" width="1440" height="900">
-                                                <source srcset="assets/images/media/news/hero@xxl.webp" media="(min-width: 1440px) and (min-height: 700px)" width="1440" height="900">
-                                                <source srcset="assets/images/media/news/hero@md.webp" media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)" width="1440" height="900">
-                                                <img src="assets/images/media/news/hero@md.webp" alt="" width="720" height="1280" draggable="false">
+                                                <source srcset="<?php echo $intro['image_xxxl'];?>" media="(min-width: 1920px) and (min-height: 700px)" width="1440" height="900">
+                                                <source srcset="<?php echo $intro['image_xxl'];?>" media="(min-width: 1440px) and (min-height: 700px)" width="1440" height="900">
+                                                <source srcset="<?php echo $intro['image_md'];?>" media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)" width="1440" height="900">
+                                                <img src="<?php echo $intro['image_xs'];?>" alt="" width="720" height="1280" draggable="false">
                                             </picture>
                                         </noscript>
                                     </div>
                                     <div class="a-intro__content p-relative overlayshadow">
                                         <h1 class="h1-sm goldenColor leading-trim " data-reveal="title">
-                                            Projects
+                                            <?php echo $intro['title'];?>
                                         </h1>
                                     
                                         <div class="a-intro__subtitle mt-1  pr-6">
-                                            <p class="text-a1 leading-trim" data-reveal="title" data-reveal-distance="100px">
-                                                Discover Spaces. Explore Possibilities. Find Your Dream Destination.
-                                            </p>
+                                            <p class="text-a1 leading-trim" data-reveal="title" data-reveal-distance="100px"><?php echo $intro['sub_title'];?></p>
                                         </div>
                                     </div>
                                     <a class="btn a-intro__next btn--outline btn--square btn--sm p-relative" href="#a-about" aria-label="К следующей секции">
@@ -89,7 +88,7 @@
                                 </div>
                             </div>
                         </div>
-
+                        <?php endif; ?>
                         <div class="flats pb-2:md pt-1" id="flats" data-themed-class="ui-dark">
                             <div class="flats__gradient background background--cover">
                                 <div></div>
@@ -118,7 +117,155 @@
                                                 <button type="button" class="project-filter__btn" data-filter="upcoming">Upcoming</button>
                                             </div>
                                             <div class="col col--xs-4 col--lg-12 flats__col pt-0.5 pt-0:lg pl-2:lg px-layout pl-0:lg pb-1 pb-0.5:lg p-relative">
+                                                
                                                 <ul class="blog-listing">
+
+                                                    <?php if (!empty($projects)): ?>
+                                                        <?php foreach ($projects as $project): ?>
+                                                            <?php
+                                                                $projectStatus = strtolower(trim($project['project_status']));
+
+                                                                $projectUrl = !empty($project['slug'])
+                                                                    ? base_url($project['slug'])
+                                                                    : 'javascript:;';
+
+                                                                $imageXs = !empty($project['image_xs'])
+                                                                    ? base_url($project['image_xs']) : '';
+
+                                                                $imageMd = !empty($project['image_md'])
+                                                                    ? base_url($project['image_md']) : $imageXs;
+
+                                                                $imageXxl = !empty($project['image_xxl'])
+                                                                    ? base_url($project['image_xxl']) : $imageMd;
+
+                                                                $imageXxxl = !empty($project['image_xxxl'])
+                                                                    ? base_url($project['image_xxxl']) : $imageXxl;
+                                                            ?>
+
+                                                            <li class="blog-list-item"
+                                                                data-status="<?= html_escape($projectStatus); ?>">
+
+                                                                <a href="<?= html_escape($projectUrl); ?>"
+                                                                class="blog-card"
+                                                                target="<?= !empty($project['slug']) ? '_blank' : '_self'; ?>">
+
+                                                                    <div class="blog-card__image">
+
+                                                                        <picture
+                                                                            class="is-invisible--js is-hidden--no-js img-full parallax-image-move"
+                                                                            data-plugin="appear"
+                                                                            draggable="false">
+
+                                                                            <source
+                                                                                data-srcset="<?= html_escape($imageXxxl); ?>"
+                                                                                srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22640%22%20height=%22854%22%20viewBox=%220%200%20640%20854%22%3E%3C/svg%3E"
+                                                                                media="(min-width: 1920px) and (min-height: 700px)"
+                                                                                width="640"
+                                                                                height="854">
+
+                                                                            <source
+                                                                                data-srcset="<?= html_escape($imageXxl); ?>"
+                                                                                srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22640%22%20height=%22854%22%20viewBox=%220%200%20640%20854%22%3E%3C/svg%3E"
+                                                                                media="(min-width: 1440px) and (min-height: 700px)"
+                                                                                width="640"
+                                                                                height="854">
+
+                                                                            <source
+                                                                                data-srcset="<?= html_escape($imageMd); ?>"
+                                                                                srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22640%22%20height=%22854%22%20viewBox=%220%200%20640%20854%22%3E%3C/svg%3E"
+                                                                                media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
+                                                                                width="640"
+                                                                                height="854">
+
+                                                                            <img
+                                                                                data-src="<?= html_escape($imageXs); ?>"
+                                                                                src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22640%22%20height=%22854%22%20viewBox=%220%200%20640%20854%22%3E%3C/svg%3E"
+                                                                                alt="<?= html_escape($project['project_name']); ?>"
+                                                                                width="640"
+                                                                                height="854"
+                                                                                draggable="false">
+
+                                                                        </picture>
+
+                                                                        <noscript>
+                                                                            <picture class="img-full parallax-image-move"
+                                                                                    draggable="false">
+
+                                                                                <source
+                                                                                    srcset="<?= html_escape($imageXxxl); ?>"
+                                                                                    media="(min-width: 1920px) and (min-height: 700px)"
+                                                                                    width="640"
+                                                                                    height="854">
+
+                                                                                <source
+                                                                                    srcset="<?= html_escape($imageXxl); ?>"
+                                                                                    media="(min-width: 1440px) and (min-height: 700px)"
+                                                                                    width="640"
+                                                                                    height="854">
+
+                                                                                <source
+                                                                                    srcset="<?= html_escape($imageMd); ?>"
+                                                                                    media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
+                                                                                    width="640"
+                                                                                    height="854">
+
+                                                                                <img
+                                                                                    src="<?= html_escape($imageXs); ?>"
+                                                                                    alt="<?= html_escape($project['project_name']); ?>"
+                                                                                    width="640"
+                                                                                    height="854"
+                                                                                    draggable="false">
+
+                                                                            </picture>
+                                                                        </noscript>
+
+                                                                    </div>
+
+                                                                    <div class="blog-card__body">
+
+                                                                        <div class="blog-card__category-wrapper">
+
+                                                                            <div class="blog-card__category">
+                                                                                <span>
+                                                                                    <?= html_escape($project['project_category']); ?>
+                                                                                </span>
+                                                                            </div>
+
+                                                                            <div class="blog-card__category blog-card__status">
+                                                                                <span>
+                                                                                    <?= html_escape($project['project_status']); ?>
+                                                                                </span>
+                                                                            </div>
+
+                                                                        </div>
+
+                                                                        <h2 class="blog-card__title">
+                                                                            <?= html_escape($project['project_name']); ?>
+                                                                        </h2>
+
+                                                                        <p class="blog-card__description">
+                                                                            <?= html_escape($project['short_description']); ?>
+                                                                        </p>
+
+                                                                    </div>
+
+                                                                </a>
+
+                                                            </li>
+
+                                                        <?php endforeach; ?>
+
+                                                    <?php else: ?>
+
+                                                        <li class="blog-list-item">
+                                                            <p>No projects available.</p>
+                                                        </li>
+
+                                                    <?php endif; ?>
+
+                                                </ul>
+   
+                                            <!-- <ul class="blog-listing">
                                                     <li class="blog-list-item"  data-status="delivered">
                                                         <a href="<?= base_url('greenbhoomi') ?>" target="_blank" class="blog-card">
                                                             <div class="blog-card__image">
@@ -569,7 +716,7 @@
                                                             </div>
                                                         </a>
                                                     </li>
-                                                </ul>
+                                                </ul> -->
                                             </div>
                                             <div class="col col--xs-4 col--lg-12 text-center mt-0.5:lg pb-1 pb-0:lg px-layout pl-0:lg" data-themed-class="ui-dark">
                                                 <a class="btn btn--outline btn--sm" tabindex="0" role="button">

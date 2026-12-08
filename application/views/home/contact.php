@@ -73,12 +73,24 @@
                 Have questions about a property or investment opportunity?<br>
                 Our team is here to help you find the right path forward.
             </p>
-            <form class="contact-form">
-<!-- 
-                <div class="form-row">
+            
+            <form class="contact-form"
+                action="<?= base_url('applicationform/getInTouch'); ?>"
+                method="POST"
+                id="contactForm">
+
+                <input type="hidden"
+                    name="<?= $this->security->get_csrf_token_name(); ?>"
+                    value="<?= $this->security->get_csrf_hash(); ?>">
+
+                <div class="form-left">
 
                     <div class="form-group">
-                        <input  type="text" name="name" placeholder="Name *" required>
+                        <input type="text"
+                            name="name"
+                            placeholder="Name *"
+                            value="<?= set_value('name'); ?>"
+                            required>
                     </div>
 
                     <div class="form-group phone-group">
@@ -87,100 +99,58 @@
                             🇮🇳 +91
                         </div>
 
-                        <input
-                            type="tel"
+                        <input type="tel"
                             name="phone"
                             placeholder="Phone *"
-                            required
-                        >
-
+                            value="<?= set_value('phone'); ?>"
+                            pattern="[0-9]{10}"
+                            maxlength="10"
+                            required>
                     </div>
 
-                </div>
-
-
-                <div class="form-row">
-
                     <div class="form-group">
-                        <input
-                            type="email"
+                        <input type="email"
                             name="email"
                             placeholder="Email *"
-                            required
-                        >
+                            value="<?= set_value('email'); ?>"
+                            required>
                     </div>
 
                     <div class="form-group">
-                        <select name="project">
-                            <option value="">Select Project</option>
-                            <option value="project-1">Project 1</option>
-                            <option value="project-2">Project 2</option>
-                            <option value="project-3">Project 3</option>
+                        <select name="project_id" required>
+                            <option value="">Select Project *</option>
+
+                            <?php if (!empty($projects)): ?>
+                                <?php foreach ($projects as $project): ?>
+                                    <option value="<?= $project['id']; ?>"
+                                        <?= set_select('project_id', $project['id']); ?>>
+                                        <?= htmlspecialchars($project['project_name'], ENT_QUOTES, 'UTF-8'); ?>
+                                    </option>
+                                <?php endforeach; ?>
+                            <?php endif; ?>
+
                         </select>
                     </div>
 
                 </div>
 
-
-                <div class="form-group comments-group">
-                    <textarea
-                        name="comments"
-                        placeholder="Comments (if any)"
-                    ></textarea>
-                </div> -->
- <div class="form-left">
-
-                    <div class="form-group">
-                        <input type="text" placeholder="Name *">
-                    </div>
-
-                   <div class="form-group phone-group">
-
-                        <div class="country-code">
-                            🇮🇳 +91
-                        </div>
-
-                        <input
-                            type="tel"
-                            name="phone"
-                            placeholder="Phone *"
-                            required
-                        >
-
-                    </div>
-
-                    <div class="form-group">
-                        <input type="email" placeholder="Email *">
-                    </div>
-
-                    <div class="form-group">
-                        <select>
-                            <option value="">Select Project</option>
-                            <option>Project One</option>
-                            <option>Project Two</option>
-                            <option>Project Three</option>
-                            <option>Project Four</option>
-                        </select>
-                    </div>
-
-                </div>
-                        <!-- Right Comments Column -->
                 <div class="form-right">
-
                     <div class="form-group comments-box">
-                        <textarea placeholder="Comments (if any)"></textarea>
+                        <textarea name="comments"
+                                placeholder="Comments (if any)"><?= set_value('comments'); ?></textarea>
                     </div>
                 </div>
+
                 <div class="submit-wrapper">
-                    <!-- <button type="submit">
-                        SUBMIT
-                    </button> -->
-                    <button type="submit" class="btn btn--secondary  golden mobbtngolden" 
-                        style="border:none !important;display: inline-flex; align-items: center; justify-content: center; color: #2a2f31 !important;">
-                        SUBMIT  <span class="blogs-view-arrow">&#8594;</span>         
+                    <button type="submit"
+                            class="btn btn--secondary golden mobbtngolden"
+                            style="border:none !important;display:inline-flex;align-items:center;justify-content:center;color:#2a2f31 !important;">
+                        SUBMIT <span class="blogs-view-arrow">&#8594;</span>
                     </button>
                 </div>
+
             </form>
+
 
         </div>
 

@@ -272,4 +272,99 @@ class Common_model extends CI_Model
             ->result_array();
     }
 
+    public function getProjects()
+    {
+        return $this->db
+            ->where('display_status', 1)
+            ->order_by('sort_order', 'ASC')
+            ->get('projects')
+            ->result_array();
+    }
+
+    public function getHighlights()
+    {
+        return $this->db
+            ->where('display_status', 1)
+            ->order_by('sort_order', 'ASC')
+            ->get('project_highlights')
+            ->result_array();
+    }
+
+    public function getProjectPageContent($project_id)
+    {
+        return $this->db
+            ->where('project_id', $project_id)
+            ->where('status', 1)
+            ->get('project_page_content')
+            ->row_array();
+    }
+
+    public function getProjectFeatures($project_id)
+    {
+        return $this->db
+            ->where('project_id', $project_id)
+            ->where('status', 1)
+            ->order_by('sort_order', 'ASC')
+            ->get('project_features')
+            ->result_array();
+    }
+
+    public function getProjectSpecialities($project_id)
+    {
+        return $this->db
+            ->where('project_id', $project_id)
+            ->where('status', 1)
+            ->order_by('sort_order', 'ASC')
+            ->get('project_specialities')
+            ->result_array();
+    }
+
+    public function getProjectAmenities($project_id)
+    {
+        return $this->db
+            ->where('project_id', $project_id)
+            ->where('status', 1)
+            ->order_by('sort_order', 'ASC')
+            ->get('project_amenities')
+            ->result_array();
+    }
+
+    public function getProjectLocationPoints($project_id)
+    {
+        return $this->db
+            ->where('project_id', $project_id)
+            ->where('status', 1)
+            ->order_by('sort_order', 'ASC')
+            ->get('project_location_points')
+            ->result_array();
+    }
+
+    public function getProjectPlotOptions($project_id)
+    {
+        return $this->db
+            ->where('project_id', $project_id)
+            ->where('status', 1)
+            ->order_by('sort_order', 'ASC')
+            ->get('project_plot_options')
+            ->result_array();
+    }
+
+    public function getProjectGallery($project_id)
+    {
+        return $this->db
+            ->where('project_id', $project_id)
+            ->where('status', 1)
+            ->order_by('sort_order', 'ASC')
+            ->get('project_gallery')
+            ->result_array();
+    }
+
+    public function getProjectsBySlug($slug)
+    {
+        return $this->db
+            ->where('slug', $slug)
+            ->get('projects')
+            ->row_array();
+    }
+
 }

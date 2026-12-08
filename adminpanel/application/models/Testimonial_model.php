@@ -12,11 +12,11 @@ class Testimonial_model extends CI_Model {
                 't.rating',
                 'pt.property_type_name AS property_type',
                 'tt.transaction_type_name AS transaction_type',
-                'pp.project_property_id',
-                'pp.property_name AS project_property',
-                'pp.location',
-                'pp.city',
-                'pp.state',
+                'pp.id as project_property_id',
+                'pp.project_name AS project_property',
+                // 'pp.location',
+                // 'pp.city',
+                // 'pp.state',
                 't.display_status',
                 't.display_order',
                 't.created_at',
@@ -34,8 +34,8 @@ class Testimonial_model extends CI_Model {
                 'INNER'
             )
             ->join(
-                'project_properties pp',
-                'pp.project_property_id = t.project_property_id',
+                'projects pp',
+                'pp.id = t.project_property_id',
                 'INNER'
             )
             // ->order_by('t.display_order', 'ASC')
@@ -64,8 +64,9 @@ class Testimonial_model extends CI_Model {
 
     public function getProjectPropertiesList() {
         return $this->db
-            ->select('project_property_id, property_name, location, city, state')
-            ->from('project_properties')
+            // ->select('id as project_property_id,project_name as property_name, location, city, state')
+            ->select('id as project_property_id,project_name as property_name')
+            ->from('projects')
             ->where('display_status', 1)
             ->get()
             ->result_array();

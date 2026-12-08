@@ -9,6 +9,17 @@ class Home extends CI_Controller {
     
     public function index()
     {
+        $projects = $this->common_model->getProjects();
+        $highlights = $this->common_model->getHighlights();
+
+
+        // Group highlights by project ID
+        $projectHighlights = [];
+
+        foreach ($highlights as $highlight) {
+            $projectHighlights[$highlight['project_id']][] = $highlight;
+        }
+
         $data = array(
             'preloader_gallery'=>$this->common_model->getPreloaderGallery(),
             'hero_slider_gallery'=>$this->common_model->getHeroSliderGallery(),
@@ -25,6 +36,8 @@ class Home extends CI_Controller {
             'green_boomi_slider'=>$this->common_model->getSliders('HOME_GREEN_BHOOMI','HOME'),
             'statistics_slider'=>$this->common_model->getSliders('HOME_STATISTICS','HOME'),
             'our_projects_slider'=>$this->common_model->getSliders('HOME_OUR_PROJECTS','HOME'),
+            'projects' => $projects,
+            'projectHighlights' => $projectHighlights
         );
 
         $this->load->view('home/index', $data);
@@ -40,6 +53,13 @@ public function test($name = '')
 
         case 'home':
         case '':
+            $projects = $this->common_model->getProjects();
+            $highlights = $this->common_model->getHighlights();
+
+            // Group highlights by project ID
+            $projectHighlights = [];
+
+            foreach ($highlights as $highlight) { $projectHighlights[$highlight['project_id']][] = $highlight; }
             $data = [
                 'preloader_gallery'  => $this->common_model->getPreloaderGallery(),
                 'hero_slider_gallery'=> $this->common_model->getHeroSliderGallery(),
@@ -56,6 +76,8 @@ public function test($name = '')
                 'green_boomi_slider' => $this->common_model->getSliders('HOME_GREEN_BHOOMI', 'HOME'),
                 'statistics_slider'  => $this->common_model->getSliders('HOME_STATISTICS', 'HOME'),
                 'our_projects_slider'=> $this->common_model->getSliders('HOME_OUR_PROJECTS', 'HOME'),
+                'projects' => $projects,
+                'projectHighlights' => $projectHighlights
             ];
             $view = 'home/index';
             break;
@@ -101,10 +123,43 @@ public function test($name = '')
             $view = 'channelpartner/index';
             break;
         case 'greenbhoomi':
+            $slug = 'greenbhoomi';
+            $project = $this->common_model->getProjectsBySlug($slug);
+            if (!$project) {
+                show_404();
+            }
+            $project_id = $project['id'];
+            $data = [
+                'project' => $project,
+                'page_content' => $this->common_model->getProjectPageContent($project_id),
+                'features' => $this->common_model->getProjectFeatures($project_id),
+                'specialities' => $this->common_model->getProjectSpecialities($project_id),
+                'amenities' => $this->common_model->getProjectAmenities($project_id),
+                'location_points' => $this->common_model->getProjectLocationPoints($project_id),
+                'plot_options' => $this->common_model->getProjectPlotOptions($project_id),
+                'gallery' => $this->common_model->getProjectGallery($project_id)
+            ];
             $view = 'investor/index';
             break;
         case 'greengold':
-            $view = 'investor/greengold';
+            // $view = 'investor/greengold';
+            $slug = 'greengold';
+            $project = $this->common_model->getProjectsBySlug($slug);
+            if (!$project) {
+                show_404();
+            }
+            $project_id = $project['id'];
+            $data = [
+                'project' => $project,
+                'page_content' => $this->common_model->getProjectPageContent($project_id),
+                'features' => $this->common_model->getProjectFeatures($project_id),
+                'specialities' => $this->common_model->getProjectSpecialities($project_id),
+                'amenities' => $this->common_model->getProjectAmenities($project_id),
+                'location_points' => $this->common_model->getProjectLocationPoints($project_id),
+                'plot_options' => $this->common_model->getProjectPlotOptions($project_id),
+                'gallery' => $this->common_model->getProjectGallery($project_id)
+            ];
+            $view = 'investor/index';
             break;
 
         case 'investor':
@@ -181,6 +236,10 @@ public function test($name = '')
             break;
         case 'projects':
             $view = 'project_list/list';
+            $data = [
+                'intro' => $this->common_model->getSliders('HERO', 'PROJECTS'),
+                'projects' => $this->common_model->getProjects()
+            ];
             break;
         case 'disclaimer':
             $view = 'privacy/disclaimer';

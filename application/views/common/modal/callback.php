@@ -93,13 +93,12 @@
                                     <form
                                         class="l-callback__form-container ui-dark ui-background pt-1:md pb-1:md"
                                         method="POST"
-                                        action="api/contact.json"
-                                        data-plugin="ajaxForm ajaxFormCalltouch recaptcha"
-                                        data-recaptcha-type="yandex"
-                                        data-recaptcha-yandex-key="ysc1_xuCetcddmTWwcdcDRafE9wAV2kVtWnwUtoccCvKf7d2c00fd"
-                                        data-ajax-form-loading-delay="1500"
-                                        data-ajax-form-calltouch-title="Заявка"
-                                        data-ajax-form-calltouch-site-id="">
+                                        action="<?= base_url('applicationform/contactform'); ?>"
+                                        id="contactForm">
+
+                                        <input type="hidden"
+                                            name="<?= $this->security->get_csrf_token_name(); ?>"
+                                            value="<?= $this->security->get_csrf_hash(); ?>">
                                         <div class="col col--xs-4 col--md-6 l-callback__form">
                                             <!-- Hidden tracking fields -->
                                             <input data-plugin="utmData" type="hidden" name="utm" value="">
