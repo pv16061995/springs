@@ -8,6 +8,7 @@ class Testimonial_model extends CI_Model {
             ->select([
                 't.id as testimonial_id',
                 't.client_name',
+                't.image',
                 't.testimonial',
                 't.rating',
                 'pt.property_type_name AS property_type',

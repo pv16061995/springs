@@ -85,8 +85,7 @@
                             <th>Client Name</th>
                             <th>Testimonial</th>
                             <th>Rating</th>
-                            <th>Property Type</th>
-                            <th>Transaction Type</th>
+                            <th>Image</th>
                             <th>Display Order</th>
                             <th>Display Status</th>
                             <th>Created at</th>
@@ -103,8 +102,16 @@
                             <td><?php echo $testimonial['client_name']; ?></td>
                             <td title="<?php echo htmlspecialchars($testimonial['testimonial']); ?>"><?php echo htmlspecialchars(mb_strimwidth($testimonial['testimonial'], 0, 50, '...')); ?></td>
                             <td><?php echo $testimonial['rating']; ?></td>
-                            <td><?php echo $testimonial['property_type']; ?></td>
-                            <td><?php echo $testimonial['transaction_type']; ?></td>
+                            <td>
+                                <?php if (!empty($testimonial['image'])): ?>
+                                    <img src="<?php echo actual_url($testimonial['image']); ?>"
+                                        alt="<?php echo htmlspecialchars($testimonial['client_name']); ?>"
+                                        width="60" height="40"
+                                        style="object-fit: cover;">
+                                <?php else: ?>
+                                    N/A
+                                <?php endif; ?>
+                            </td>
                             <td><?php echo $testimonial['display_order']; ?></td>
                             <td>
                                 <?php
