@@ -105,6 +105,10 @@ public function test($name = '')
             break;
         
         case 'blog':
+            $data = [
+                'intro' => $this->common_model->getSliders('HERO', 'BLOG'),
+                'blogs' => $this->common_model->getBlogs(),
+            ];
             $view = 'blog/index';
             break;
         case 'blogdetail':

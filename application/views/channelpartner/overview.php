@@ -158,11 +158,16 @@
                                         </div>
                                     </div>
                                     <div class="col col--md-10 offset--md- text-center">
-                                        <div class="terms-container">
-                                            <input type="checkbox" id="terms" name="terms" required>
-                                            <label for="terms" style="text-transform: none; font-weight: normal;">I agree with <a href="#"> T & C</a></label>
+                                        <div class="terms-container" style="display:none;">
+                                            <input type="checkbox" id="terms" name="terms" required checked>
+                                            <label for="terms" style="text-transform: none; font-weight: normal;">
+                                                I agree with&nbsp;
+                                                <a href="<?php echo base_url('privacy'); ?>" target="_blank" rel="noopener noreferrer">
+                                                    T &amp; C
+                                                </a>
+                                            </label>
                                         </div>
-                                          <div class="submit-container">
+                                        <div class="submit-container">
                                                 <!-- <button
                                                     class="btn btn--primary btn--clone btn--text-small is-hidden--sm-down"
                                                     type="submit"
@@ -199,7 +204,6 @@
                                                         z-index:10;
                                                         cursor:pointer;
                                                         pointer-events:auto;">
-
                                                     Submit a request
                                                     <span class="blogs-view-arrow">&#8594;</span>
                                                 </button>

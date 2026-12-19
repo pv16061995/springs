@@ -29,7 +29,7 @@
                 <br /> <br />
                 <div>
                 <a href="<?php echo base_url('about'); ?>" class="btn btn--secondary  golden mobbtngolden" 
-                    style="border:none !important;display: inline-flex; align-items: center; justify-content: center; gap: 8px;color: #2a2f31 !important;">
+                    style="border:none !important;display: inline-flex; align-items: center; justify-content: center; gap: 8px;color: #2a2f31 !important;font-size: 14px !important;">
                     Read More...              
                 </a>
                 </div>

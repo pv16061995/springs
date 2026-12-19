@@ -573,5 +573,140 @@ class Applicationform extends CI_Controller {
         redirect(base_url());
     }
 
+    public function sitevisit()
+    {
+        print_r($this->input->post());
+        if ($this->input->method(TRUE) !== 'POST') {
+            show_404();
+        }
+
+        // Validation rules
+       // Full Name
+        $this->form_validation->set_rules(
+            'site_name',
+            'Full Name',
+            'required|trim|min_length[2]|max_length[50]'
+        );
+
+        // Email (Optional)
+        $this->form_validation->set_rules(
+            'site_email',
+            'Email',
+            'trim|valid_email|max_length[100]'
+        );
+
+        // Phone
+        $this->form_validation->set_rules(
+            'site_phone',
+            'Phone',
+            'required|trim|regex_match[/^[0-9+\-\s()]{7,20}$/]'
+        );
+
+        // Preferred Date
+        $this->form_validation->set_rules(
+            'site_visit_date',
+            'Preferred Date',
+            'required|callback_valid_visit_date'
+        );
+
+        // Preferred Time
+        $this->form_validation->set_rules(
+            'visit_time',
+            'Preferred Time',
+            'required|in_list[09:00 - 11:00,11:00 - 01:00,01:00 - 03:00,03:00 - 05:00,05:00 - 07:00]'
+        );
+
+        // Project
+        $this->form_validation->set_rules(
+            'site_visit_project',
+            'Project',
+            'required|in_list[Project 1,Project 2,Project 3]'
+        );
+
+        // Number of Visitors
+        $this->form_validation->set_rules(
+            'site_visit_visitors',
+            'Number of Visitors',
+            'required|integer|in_list[1,2,3]'
+        );
+
+        // Message
+        $this->form_validation->set_rules(
+            'site_visit_message',
+            'Message',
+            'required|trim|max_length[500]'
+        );
+        // echo "test";
+        // print_r($this->form_validation->run());
+    // print_r(validation_errors());die;
+        if ($this->form_validation->run() === FALSE) {
+
+            $this->session->set_flashdata(
+                'error',
+                strip_tags(validation_errors())
+            );
+
+            redirect(base_url());
+            return;
+        }
+
+         // Prepare data
+        $insert_data = [
+            'name' => trim($this->input->post('site_name', TRUE)),
+            'email' => trim($this->input->post('site_email', TRUE)),
+            'phone' => trim($this->input->post('site_phone', TRUE)),
+            'project' => trim($this->input->post('site_visit_project', TRUE)),
+            'visitors' => trim($this->input->post('site_visit_visitors', TRUE)),
+            'visit_message' => trim($this->input->post('site_visit_message', TRUE)),
+            'visit_date' => date('Y-m-d', strtotime($this->input->post('site_visit_date', TRUE))),
+            'visit_time' => trim($this->input->post('visit_time', TRUE)),
+            'status' => 1,
+            'created_at' => date('Y-m-d H:i:s')
+        ];
+        // print_r($insert_data);die;
+        // Insert enquiry
+        $this->db->insert('site_visit_enquiries', $insert_data);
+
+        if ($this->db->affected_rows() > 0) {
+
+            $this->session->set_flashdata(
+                'success',
+                'Thank you! Your enquiry has been submitted successfully.'
+            );
+
+        } else {
+
+            $this->session->set_flashdata(
+                'error',
+                'Something went wrong. Please try again.'
+            );
+        }
+
+        redirect(base_url());
+    }
+
+    public function valid_visit_date($date)
+    {
+        if (empty($date)) {
+            return TRUE; // Required rule handles empty values
+        }
+
+        $dateObject = DateTime::createFromFormat('!Y-m-d', $date);
+
+        if (
+            !$dateObject ||
+            $dateObject->format('Y-m-d') !== $date ||
+            $date < date('Y-m-d')
+        ) {
+            $this->form_validation->set_message(
+                'valid_visit_date',
+                'Please select a valid date today or later.'
+            );
+
+            return FALSE;
+        }
+
+        return TRUE;
+    }
 
 }

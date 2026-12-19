@@ -42,4 +42,12 @@ class Career_model extends CI_Model {
             ->result_array();
     }
 
+    public function getSiteVisitEnquiries() {
+        return $this->db
+            ->select('*')
+            ->from('site_visit_enquiries')
+            ->get()
+            ->result_array();
+    }
+
 }

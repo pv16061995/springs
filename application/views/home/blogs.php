@@ -50,7 +50,7 @@
                 <article class="blogs-slide">
                     <a href="#">
                         <div class="blogs-slide-image">
-                            <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=1200" alt="">
+                            <img src="<?php echo base_url($blog['image']); ?>" alt="<?php echo $blog['heading']; ?>">
                         </div>
                         <div class="blogs-slide-content">
                             <span class="blogs-slide-category">
@@ -78,7 +78,7 @@
             <span class="blogs-view-arrow">&#8594;</span>
         </a> -->
         <a href="<?php echo base_url('blog'); ?>" class="btn btn--secondary  golden mobbtngolden" 
-            style="border:none !important;display: inline-flex; align-items: center; justify-content: center; color: #2a2f31 !important;">
+            style="border:none !important;display: inline-flex; align-items: center; justify-content: center; color: #2a2f31 !important; font-size: 14px !important;">
             VIEW ALL ARTICLES   <span class="blogs-view-arrow">&#8594;</span>         
         </a>
         <div class="blogs-slider-dots">

@@ -366,22 +366,14 @@
                                 </div>
                                 <div class="tabs-contents__content ui-background js-tab" id="call" role="tabpanel" aria-hidden="true">
                                     <form
+                                        id="siteVisitForm"
                                         class="l-callback__form-container ui-dark ui-background pt-1:md pb-1:md"
                                         method="POST"
-                                        action="api/contact.json"
-                                        data-plugin="ajaxForm ajaxFormCalltouch recaptcha"
-                                        data-recaptcha-type="yandex"
-                                        data-recaptcha-yandex-key="ysc1_xuCetcddmTWwcdcDRafE9wAV2kVtWnwUtoccCvKf7d2c00fd"
-                                        data-ajax-form-loading-delay="1500"
-                                        data-ajax-form-calltouch-title="Book a Site Visit"
-                                        data-ajax-form-calltouch-site-id="">
+                                        action="<?php echo base_url('applicationform/sitevisit'); ?>"
+                                        data-plugin=""
+                                        autocomplete="on">
 
                                         <div class="col col--xs-4 col--md-6 l-callback__form">
-                                            <!-- Hidden Fields -->
-                                            <input data-plugin="utmData" type="hidden" name="utm" value="">
-                                            <input data-plugin="pagePathname" type="hidden" name="currentPageLink" value="">
-                                            <input type="hidden" name="form_type" value="site_visit">
-
                                             <!-- Honeypot -->
                                             <div class="sr-only" data-plugin="inputBear">
                                                 <label for="site_visit_honeypot">Message</label>
@@ -391,17 +383,14 @@
                                                     type="text"
                                                     value="">
                                             </div>
-
                                             <div class="l-callback__group">
-
                                                 <!-- Full Name -->
                                                 <div class="col col--md-12 mb-2 mb-1:md">
                                                     <div class="form-control form-control--input form-control--float"
                                                         data-plugin="inputState">
-
                                                         <input
-                                                            id="contact_name"
-                                                            name="name"
+                                                            id="site_name"
+                                                            name="site_name"
                                                             type="text"
                                                             required
                                                             placeholder="Full Name"
@@ -409,28 +398,24 @@
                                                             autocomplete="name"
                                                             value="">
 
-                                                        <label for="contact_name"
+                                                        <label for="site_name"
                                                             class="form-label text-c1 text-color-small">
                                                             Full Name
                                                         </label>
-
                                                         <span class="form-control__line"></span>
                                                         <span class="form-control__progress"></span>
                                                     </div>
                                                 </div>
-
-                                                <!-- Phone + Email -->
-                                                <div class="form-group group mb-2 mb-1:md">
-
+                                               <!-- Phone + Email -->
+                                                <div class="l-callback__group group mb-2 mb-1:md">
                                                     <!-- Phone -->
                                                     <div class="col">
                                                         <div class="form-control form-control--input form-control--float"
                                                             data-plugin="inputState inputMask"
                                                             data-input-mask-mask="+# ### ### ## ##">
-
                                                             <input
-                                                                id="contact_phone"
-                                                                name="phone"
+                                                                id="site_phone"
+                                                                name="site_phone"
                                                                 type="tel"
                                                                 required
                                                                 placeholder="Phone"
@@ -439,7 +424,7 @@
                                                                 autocapitalize="none"
                                                                 value="">
 
-                                                            <label for="contact_phone"
+                                                            <label for="site_phone"
                                                                 class="form-label text-c1 text-color-small">
                                                                 Phone
                                                             </label>
@@ -455,8 +440,8 @@
                                                             data-plugin="inputState">
 
                                                             <input
-                                                                id="contact_email"
-                                                                name="email"
+                                                                id="site_email"
+                                                                name="site_email"
                                                                 type="email"
                                                                 placeholder="Email"
                                                                 maxlength="100"
@@ -464,7 +449,7 @@
                                                                 autocapitalize="none"
                                                                 value="">
 
-                                                            <label for="contact_email"
+                                                            <label for="site_email"
                                                                 class="form-label text-c1 text-color-small">
                                                                 Email
                                                             </label>
@@ -475,38 +460,109 @@
                                                     </div>
 
                                                 </div>
+                                                 <!-- Preferred Date + Time -->
+                                                <div class="l-callback__group group mb-2 mb-1:md">
+                                                    <!-- Date -->
+                                                    <div class="col">
+                                                        <div class="form-control form-control--input form-control--float"
+                                                            data-plugin="inputState">
+                                                            <input
+                                                                id="site_visit_date"
+                                                                name="site_visit_date"
+                                                                type="date"
+                                                                required
+                                                                min="<?php echo date('Y-m-d'); ?>">
 
+                                                            <label for="site_visit_date"
+                                                                class="form-label text-c1 text-color-small">
+                                                                Preferred Date
+                                                            </label>
+
+                                                            <span class="form-control__line"></span>
+                                                            <span class="form-control__progress"></span>
+
+                                                        </div>
+                                                    </div>
+                                                    <!-- Time -->
+                                                    <div class="col">
+                                                        <div class="form-control form-control--select form-control--input form-control--with-label form-control--float"
+                                                            data-plugin="inputSelect inputState selectFake">
+                                                            <div class="form-control__content">
+                                                                <select id="site_visit_time" name="visit_time" required>
+
+                                                                    <option value="" selected disabled>Select Time</option>
+
+                                                                    <option value="09:00 - 11:00">09:00 AM - 11:00 AM</option>
+
+                                                                    <option value="11:00 - 01:00">11:00 AM - 01:00 PM</option>
+
+                                                                    <option value="01:00 - 03:00">01:00 PM - 03:00 PM</option>
+
+                                                                    <option value="03:00 - 05:00">03:00 PM - 05:00 PM</option>
+
+                                                                    <option value="05:00 - 07:00">05:00 PM - 07:00 PM</option>
+
+                                                                </select>
+                                                                <span class="js-input-select-fake-value form-control__fake-input">
+                                                                    <span class="js-input-select-fake-value-text leading-trim">
+                                                                        Select Time
+                                                                    </span>
+                                                                </span>
+
+                                                                <label for="site_visit_time"
+                                                                    class="form-label text-c1 text-color-small">
+                                                                    Preferred Time
+                                                                </label>
+
+                                                                <span class="form-control__arrow js-form-control-select-close">
+                                                                    <svg class="icon icon-chevron-top"
+                                                                        width="14"
+                                                                        height="7"
+                                                                        aria-hidden="true"
+                                                                        viewBox="0 0 14 7">
+                                                                        <use href="assets/images/icons.svg#chevron-top"
+                                                                            xlink:href="assets/images/icons.svg#chevron-top">
+                                                                        </use>
+                                                                    </svg>
+                                                                </span>
+
+                                                            </div>
+                                                            <span class="form-control__line"></span>
+                                                            <span class="form-control__progress"></span>
+                                                        </div>
+                                                    </div>
+                                                </div>
                                                 <!-- Project + Visitors -->
-                                                <div class="form-group group mb-2 mb-1:md">
-
+                                                <div class="l-callback__group group mb-2 mb-1:md">
                                                     <!-- Project -->
                                                     <div class="col">
                                                         <div class="form-control form-control--select form-control--input form-control--with-label form-control--float"
                                                             data-plugin="inputSelect inputState selectFake">
 
                                                             <div class="form-control__content">
-
                                                                 <select
                                                                     id="site_visit_project"
-                                                                    name="project"
+                                                                    name="site_visit_project"
                                                                     required>
-
                                                                     <option value="" selected disabled>
                                                                         Select Project
                                                                     </option>
-
-                                                                    <option value="Project 1">Project 1</option>
-                                                                    <option value="Project 2">Project 2</option>
-                                                                    <option value="Project 3">Project 3</option>
-
+                                                                     <?php 
+                                                                     $projects = $this->common_model->getProjects();
+                                                                     if (!empty($projects)): ?>
+                                                                    <?php foreach ($projects as $project): ?>
+                                                                        <option value="<?= $project['id']; ?>"
+                                                                            <?= set_select('project_id', $project['id']); ?>>
+                                                                            <?= htmlspecialchars($project['project_name'], ENT_QUOTES, 'UTF-8'); ?>
+                                                                        </option>
+                                                                    <?php endforeach; ?>
+                                                                <?php endif; ?>
                                                                 </select>
-
                                                                 <span class="js-input-select-fake-value form-control__fake-input">
                                                                     <span class="js-input-select-fake-value-text leading-trim">
                                                                         Select Project
                                                                     </span>
                                                                 </span>
-
                                                                 <label for="site_visit_project"
                                                                     class="form-label text-c1 text-color-small">
                                                                     Project
@@ -538,30 +594,20 @@
                                                             data-plugin="inputSelect inputState selectFake">
 
                                                             <div class="form-control__content">
-
-                                                                <select
-                                                                    id="site_visit_visitors"
-                                                                    name="visitors">
-
+                                                                <select id="site_visit_visitors" name="site_visit_visitors">
                                                                     <option value="1" selected>1 Person</option>
                                                                     <option value="2">2 People</option>
-                                                                    <option value="3">3 People</option>
-                                                                    <option value="4">4 People</option>
-                                                                    <option value="5">5+ People</option>
-
+                                                                    <option value="3">3+ People</option>
                                                                 </select>
-
                                                                 <span class="js-input-select-fake-value form-control__fake-input">
                                                                     <span class="js-input-select-fake-value-text leading-trim">
                                                                         1 Person
                                                                     </span>
                                                                 </span>
-
                                                                 <label for="site_visit_visitors"
                                                                     class="form-label text-c1 text-color-small">
                                                                     Visitors
                                                                 </label>
-
                                                                 <span class="form-control__arrow js-form-control-select-close">
                                                                     <svg class="icon icon-chevron-top"
                                                                         width="14"
@@ -575,116 +621,15 @@
                                                                 </span>
 
                                                             </div>
-
                                                             <span class="form-control__line"></span>
                                                             <span class="form-control__progress"></span>
-
                                                         </div>
                                                     </div>
-
                                                 </div>
-
-                                                <!-- Preferred Date + Time -->
-                                                <div class="form-group group mb-2 mb-1:md">
-
-                                                    <!-- Date -->
-                                                    <div class="col">
-                                                        <div class="form-control form-control--input form-control--float"
-                                                            data-plugin="inputState">
-
-                                                            <input
-                                                                id="site_visit_date"
-                                                                name="visit_date"
-                                                                type="date"
-                                                                required
-                                                                min="<?php echo date('Y-m-d'); ?>">
-
-                                                            <label for="site_visit_date"
-                                                                class="form-label text-c1 text-color-small">
-                                                                Preferred Date
-                                                            </label>
-
-                                                            <span class="form-control__line"></span>
-                                                            <span class="form-control__progress"></span>
-
-                                                        </div>
-                                                    </div>
-
-                                                    <!-- Time -->
-                                                    <div class="col">
-                                                        <div class="form-control form-control--select form-control--input form-control--with-label form-control--float"
-                                                            data-plugin="inputSelect inputState selectFake">
-
-                                                            <div class="form-control__content">
-
-                                                                <select
-                                                                    id="site_visit_time"
-                                                                    name="visit_time"
-                                                                    required>
-
-                                                                    <option value="" selected disabled>
-                                                                        Select Time
-                                                                    </option>
-
-                                                                    <option value="09:00 - 11:00">
-                                                                        09:00 AM - 11:00 AM
-                                                                    </option>
-
-                                                                    <option value="11:00 - 01:00">
-                                                                        11:00 AM - 01:00 PM
-                                                                    </option>
-
-                                                                    <option value="01:00 - 03:00">
-                                                                        01:00 PM - 03:00 PM
-                                                                    </option>
-
-                                                                    <option value="03:00 - 05:00">
-                                                                        03:00 PM - 05:00 PM
-                                                                    </option>
-
-                                                                    <option value="05:00 - 07:00">
-                                                                        05:00 PM - 07:00 PM
-                                                                    </option>
-
-                                                                </select>
-
-                                                                <span class="js-input-select-fake-value form-control__fake-input">
-                                                                    <span class="js-input-select-fake-value-text leading-trim">
-                                                                        Select Time
-                                                                    </span>
-                                                                </span>
-
-                                                                <label for="site_visit_time"
-                                                                    class="form-label text-c1 text-color-small">
-                                                                    Preferred Time
-                                                                </label>
-
-                                                                <span class="form-control__arrow js-form-control-select-close">
-                                                                    <svg class="icon icon-chevron-top"
-                                                                        width="14"
-                                                                        height="7"
-                                                                        aria-hidden="true"
-                                                                        viewBox="0 0 14 7">
-                                                                        <use href="assets/images/icons.svg#chevron-top"
-                                                                            xlink:href="assets/images/icons.svg#chevron-top">
-                                                                        </use>
-                                                                    </svg>
-                                                                </span>
-
-                                                            </div>
-
-                                                            <span class="form-control__line"></span>
-                                                            <span class="form-control__progress"></span>
-
-                                                        </div>
-                                                    </div>
-
-                                                </div>
-
                                                 <!-- Message -->
                                                 <div class="col col--md-12 mb-2 mb-1:md">
                                                     <div class="form-control form-control--input form-control--float" data-plugin="inputState">
-                                                        <input id="visit_message" name="visit_message" type="text" required placeholder="Message" maxlength="500" value="">
+                                                        <input id="site_visit_message" name="site_visit_message" type="text" required placeholder="Message" maxlength="500" value="">
                                                         <label for="site_visit_message" class="form-label text-c1 text-color-small">Message</label>
                                                         <span class="form-control__line"></span>
                                                         <span class="form-control__progress"></span>
@@ -727,7 +672,6 @@
                                                 <!-- Privacy -->
                                                 <div class="text l-callback__limited-width ml-layout">
                                                     <p class="leading-trim text-color-small text-c2-small text-right:md">
-
                                                         By clicking the button, you agree <br> to our
                                                         <a
                                                             class="btn--link btn--clone text-c2-small mt-1"
@@ -735,12 +679,9 @@
                                                             target="_blank">
                                                             privacy policy
                                                         </a>
-
                                                     </p>
                                                 </div>
-
                                             </div>
-
                                         </div>
                                     </form>
                                 </div>

@@ -733,7 +733,7 @@
                                 <?php endif; ?>
                                 <p class="text-left mt-0.5">
                                     <?php if (!empty($project['slug'])): ?>
-                                        <a href="<?= html_escape($projectUrl); ?>" class="btn btn--secondary golden mobbtngolden" style="border:none !important; display:inline-flex; align-items:center; justify-content:center; color:#2a2f31 !important;">View Details</a>
+                                        <a href="<?= html_escape($projectUrl); ?>" class="btn btn--secondary golden mobbtngolden" style="border:none !important; display:inline-flex; align-items:center; justify-content:center; color:#2a2f31 !important;font-size: 14px !important;">View Details</a>
                                     <?php endif; ?>
                                 </p>
 

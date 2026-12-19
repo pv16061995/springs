@@ -557,7 +557,7 @@
                                                                                 <br>
                                                                                 to our <a
                                                                                     class="btn--link btn--clone text-c2-small mt-1"
-                                                                                    href="agreement.html"
+                                                                                    href="<?php echo base_url('privacy'); ?>"
                                                                                     target="_blank">privacy policy</a>
                                                                             </p>
                                                                         </div>

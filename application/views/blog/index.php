@@ -38,38 +38,39 @@
                     <section class="section ui-dark ui-background" data-scroll-section>
                         <div class="a-intro sticky sticky--full-height sticky--under-next" id="intro" data-plugin="reveal" data-scroll-snap-point='[{ "viewport": 0, "element": 0 }]'>
                             <div class="sticky__layer sticky__layer--sticky" data-scroll data-scroll-sticky data-scroll-target="#intro">
-                                <div class="a-intro__inner px-layout pb-layout">
+                            <?php  if(!empty($intro)): ?>    
+                            <div class="a-intro__inner px-layout pb-layout">
                                     <div class="a-intro__background background background--bottom background--cover">
                                         <div class="dim dim--about"></div>
                                         <picture class="is-invisible--js is-hidden--no-js img-cover parallax-image-move" data-parallax-clamp="true" data-parallax-enable-mq="null" data-parallax-0-0="{&quot;transform&quot;: &quot;scale(1.1)&quot;}" data-parallax--100-0="{&quot;transform&quot;: &quot;scale(1)&quot;}"
                                         data-plugin="appear  parallax" draggable="false">
-                                            <source data-srcset="assets/images/media/news/hero@xxxl.webp" srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%221440%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%201440%20900%22%3E%3C/svg%3E"
+                                            <source data-srcset="<?php echo $intro['image_xxxl'];?>" srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%221440%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%201440%20900%22%3E%3C/svg%3E"
                                             media="(min-width: 1920px) and (min-height: 700px)" width="1440" height="900">
-                                            <source data-srcset="assets/images/media/news/hero@xxl.webp" srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%221440%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%201440%20900%22%3E%3C/svg%3E"
+                                            <source data-srcset="<?php echo $intro['image_xxl'];?>" srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%221440%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%201440%20900%22%3E%3C/svg%3E"
                                             media="(min-width: 1440px) and (min-height: 700px)" width="1440" height="900">
-                                            <source data-srcset="assets/images/media/news/hero@md.webp" srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%221440%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%201440%20900%22%3E%3C/svg%3E"
+                                            <source data-srcset="<?php echo $intro['image_md'];?>" srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%221440%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%201440%20900%22%3E%3C/svg%3E"
                                             media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)" width="1440" height="900">
-                                            <img data-src="assets/images/media/news/hero@md.webp" src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%221280%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%201280%22%3E%3C/svg%3E"
+                                            <img data-src="<?php echo $intro['image_xs'];?>" src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%2２%２height=%２９００％２０preserveAspectRatio=%２ｘＭｉｎＹＭａｘ％２０ｍｅｅｔ％２０ｖｉｅｗＢｏｘ=%２００％２００％２０１４４０％２０９００％３Ｅ％３Ｃ／svg％３Ｅ"
                                             alt="" width="720" height="1280" draggable="false">
                                         </picture>
                                         <noscript>
                                             <picture class=" img-cover parallax-image-move" data-parallax-clamp="true" data-parallax-enable-mq="null" data-parallax-0-0="{&quot;transform&quot;: &quot;scale(1.1)&quot;}" data-parallax--100-0="{&quot;transform&quot;: &quot;scale(1)&quot;}" data-plugin=" parallax"
                                             draggable="false">
-                                                <source srcset="assets/images/media/news/hero@xxxl.webp" media="(min-width: 1920px) and (min-height: 700px)" width="1440" height="900">
-                                                <source srcset="assets/images/media/news/hero@xxl.webp" media="(min-width: 1440px) and (min-height: 700px)" width="1440" height="900">
-                                                <source srcset="assets/images/media/news/hero@md.webp" media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)" width="1440" height="900">
-                                                <img src="assets/images/media/news/hero@md.webp" alt="" width="720" height="1280" draggable="false">
+                                                <source srcset="<?php echo $intro['image_xxxl'];?>" media="(min-width: 1920px) and (min-height: 700px)" width="1440" height="900">
+                                                <source srcset="<?php echo $intro['image_xxl'];?>" media="(min-width: 1440px) and (min-height: 700px)" width="1440" height="900">
+                                                <source srcset="<?php echo $intro['image_md'];?>" media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)" width="1440" height="900">
+                                                <img src="<?php echo $intro['image_xs'];?>" alt="" width="720" height="1280" draggable="false">
                                             </picture>
                                         </noscript>
                                     </div>
                                     <div class="a-intro__content p-relative overlayshadow">
                                         <h1 class="h1-sm goldenColor leading-trim " data-reveal="title">
-                                        Blog
-                                    </h1>
+                                            <?php echo $intro['title'];?>
+                                        </h1>
                                     
                                         <div class="a-intro__subtitle mt-1  pr-6">
                                             <p class="text-a1 leading-trim" data-reveal="title" data-reveal-distance="100px">
-                                                Insights That Inspire. Knowledge That Builds.
+                                                <?php echo $intro['sub_title'];?>
                                             </p>
                                         </div>
                                     </div>
@@ -88,6 +89,7 @@
                                     </a>
                                 </div>
                             </div>
+                            <?php endif; ?>
                         </div>
 
                         <div class="flats pb-2:md pt-1" id="flats" data-themed-class="ui-dark">
@@ -113,65 +115,48 @@
                                         >
                                             <div class="col col--xs-4 col--lg-12 flats__col pt-0.5 pt-0:lg pl-2:lg px-layout pl-0:lg pb-1 pb-0.5:lg p-relative">
                                                 <ul class="blog-listing">
+                                                    <?php foreach ($blogs as $blog): ?>
                                                     <!-- Blog Card 1 -->
                                                     <li class="blog-list-item">
-                                                        <a href="flat/54.html" class="blog-card">
+                                                        <a href="javascript:;" class="blog-card">
 
                                                             <!-- Blog Image -->
                                                             <div class="blog-card__image">
-                                                                <img
-                                                                    src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=1200"
-                                                                    alt="Property Management"
-                                                                    loading="lazy"
-                                                                >
+                                                                <img src="<?php echo base_url($blog['image']); ?>" alt="<?php echo $blog['heading']; ?>" loading="lazy">
                                                             </div>
-
                                                             <!-- Blog Content -->
                                                             <div class="blog-card__body">
-
                                                                 <div class="blog-card__category">
-                                                                    <span>Property Management</span>
+                                                                    <span><?php echo $blog['category']; ?></span>
                                                                 </div>
-
                                                                 <h2 class="blog-card__title">
-                                                                    Essential Tips for Managing a Rental Property
+                                                                    <?php echo $blog['heading']; ?>
                                                                 </h2>
-
-                                                                <p class="blog-card__description">
-                                                                    Successful rental property management requires careful
-                                                                    tenant selection, regular maintenance, proper documentation
-                                                                    and effective financial planning. Learn how to manage your
-                                                                    property efficiently.
-                                                                </p>
-
+                                                                <p class="blog-card__description"><?php echo $blog['description']; ?></p>
                                                                 <!-- Statistics -->
                                                                 <div class="blog-card__statistics">
-
                                                                     <span class="blog-stat">
                                                                         <i class="fa-solid fa-heart blog-stat__likes"></i>
-                                                                        <span>Likes 68</span>
+                                                                        <span>Likes <?php echo $blog['total_likes']; ?></span>
                                                                     </span>
-
                                                                     <span class="blog-stat">
                                                                         <i class="fa-solid fa-comment blog-stat__comments"></i>
-                                                                        <span>Comments 8</span>
+                                                                        <span>Comments <?php echo $blog['total_comments']; ?></span>
                                                                     </span>
-
                                                                     <span class="blog-stat">
                                                                         <i class="fa-solid fa-eye blog-stat__views"></i>
-                                                                        <span>Views 1740</span>
+                                                                        <span>Views <?php echo $blog['total_view']; ?></span>
                                                                     </span>
-
                                                                 </div>
 
                                                             </div>
                                                         </a>
                                                     </li>
+                                                    <?php endforeach; ?>
                                                     <!-- Blog Card 2 -->
-                                                    <li class="blog-list-item">
+                                                    <!-- <li class="blog-list-item">
                                                         <a href="flat/55.html" class="blog-card">
 
-                                                            <!-- Blog Image -->
                                                             <div class="blog-card__image">
                                                                 <img
                                                                     src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=1200"
@@ -180,7 +165,6 @@
                                                                 >
                                                             </div>
 
-                                                            <!-- Blog Content -->
                                                             <div class="blog-card__body">
 
                                                                 <div class="blog-card__category">
@@ -197,7 +181,6 @@
                                                                     home presentation, functionality and overall market appeal.
                                                                 </p>
 
-                                                                <!-- Statistics -->
                                                                 <div class="blog-card__statistics">
 
                                                                     <span class="blog-stat">
@@ -219,7 +202,7 @@
 
                                                             </div>
                                                         </a>
-                                                    </li>
+                                                    </li> -->
                                                 </ul>
                                             </div>
                                             <div class="col col--xs-4 col--lg-12 text-center mt-0.5:lg pb-1 pb-0:lg px-layout pl-0:lg" data-themed-class="ui-dark">

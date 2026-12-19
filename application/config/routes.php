@@ -52,6 +52,7 @@ defined('BASEPATH') OR exit('No direct script access allowed');
 $route['default_controller'] = 'home';
 $route['applicationform/submit'] = 'applicationform/submit';
 $route['applicationform/getInTouch'] = 'applicationform/getInTouch';
+$route['applicationform/sitevisit'] = 'applicationform/sitevisit';
 $route['(:any)'] = 'home/test/$1';
 $route['404_override'] = '';
 $route['translate_uri_dashes'] = FALSE;
