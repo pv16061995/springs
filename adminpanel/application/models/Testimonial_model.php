@@ -6,7 +6,7 @@ class Testimonial_model extends CI_Model {
     {
         return $this->db
             ->select([
-                't.testimonial_id',
+                't.id as testimonial_id',
                 't.client_name',
                 't.testimonial',
                 't.rating',
@@ -76,21 +76,21 @@ class Testimonial_model extends CI_Model {
         $this->db->insert('testimonials', $data);
     }
 
-    public function delete($id) {
-        $this->db->where('testimonial_id', $id)->delete('testimonials');
-    }
+    // public function delete($id) {
+    //     $this->db->where('testimonial_id', $id)->delete('testimonials');
+    // }
 
     public function getTestimonialById($id) {
         return $this->db
             ->select('*')
             ->from('testimonials')
-            ->where('testimonial_id', $id)
+            ->where('id', $id)
             ->get()
             ->row_array();
     }
 
     public function update($data) {
-        $this->db->where('testimonial_id', $data['testimonial_id'])->update('testimonials', $data);
+        $this->db->where('id', $data['id'])->update('testimonials', $data);
     }
 }
 ?>
