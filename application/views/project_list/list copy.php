@@ -569,7 +569,7 @@
                                                     </li>
                                                 </ul>
                                             </div>
-                                            <div
+                                            <!-- <div
                                                 class="col col--xs-4 col--lg-12 text-center mt-0.5:lg pb-1 pb-0:lg px-layout pl-0:lg"
                                                 data-themed-class="ui-dark"
                                             >
@@ -578,7 +578,7 @@
                                                         ><span class="btn__text">show more</span></span
                                                     >
                                                 </a>
-                                            </div>
+                                            </div> -->
                                         </div>
                                     </form>
                                 </div>

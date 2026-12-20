@@ -171,11 +171,11 @@
                                                     </li>
                                                 </ul>
                                             </div>
-                                            <div class="col col--xs-4 col--lg-12 text-center mt-0.5:lg pb-1 pb-0:lg px-layout pl-0:lg" data-themed-class="ui-dark">
+                                            <!-- <div class="col col--xs-4 col--lg-12 text-center mt-0.5:lg pb-1 pb-0:lg px-layout pl-0:lg" data-themed-class="ui-dark">
                                                 <a class="btn btn--outline btn--sm" tabindex="0" role="button">
                                                     <span class="btn__content"><span class="btn__text">show more</span></span>
                                                 </a>
-                                            </div>
+                                            </div> -->
                                         </div>
                                     </form>
                                 </div>
