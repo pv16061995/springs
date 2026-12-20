@@ -89,7 +89,7 @@ class Philosophy extends CI_Controller {
         $root_path = dirname(rtrim(FCPATH, '/\\')) . DIRECTORY_SEPARATOR;
 
         // Upload directory
-        $upload_path = $root_path . 'uploads/about/philosophies/';
+        $upload_path = $root_path . 'uploads/philosophies/';
         // print_r($upload_path);die;
 
         if (!is_dir($upload_path)) {
@@ -176,7 +176,7 @@ class Philosophy extends CI_Controller {
             $uploaded_files[] = $upload_data['file_name'];
 
             $image_data[$field] =
-                'uploads/about/philosophies/' . $upload_data['file_name'];
+                'uploads/philosophies/' . $upload_data['file_name'];
         }
 
         // Prepare database data

@@ -36,6 +36,7 @@ class Home extends CI_Controller {
             'green_boomi_slider'=>$this->common_model->getSliders('HOME_GREEN_BHOOMI','HOME'),
             'statistics_slider'=>$this->common_model->getSliders('HOME_STATISTICS','HOME'),
             'our_projects_slider'=>$this->common_model->getSliders('HOME_OUR_PROJECTS','HOME'),
+            'philosophies'=> $this->common_model->getPhilosophies('HOME'),
             'projects' => $projects,
             'projectHighlights' => $projectHighlights
         );
@@ -76,6 +77,7 @@ public function test($name = '')
                 'green_boomi_slider' => $this->common_model->getSliders('HOME_GREEN_BHOOMI', 'HOME'),
                 'statistics_slider'  => $this->common_model->getSliders('HOME_STATISTICS', 'HOME'),
                 'our_projects_slider'=> $this->common_model->getSliders('HOME_OUR_PROJECTS', 'HOME'),
+                'philosophies'=> $this->common_model->getPhilosophies('HOME'),
                 'projects' => $projects,
                 'projectHighlights' => $projectHighlights
             ];
