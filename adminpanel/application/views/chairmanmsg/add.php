@@ -48,58 +48,111 @@
                               <h5>Edit Chairman Message</h5>
                            </div>
                            <div class="card-body add-post">
-                             <form class="row needs-validation" method="post" action="<?php echo base_url();?>chairmanmsg/update" enctype="multipart/form-data">
-
-                            <?php if (!empty($chairmanmsg)) : ?>
-                                <input type="hidden" name="id" value="<?php echo $chairmanmsg['id']; ?>">
-                            <?php endif; ?>
-
-                            <!-- Name -->
-                            <div class="col-md-6">
-                                <div class="form-group">
-                                    <label for="client_name">Name:</label>
-                                    <input type="text" class="form-control" id="name" name="name" value="<?php echo !empty($chairmanmsg) ? htmlspecialchars($chairmanmsg['name']) : ''; ?>" required>
+                            <form class="row needs-validation" method="post" action="<?php echo base_url('chairmanmsg/update'); ?>" enctype="multipart/form-data">
+                                <?php if (!empty($chairmanmsg)) : ?>
+                                    <input type="hidden" name="id"
+                                        value="<?php echo $chairmanmsg['id']; ?>">
+                                <?php endif; ?>
+                                <!-- Heading -->
+                                <div class="col-md-12">
+                                    <div class="form-group">
+                                        <label for="heading">Heading:</label>
+                                        <input type="text"
+                                            class="form-control"
+                                            id="heading"
+                                            name="heading"
+                                            value="<?php echo !empty($chairmanmsg) ? htmlspecialchars($chairmanmsg['heading'], ENT_QUOTES, 'UTF-8') : ''; ?>"
+                                            required>
+                                    </div>
                                 </div>
-                            </div>
-                            <!-- Position -->
-                            <div class="col-md-6">
-                                <div class="form-group">
-                                    <label for="position">Position:</label>
-                                    <input type="text" class="form-control" id="position" name="position" value="<?php echo !empty($chairmanmsg) ? htmlspecialchars($chairmanmsg['position']) : ''; ?>" required>
+                                <!-- Description -->
+                                <div class="col-md-12">
+                                    <div class="form-group">
+                                        <label for="description">Description:</label>
+                                        <textarea class="form-control"
+                                                id="description"
+                                                name="description"
+                                                rows="6"
+                                                placeholder="Enter Description"
+                                                required><?php echo !empty($chairmanmsg) ? htmlspecialchars($chairmanmsg['description'], ENT_QUOTES, 'UTF-8') : ''; ?></textarea>
+                                    </div>
                                 </div>
-                            </div>
-                            <!-- Heading -->
-                            <div class="col-md-12">
-                                <div class="form-group">
-                                    <label for="heading">Heading:</label>
-                                    <input type="text" class="form-control" id="heading" name="heading" value="<?php echo !empty($chairmanmsg) ? htmlspecialchars($chairmanmsg['heading']) : ''; ?>" required>
+                                <!-- Name -->
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="name">Name:</label>
+                                        <input type="text"
+                                            class="form-control"
+                                            id="name"
+                                            name="name"
+                                            value="<?php echo !empty($chairmanmsg) ? htmlspecialchars($chairmanmsg['name'], ENT_QUOTES, 'UTF-8') : ''; ?>"
+                                            required>
+                                    </div>
                                 </div>
-                            </div>
-                            <!-- Description -->
-                            <div class="col-md-12">
-                                <div class="form-group">
-                                    <label for="description">Description:</label>
-                                    <textarea
-                                      class="form-control"
-                                      id="description"
-                                      name="description"
-                                      rows="5"
-                                      placeholder="Enter Description"
-                                      required><?php echo !empty($chairmanmsg) ? htmlspecialchars($chairmanmsg['description'], ENT_QUOTES, 'UTF-8') : ''; ?></textarea>
+                                <!-- Position -->
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="position">Position:</label>
+                                        <input type="text"
+                                            class="form-control"
+                                            id="position"
+                                            name="position"
+                                            value="<?php echo !empty($chairmanmsg) ? htmlspecialchars($chairmanmsg['position'], ENT_QUOTES, 'UTF-8') : ''; ?>"
+                                            required>
+                                    </div>
                                 </div>
-                            </div>
 
-                            <!-- Submit -->
-                            <div class="col-md-12">
-                                <button class="btn btn-primary" type="submit">
-                                    <?php echo !empty($chairmanmsg) ? 'Update Message' : 'Save Message'; ?>
-                                </button>
+                                <!-- Image Upload Fields -->
+                                <?php
+                                $image_fields = [
+                                    'image_xxxl' => 'Image XXXL',
+                                    'image_xxl'  => 'Image XXL',
+                                    'image_md'   => 'Image Medium',
+                                    'image_xs'   => 'Image Small'
+                                ];
+                                ?>
 
-                                <button class="btn btn-light" type="reset">
-                                    Reset
-                                </button>
-                            </div>
-                        </form>
+                                <?php foreach ($image_fields as $field => $label) : ?>
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label for="<?php echo $field; ?>">
+                                                <?php echo $label; ?>:
+                                            </label>
+
+                                            <input type="file"
+                                                class="form-control"
+                                                id="<?php echo $field; ?>"
+                                                name="<?php echo $field; ?>"
+                                                accept="image/*">
+
+                                            <?php if (!empty($chairmanmsg[$field])) : ?>
+                                                <div class="mt-2">
+                                                    <img src="<?php echo actual_url($chairmanmsg[$field]); ?>"
+                                                        alt="<?php echo $label; ?>"
+                                                        style="max-width: 180px; max-height: 120px; object-fit: contain;">
+
+                                                    <input type="hidden"
+                                                        name="old_<?php echo $field; ?>"
+                                                        value="<?php echo htmlspecialchars($chairmanmsg[$field], ENT_QUOTES, 'UTF-8'); ?>">
+                                                </div>
+                                            <?php endif; ?>
+                                        </div>
+                                    </div>
+                                <?php endforeach; ?>
+
+                                <!-- Submit -->
+                                <div class="col-md-12 mt-3">
+                                    <button class="btn btn-primary" type="submit">
+                                        <?php echo !empty($chairmanmsg) ? 'Update Message' : 'Save Message'; ?>
+                                    </button>
+
+                                    <button class="btn btn-light" type="reset">
+                                        Reset
+                                    </button>
+                                </div>
+
+                            </form>
+
                            </div>
                         </div>
                      </div>

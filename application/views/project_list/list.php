@@ -16,8 +16,6 @@
     <link rel="stylesheet" href="assets/stylesheets/news.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     
-    
-
     <script>
         document.documentElement.classList.remove('no-js');
         document.documentElement.classList.add('js');
