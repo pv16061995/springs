@@ -16,13 +16,6 @@ class Chairmanmsg extends CI_Controller
         // print_r($data['chairmanmsg']);die;
         $this->load->view('chairmanmsg/add', $data);
 	}
-    
-    // public function update() {
-    //     $data = $this->input->post();
-    //     $this->chairmanmsg_model->update($data);
-    //     redirect('chairmanmsg');
-    // }
-
 
     public function update()
     {

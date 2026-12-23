@@ -115,7 +115,7 @@
                                 <!-- Image XS -->
                                 <div class="col-md-6">
                                     <div class="form-group">
-                                        <label for="image_xs">Image XS:</label>
+                                        <label for="image_xs">Image XS (720 × 1280):</label>
                                         <input type="file"
                                             class="form-control"
                                             id="image_xs"
@@ -137,7 +137,7 @@
                                 <!-- Image MD -->
                                 <div class="col-md-6">
                                     <div class="form-group">
-                                        <label for="image_md">Image MD:</label>
+                                        <label for="image_md">Image MD (1440 × 900):</label>
                                         <input type="file"
                                             class="form-control"
                                             id="image_md"
@@ -159,7 +159,7 @@
                                 <!-- Image XXL -->
                                 <div class="col-md-6">
                                     <div class="form-group">
-                                        <label for="image_xxl">Image XXL:</label>
+                                        <label for="image_xxl">Image XXL (2016 × 1260):</label>
                                         <input type="file"
                                             class="form-control"
                                             id="image_xxl"
@@ -181,7 +181,7 @@
                                 <!-- Image XXXL -->
                                 <div class="col-md-6">
                                     <div class="form-group">
-                                        <label for="image_xxxl">Image XXXL:</label>
+                                        <label for="image_xxxl">Image XXXL (2563 × 1601):</label>
                                         <input type="file"
                                             class="form-control"
                                             id="image_xxxl"

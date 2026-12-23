@@ -1,43 +1,32 @@
 <div class="a-intro sticky sticky--full-height sticky--under-next" id="intro" data-plugin="reveal" data-scroll-snap-point='[{ "viewport": 0, "element": 0 }]'>
     <div class="sticky__layer sticky__layer--sticky" data-scroll data-scroll-sticky data-scroll-target="#intro">
+          
+        <?php if(!empty($intro)): ?>
         <div class="a-intro__inner px-layout pb-layout">
             <div class="a-intro__background background background--bottom background--cover">
                 <div class="dim dim--about"></div>
                 <picture class="is-invisible--js is-hidden--no-js img-cover parallax-image-move" data-parallax-clamp="true" data-parallax-enable-mq="null" data-parallax-0-0="{&quot;transform&quot;: &quot;scale(1.1)&quot;}" data-parallax--100-0="{&quot;transform&quot;: &quot;scale(1)&quot;}"
                 data-plugin="appear  parallax" draggable="false">
-                    <source data-srcset="assets/images/newspaper.png" srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%221440%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%201440%20900%22%3E%3C/svg%3E"
+                    <source data-srcset="<?php echo $intro['image_xxxl'];?>" srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%221440%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%201440%20900%22%3E%3C/svg%3E"
                     media="(min-width: 1920px) and (min-height: 700px)" width="1440" height="900">
-                    <source data-srcset="assets/images/newspaper.png" srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%221440%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%201440%20900%22%3E%3C/svg%3E"
+                    <source data-srcset="<?php echo $intro['image_xxl'];?>" srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%221440%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%201440%20900%22%3E%3C/svg%3E"
                     media="(min-width: 1440px) and (min-height: 700px)" width="1440" height="900">
-                    <source data-srcset="assets/images/newspaper.png" srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%221440%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%201440%20900%22%3E%3C/svg%3E"
+                    <source data-srcset="<?php echo $intro['image_md'];?>" srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%221440%22%20height=%22900%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%201440%20900%22%3E%3C/svg%3E"
                     media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)" width="1440" height="900">
-                    <img data-src="assets/images/newspaper.png" src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%2２720%２　height=%２1280%２　preserveAspectRatio=%２xMinYMax%２　viewBox=%２0%２　0%２　720%２　1280%２　3C/svg%3E"
+                    <img data-src="<?php echo $intro['image_xs'];?>" src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%2２720%２　height=%２1280%２　preserveAspectRatio=%２xMinYMax%２　viewBox=%２0%２　0%２　720%２　1280%２　3C/svg%3E"
                     alt="" width="720" height="1280" draggable="false">
                 </picture>
-               
             </div>
             <div class="a-intro__content p-relative overlayshadow heightdiv">
-                <h1 class="h1-sm leading-trim is-hidden--md-down txt-wit" data-reveal="title">
-              News Coverage
-            </h1>
-                <picture class="is-invisible--js is-hidden--no-js is-hidden--lg-up img-full pr-6" data-plugin="appear " draggable="false">
-                    <img data-src="assets/images/media/about/1.intro/about-title-en.svg" src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22320%22%20height=%2270%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20320%2070%22%3E%3C/svg%3E"
-                    alt="" width="320" height="70" draggable="false">
-                </picture>
-                <noscript>
-                    <picture class=" is-hidden--lg-up img-full pr-6" draggable="false">
-                        <img src="assets/images/media/about/1.intro/about-title-en.svg" alt="" width="320" height="70" draggable="false">
-                    </picture>
-                </noscript>
+                <h1 class="h1-sm leading-trim txt-wit" data-reveal="title"><?php echo $intro['title'];?></h1>
                 <div class="a-intro__subtitle mt-half  pr-6">
                     <p class="text-a1 leading-trim txt-wit" data-reveal="title" data-reveal-distance="100px">
-                        Our Story Across Leading Media
+                        <?php echo $intro['sub_title'];?>
                     </p>
                 </div>
             </div>
-            
-          
         </div>
+        <?php endif; ?>
         <div class="news-tabs px-layout designNews  " >
             <div class="news-tabs__nav">
                 <button class="news-tab btn btn--outline btn--clone btn--md btn--text-small is-active btn--cloned active" data-tab="in-the-news">

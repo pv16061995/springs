@@ -87,7 +87,7 @@
                                 </div>
 
                                 <!-- Description -->
-                                <div class="col-md-12">
+                                <!-- <div class="col-md-12">
                                     <div class="form-group">
                                         <label for="description">Description:</label>
                                         <textarea class="form-control"
@@ -95,6 +95,18 @@
                                                 name="description"
                                                 rows="5"
                                                 placeholder="Enter Blog Description"><?php echo !empty($blog) ? htmlspecialchars($blog['description'] ?? '', ENT_QUOTES, 'UTF-8') : ''; ?></textarea>
+                                    </div>
+                                </div> -->
+                                <!-- Description -->
+                                <div class="col-md-12">
+                                    <div class="form-group">
+                                        <label for="description">Description:</label>
+                                        <textarea class="form-control ckEditor"
+                                                id="description"
+                                                name="description"
+                                                rows="8"
+                                                placeholder="Enter Blog Description"><?php echo !empty($blog) ? htmlspecialchars($blog['description'] ?? '', ENT_QUOTES, 'UTF-8') : ''; ?>
+                                        </textarea>
                                     </div>
                                 </div>
 
@@ -223,3 +235,4 @@
       <!-- Plugin used-->
    </body>
 </html>
+<script src="<?php echo base_url();?>assets/js/ckeditor.js"></script>

@@ -128,16 +128,8 @@
                         </section>
                         <section class="section ui-dark ui-background" data-scroll-section>
                             <div class="flats pb-2:md pt-4 pt-2:lg" id="flats" data-themed-class="ui-dark">
-                                 <div class="flats__content mt-1:lg"
-                                    data-plugin="ajaxlist filterFormReset"
-                                    data-ajaxlist-endpoint="/api/flats.json"
-                                    data-ajaxlist-endpoint-method="GET"
-                                    data-ajaxlist-remove-siblings="true"
-                                    data-ajaxlist-scroll-to-list="true"
-                                    data-ajaxlist-counter-selector=":root .js-ajax-list-counter">
-                                    <div class="js-ajax-filters js-ajax-filters-inline"
-                                        data-plugin="filterFormSave"
-                                        id="ajax-filters">
+                                <div class="flats__content mt-1:lg">
+                                    <div class="gallery-wrapper">
                                         <div class="row" data-plugin="parallax"
                                             data-parallax-enable-mq="md-down"
                                             data-parallax-clamp="true"
@@ -149,7 +141,6 @@
                                             data-parallax-100-100='{"--opacity": "0", "--z-index": "-1"}' >
                                             <div class="col col--xs-12 col--lg-12 flats__col pt-0.5 pt-0:lg pl-2:lg px-layout pl-0:lg pb-1 pb-0.5:lg p-relative" >
                                                 <div class="gallery-container">
-
                                                     <div class="gallery-heading">
                                                         <h1 class="h1-sm goldenColor">Explore Our Gallery</h1>
                                                         <p>
@@ -157,16 +148,41 @@
                                                             designed spaces and exceptional developments.
                                                         </p>
                                                     </div>
-
-                                                    <!-- <div class="gallery-filters">
-                                                        <button class="filter-btn active" data-filter="all">All</button>
-                                                        <button class="filter-btn" data-filter="exterior">LifeStyle</button>
-                                                        <button class="filter-btn" data-filter="interior">Fitness</button>
-                                                        <button class="filter-btn" data-filter="amenities">Fun</button>
-                                                        <button class="filter-btn" data-filter="landscape">Landscape</button>
-                                                    </div> -->
-
                                                     <div class="gallery-grid" id="gallery">
+                                                        <?php if (!empty($gallery_images)) : ?>
+                                                            <?php foreach ($gallery_images as $item) : ?>
+                                                                <?php
+                                                                    $title = htmlspecialchars($item['title'], ENT_QUOTES, 'UTF-8');
+                                                                    $description = htmlspecialchars($item['description'] ?? '', ENT_QUOTES, 'UTF-8');
+                                                                    $image = base_url($item['image']);
+                                                                    $alt = htmlspecialchars($item['alt_text'] ?? $item['title'], ENT_QUOTES, 'UTF-8');
+                                                                    $sub_html = htmlspecialchars(
+                                                                        '<h4>' . $title . '</h4><p>' . $description . '</p>',
+                                                                        ENT_QUOTES,
+                                                                        'UTF-8'
+                                                                    );
+                                                                ?>
+                                                                <a class="gallery-item"
+                                                                data-category="<?php echo htmlspecialchars($item['category'], ENT_QUOTES, 'UTF-8'); ?>"
+                                                                href="<?php echo htmlspecialchars($image, ENT_QUOTES, 'UTF-8'); ?>"
+                                                                data-sub-html="<?php echo $sub_html; ?>">
+                                                                    <img src="<?php echo htmlspecialchars($image, ENT_QUOTES, 'UTF-8'); ?>"
+                                                                        alt="<?php echo $alt; ?>">
+
+                                                                    <div class="gallery-overlay">
+                                                                        <span><?php echo $title; ?></span>
+                                                                        <span class="zoom-icon">↗</span>
+                                                                    </div>
+
+                                                                </a>
+                                                            <?php endforeach; ?>
+                                                        <?php else : ?>
+
+                                                            <p>No gallery images available.</p>
+
+                                                        <?php endif; ?>
+                                                    </div>
+                                                    <!-- <div class="gallery-grid" id="gallery">
                                                         <a class="gallery-item" data-category="exterior" href="uploads/bst_gallery/1.webp"
                                                         data-sub-html="<h4>Modern Residences</h4><p>Exterior Architecture</p>">
                                                             <img src="uploads/bst_gallery/1.webp" alt="Modern residences">
@@ -263,7 +279,6 @@
                                                                 <span class="zoom-icon">↗</span>
                                                             </div>
                                                         </a>
-
                                                         <a class="gallery-item" data-category="interior"
                                                         href="assets/images/media/infrastructure/yogadeck/xxl.webp"
                                                         data-sub-html="<h4>Yoga Deck</h4><p>Yoga Deck</p>">
@@ -273,7 +288,6 @@
                                                                 <span class="zoom-icon">↗</span>
                                                             </div>
                                                         </a>
-
                                                         <a class="gallery-item" data-category="amenities"
                                                         href="assets/images/media/infrastructure/pergola/xxl.webp"
                                                         data-sub-html="<h4>Community Spaces</h4><p>Modern Amenities</p>">
@@ -283,7 +297,6 @@
                                                                 <span class="zoom-icon">↗</span>
                                                             </div>
                                                         </a>
-
                                                         <a class="gallery-item" data-category="exterior"
                                                         href="assets/images/media/infrastructure/openair/xxl.webp"
                                                         data-sub-html="<h4>Open Air Gym</h4><p>Open Air Gym</p>">
@@ -293,7 +306,7 @@
                                                                 <span class="zoom-icon">↗</span>
                                                             </div>
                                                         </a>
-                                                    </div>
+                                                    </div> -->
                                                 </div>                
                                             </div>
                                         </div>
@@ -302,20 +315,11 @@
                             </div>
                          </section>
                         <div class="image-modal" id="imageModal">
-
-                            <button class="modal-close" id="modalClose"
-                                    aria-label="Close">&times;</button>
-
-                            <button class="modal-prev" id="modalPrev"
-                                    aria-label="Previous image">&#8249;</button>
-
+                            <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+                            <button class="modal-prev" id="modalPrev" aria-label="Previous image">&#8249;</button>
                             <img class="modal-image" id="modalImage" src="" alt="Gallery image">
-
-                            <button class="modal-next" id="modalNext"
-                                    aria-label="Next image">&#8250;</button>
-
+                            <button class="modal-next" id="modalNext" aria-label="Next image">&#8250;</button>
                             <div class="modal-counter" id="modalCounter"></div>
-
                         </div>
                     </main>
                     <?php $this->load->view('common/footer'); ?>
@@ -333,147 +337,109 @@
         </div>
     </div>
     <script>
-document.addEventListener("DOMContentLoaded", function () {
+        document.addEventListener("DOMContentLoaded", function () {
+            const modal = document.getElementById("imageModal");
+            const modalImage = document.getElementById("modalImage");
+            const closeBtn = document.getElementById("modalClose");
+            const prevBtn = document.getElementById("modalPrev");
+            const nextBtn = document.getElementById("modalNext");
+            const counter = document.getElementById("modalCounter");
+            const gallery = document.getElementById("gallery");
 
-    const modal = document.getElementById("imageModal");
-    const modalImage = document.getElementById("modalImage");
-    const closeBtn = document.getElementById("modalClose");
-    const prevBtn = document.getElementById("modalPrev");
-    const nextBtn = document.getElementById("modalNext");
-    const counter = document.getElementById("modalCounter");
+            let currentIndex = 0;
+            let visibleImages = [];
 
-    const gallery = document.getElementById("gallery");
+            function updateImages() {
+                visibleImages = Array.from(gallery.querySelectorAll(".gallery-item")).filter(item => !item.classList.contains("hidden"));
+            }
 
-    let currentIndex = 0;
-    let visibleImages = [];
+            function showImage(index) {
+                updateImages();
+                if (!visibleImages.length) return;
+                currentIndex = (index + visibleImages.length) % visibleImages.length;
+                const item = visibleImages[currentIndex];
+                const image = item.querySelector("img");
+                // Use the full-size image from href
+                modalImage.src = item.getAttribute("href") || image.src;
+                modalImage.alt = image.alt || "Gallery image";
+                counter.textContent = (currentIndex + 1) + " / " + visibleImages.length;
+                modal.classList.add("show");
+                document.body.style.overflow = "hidden";
+            }
 
-    function updateImages() {
-        visibleImages = Array.from(
-            gallery.querySelectorAll(".gallery-item")
-        ).filter(item => !item.classList.contains("hidden"));
-    }
-
-    function showImage(index) {
-        updateImages();
-
-        if (!visibleImages.length) return;
-
-        currentIndex =
-            (index + visibleImages.length) % visibleImages.length;
-
-        const item = visibleImages[currentIndex];
-        const image = item.querySelector("img");
-
-        // Use the full-size image from href
-        modalImage.src = item.getAttribute("href") || image.src;
-        modalImage.alt = image.alt || "Gallery image";
-
-        counter.textContent =
-            (currentIndex + 1) + " / " + visibleImages.length;
-
-        modal.classList.add("show");
-        document.body.style.overflow = "hidden";
-    }
-
-    gallery.addEventListener("click", function (event) {
-        const item = event.target.closest(".gallery-item");
-
-        if (!item) return;
-
-        event.preventDefault();
-
-        updateImages();
-        showImage(visibleImages.indexOf(item));
-    });
-
-    prevBtn.addEventListener("click", function () {
-        showImage(currentIndex - 1);
-    });
-
-    nextBtn.addEventListener("click", function () {
-        showImage(currentIndex + 1);
-    });
-
-    function closeModal() {
-        modal.classList.remove("show");
-        modalImage.src = "";
-        document.body.style.overflow = "";
-    }
-
-    closeBtn.addEventListener("click", closeModal);
-
-    // Close when clicking the dark background
-    modal.addEventListener("click", function (event) {
-        if (event.target === modal) {
-            closeModal();
-        }
-    });
-
-    // Keyboard navigation
-    document.addEventListener("keydown", function (event) {
-        if (!modal.classList.contains("show")) return;
-
-        if (event.key === "Escape") closeModal();
-        if (event.key === "ArrowLeft") showImage(currentIndex - 1);
-        if (event.key === "ArrowRight") showImage(currentIndex + 1);
-    });
-
-});
-
-document.addEventListener("DOMContentLoaded", function () {
-
-    const filterButtons = document.querySelectorAll(".filter-btn");
-    const galleryItems = document.querySelectorAll(".gallery-item");
-
-    filterButtons.forEach(function (button) {
-
-        button.addEventListener("click", function () {
-
-            // Get selected category
-            const filterValue = this.getAttribute("data-filter");
-
-            // Remove active class from all buttons
-            filterButtons.forEach(function (btn) {
-                btn.classList.remove("active");
+            gallery.addEventListener("click", function (event) {
+                const item = event.target.closest(".gallery-item");
+                if (!item) return;
+                event.preventDefault();
+                updateImages();
+                showImage(visibleImages.indexOf(item));
             });
 
-            // Add active class to clicked button
-            this.classList.add("active");
+            prevBtn.addEventListener("click", function () {
+                showImage(currentIndex - 1);
+            });
 
-            // Show or hide gallery images
-            galleryItems.forEach(function (item) {
+            nextBtn.addEventListener("click", function () {
+                showImage(currentIndex + 1);
+            });
+            function closeModal() {
+                modal.classList.remove("show");
+                modalImage.src = "";
+                document.body.style.overflow = "";
+            }
 
-                const category = item.getAttribute("data-category");
-
-                if (filterValue === "all" || category === filterValue) {
-                    item.classList.remove("hidden");
-                } else {
-                    item.classList.add("hidden");
+            closeBtn.addEventListener("click", closeModal);
+            // Close when clicking the dark background
+            modal.addEventListener("click", function (event) {
+                if (event.target === modal) {
+                    closeModal();
                 }
-
             });
-            
 
+            // Keyboard navigation
+            document.addEventListener("keydown", function (event) {
+                if (!modal.classList.contains("show")) return;
+                if (event.key === "Escape") closeModal();
+                if (event.key === "ArrowLeft") showImage(currentIndex - 1);
+                if (event.key === "ArrowRight") showImage(currentIndex + 1);
+            });
         });
-        
 
-    });
-
-});
-
-</script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const filterButtons = document.querySelectorAll(".filter-btn");
+            const galleryItems = document.querySelectorAll(".gallery-item");
+            filterButtons.forEach(function (button) {
+                button.addEventListener("click", function () {
+                    // Get selected category
+                    const filterValue = this.getAttribute("data-filter");
+                    // Remove active class from all buttons
+                    filterButtons.forEach(function (btn) {
+                        btn.classList.remove("active");
+                    });
+                    // Add active class to clicked button
+                    this.classList.add("active");
+                    // Show or hide gallery images
+                    galleryItems.forEach(function (item) {
+                        const category = item.getAttribute("data-category");
+                        if (filterValue === "all" || category === filterValue) {
+                            item.classList.remove("hidden");
+                        } else {
+                            item.classList.add("hidden");
+                        }
+                    });
+                });
+            });
+        });
+    </script>
     <?php $this->load->view('common/cookies'); ?>
-
-        <script fetchpriority="low" async src="assets/javascripts/browser-message/browser-message.js"></script>
-        <script fetchpriority="low" src="assets/javascripts/shared.js"></script>
-        <script fetchpriority="low" src="assets/javascripts/location.js"></script>
-        <script src="assets/javascripts/tour.js"></script>
-        <script src="assets/pano/tour.js" async></script>
-        <script src="https://cdn.jsdelivr.net/npm/lightgallery@2.8.3/lightgallery.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/lightgallery@2.8.3/plugins/zoom/lg-zoom.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/lightgallery@2.8.3/plugins/thumbnail/lg-thumbnail.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/lightgallery@2.8.3/plugins/fullscreen/lg-fullscreen.min.js"></script>
-
+    <script fetchpriority="low" async src="assets/javascripts/browser-message/browser-message.js"></script>
+    <script fetchpriority="low" src="assets/javascripts/shared.js"></script>
+    <script fetchpriority="low" src="assets/javascripts/location.js"></script>
+    <script src="assets/javascripts/tour.js"></script>
+    <script src="assets/pano/tour.js" async></script>
+    <script src="https://cdn.jsdelivr.net/npm/lightgallery@2.8.3/lightgallery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lightgallery@2.8.3/plugins/zoom/lg-zoom.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lightgallery@2.8.3/plugins/thumbnail/lg-thumbnail.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lightgallery@2.8.3/plugins/fullscreen/lg-fullscreen.min.js"></script>
 </body>
-
 </html>

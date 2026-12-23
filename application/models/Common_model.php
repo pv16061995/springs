@@ -367,4 +367,12 @@ class Common_model extends CI_Model
             ->row_array();
     }
 
+    public function getGalleryImages(){
+        return $this->db
+            ->where('status', 1)
+            ->order_by('sort_order', 'ASC')
+            ->get('gallery_images')
+            ->result_array();
+    }
+
 }

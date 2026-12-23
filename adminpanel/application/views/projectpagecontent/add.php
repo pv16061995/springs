@@ -116,7 +116,7 @@
                                     <div class="col-md-12">
                                         <div class="form-group">
                                             <label>Hero Subtitle</label>
-                                            <textarea name="hero_subtitle" class="form-control" rows="3"><?= isset($page_content['hero_subtitle'])
+                                            <textarea name="hero_subtitle" class="form-control ckEditor" rows="3"><?= isset($page_content['hero_subtitle'])
                                                 ? htmlspecialchars($page_content['hero_subtitle'], ENT_QUOTES, 'UTF-8')
                                                 : ''; ?></textarea>
                                         </div>
@@ -168,7 +168,7 @@
                                     <div class="col-md-12">
                                         <div class="form-group">
                                             <label>About Description</label>
-                                            <textarea name="about_description" class="form-control" rows="4"><?= isset($page_content['about_description'])
+                                            <textarea name="about_description" class="form-control ckEditor" rows="4"><?= isset($page_content['about_description'])
                                                 ? htmlspecialchars($page_content['about_description'], ENT_QUOTES, 'UTF-8')
                                                 : ''; ?></textarea>
                                         </div>
@@ -205,7 +205,7 @@
                                     <div class="col-md-12">
                                         <div class="form-group">
                                             <label>Location Description</label>
-                                            <textarea name="location_description" class="form-control" rows="3"><?= isset($page_content['location_description'])
+                                            <textarea name="location_description" class="form-control ckEditor" rows="3"><?= isset($page_content['location_description'])
                                                 ? htmlspecialchars($page_content['location_description'], ENT_QUOTES, 'UTF-8')
                                                 : ''; ?></textarea>
                                         </div>
@@ -214,7 +214,7 @@
                                     <div class="col-md-6">
                                         <div class="form-group">
                                             <label>Location Map Link</label>
-                                            <textarea name="location_map_link" class="form-control" rows="2"><?= isset($page_content['location_map_link'])
+                                            <textarea name="location_map_link" class="form-control ckEditor" rows="2"><?= isset($page_content['location_map_link'])
                                                 ? htmlspecialchars($page_content['location_map_link'], ENT_QUOTES, 'UTF-8')
                                                 : ''; ?></textarea>
                                         </div>
@@ -267,7 +267,7 @@
                                     <div class="col-md-12">
                                         <div class="form-group">
                                             <label>Plot Subtitle</label>
-                                            <textarea name="plot_subtitle" class="form-control" rows="3"><?= isset($page_content['plot_subtitle'])
+                                            <textarea name="plot_subtitle" class="form-control ckEditor" rows="3"><?= isset($page_content['plot_subtitle'])
                                                 ? htmlspecialchars($page_content['plot_subtitle'], ENT_QUOTES, 'UTF-8')
                                                 : ''; ?></textarea>
                                         </div>
@@ -357,7 +357,7 @@
                                     <div class="col-md-12">
                                         <div class="form-group">
                                             <label>CTA Description</label>
-                                            <textarea name="cta_description" class="form-control" rows="3"><?= isset($page_content['cta_description'])
+                                            <textarea name="cta_description" class="form-control ckEditor" rows="3"><?= isset($page_content['cta_description'])
                                                 ? htmlspecialchars($page_content['cta_description'], ENT_QUOTES, 'UTF-8')
                                                 : ''; ?></textarea>
                                         </div>
@@ -440,3 +440,4 @@
       <!-- Plugin used-->
    </body>
 </html>
+<script src="<?php echo base_url();?>assets/js/ckeditor.js"></script>

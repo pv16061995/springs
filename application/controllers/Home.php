@@ -235,9 +235,10 @@ public function test($name = '')
             break;
         case 'gallery':
             $data = [
-                // 'interior_images'    => $this->common_model->getInteriorImages(),
+                'gallery_images'    => $this->common_model->getGalleryImages(),
                 'intro' => $this->common_model->getSliders('HERO', 'GALLERY'),
             ];
+            // print_r($data);die;
             $view = 'galleries/index';
             break;
         case 'projects':

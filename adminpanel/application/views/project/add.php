@@ -119,7 +119,7 @@
                                 <div class="col-md-12">
                                     <div class="form-group">
                                         <label for="short_description">Short Description:</label>
-                                        <textarea class="form-control"
+                                        <textarea class="form-control ckEditor"
                                             id="short_description"
                                             name="short_description"
                                             rows="4"
@@ -289,3 +289,4 @@
       <!-- Plugin used-->
    </body>
 </html>
+<script src="<?php echo base_url();?>assets/js/ckeditor.js"></script>

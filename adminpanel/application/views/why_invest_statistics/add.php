@@ -91,7 +91,7 @@
                                     <div class="col-md-12">
                                         <div class="form-group">
                                             <label for="icon_svg">SVG Icon Code:</label>
-                                            <textarea class="form-control"
+                                            <textarea class="form-control ckEditor"
                                                     id="icon_svg"
                                                     name="icon_svg"
                                                     rows="5"
@@ -211,3 +211,4 @@
       <!-- Plugin used-->
    </body>
 </html>
+<script src="<?php echo base_url();?>assets/js/ckeditor.js"></script>

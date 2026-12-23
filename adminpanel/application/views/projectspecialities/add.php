@@ -115,7 +115,7 @@
                                             <label>Description</label>
 
                                             <textarea name="description"
-                                                    class="form-control"
+                                                    class="form-control ckEditor"
                                                     rows="4"
                                                     placeholder="Enter description"><?= isset($speciality['description'])
                                                         ? htmlspecialchars($speciality['description'], ENT_QUOTES, 'UTF-8')
@@ -217,3 +217,4 @@
       <!-- Plugin used-->
    </body>
 </html>
+<script src="<?php echo base_url();?>assets/js/ckeditor.js"></script>

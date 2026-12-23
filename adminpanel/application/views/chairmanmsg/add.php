@@ -69,7 +69,7 @@
                                 <div class="col-md-12">
                                     <div class="form-group">
                                         <label for="description">Description:</label>
-                                        <textarea class="form-control"
+                                        <textarea class="form-control ckEditor"
                                                 id="description"
                                                 name="description"
                                                 rows="6"
@@ -105,10 +105,10 @@
                                 <!-- Image Upload Fields -->
                                 <?php
                                 $image_fields = [
-                                    'image_xxxl' => 'Image XXXL',
-                                    'image_xxl'  => 'Image XXL',
-                                    'image_md'   => 'Image Medium',
-                                    'image_xs'   => 'Image Small'
+                                    'image_xxxl' => 'Image XXXL (2563 × 1601)',
+                                    'image_xxl'  => 'Image XXL (2016 × 1260)',
+                                    'image_md'   => 'Image MD (1440 × 900)',
+                                    'image_xs'   => 'Image XS (720 × 1280)'
                                 ];
                                 ?>
 
@@ -193,3 +193,4 @@
       <!-- Plugin used-->
    </body>
 </html>
+<script src="<?php echo base_url();?>assets/js/ckeditor.js"></script>

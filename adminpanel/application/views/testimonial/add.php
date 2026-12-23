@@ -167,7 +167,7 @@
                                     <div class="form-group">
                                         <label for="testimonial">Testimonial:</label>
                                         <textarea
-                                        class="form-control"
+                                        class="form-control ckEditor"
                                         id="testimonial"
                                         name="testimonial"
                                         rows="5"
@@ -270,3 +270,4 @@
       <!-- Plugin used-->
    </body>
 </html>
+<script src="<?php echo base_url();?>assets/js/ckeditor.js"></script>

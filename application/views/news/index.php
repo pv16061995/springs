@@ -70,15 +70,11 @@
                                     </div>
                                     <a class="btn a-intro__next btn--outline btn--square btn--sm p-relative" href="#a-about" aria-label="К следующей секции">
                                         <span class="btn__content">
-                                        <span class="btn__icon ">
-                                            <svg class="icon icon-arrow-down" width="14" height="16"
-                                                aria-hidden="true" viewBox="0 0 14 16"
-                                                style="--icon-width: 14; --icon-height: 16;">
-                                                <use href="assets/images/icons.svg#arrow-down"
-                                                    xlink:href="assets/images/icons.svg#arrow-down">
-                                                </use>
-                                            </svg>
-                                        </span>
+                                            <span class="btn__icon ">
+                                                <svg class="icon icon-arrow-down" width="14" height="16" aria-hidden="true" viewBox="0 0 14 16" style="--icon-width: 14; --icon-height: 16;">
+                                                    <use href="assets/images/icons.svg#arrow-down" xlink:href="assets/images/icons.svg#arrow-down"> </use>
+                                                </svg>
+                                            </span>
                                         </span>
                                     </a>
                                 </div>

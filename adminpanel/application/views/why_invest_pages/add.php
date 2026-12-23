@@ -144,7 +144,7 @@
                                 <div class="col-md-12">
                                     <div class="form-group">
                                         <label>Hero Description:</label>
-                                        <textarea class="form-control"
+                                        <textarea class="form-control ckEditor"
                                                 name="hero_description"
                                                 rows="4"
                                                 placeholder="Enter Hero Description"
@@ -189,7 +189,7 @@
                                 <div class="col-md-12">
                                     <div class="form-group">
                                         <label>Closing Statement:</label>
-                                        <textarea class="form-control"
+                                        <textarea class="form-control ckEditor"
                                                 name="closing_statement"
                                                 rows="4"
                                                 placeholder="Enter Closing Statement"><?php echo !empty($why_invest) ? htmlspecialchars($why_invest['closing_statement'] ?? '', ENT_QUOTES, 'UTF-8') : ''; ?></textarea>
@@ -289,3 +289,4 @@
       <!-- Plugin used-->
    </body>
 </html>
+<script src="<?php echo base_url();?>assets/js/ckeditor.js"></script>

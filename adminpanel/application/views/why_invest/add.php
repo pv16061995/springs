@@ -76,7 +76,7 @@
                                     <div class="col-md-12">
                                         <div class="form-group">
                                             <label for="subtitle">Subtitle:</label>
-                                            <textarea class="form-control"
+                                            <textarea class="form-control ckEditor"
                                                 id="subtitle"
                                                 name="subtitle"
                                                 rows="3"
@@ -89,7 +89,7 @@
                                     <div class="col-md-12">
                                         <div class="form-group">
                                             <label for="description">Description:</label>
-                                            <textarea class="form-control"
+                                            <textarea class="form-control ckEditor"
                                                 id="description"
                                                 name="description"
                                                 rows="5"
@@ -270,3 +270,4 @@
       <!-- Plugin used-->
    </body>
 </html>
+<script src="<?php echo base_url();?>assets/js/ckeditor.js"></script>
