@@ -22,6 +22,7 @@ class Home extends CI_Controller {
 
         $data = array(
             'preloader_gallery'=>$this->common_model->getPreloaderGallery(),
+            'about_section'  => $this->common_model->getHomeAboutSection(),
             'hero_slider_gallery'=>$this->common_model->getHeroSliderGallery(),
             'hero_caption'=>$this->common_model->getHeroCaption(),
             'testimonials'=>$this->common_model->getTestimonials(),
@@ -63,6 +64,7 @@ public function test($name = '')
             foreach ($highlights as $highlight) { $projectHighlights[$highlight['project_id']][] = $highlight; }
             $data = [
                 'preloader_gallery'  => $this->common_model->getPreloaderGallery(),
+                'about_section'  => $this->common_model->getHomeAboutSection(),
                 'hero_slider_gallery'=> $this->common_model->getHeroSliderGallery(),
                 'hero_caption'       => $this->common_model->getHeroCaption(),
                 'testimonials'       => $this->common_model->getTestimonials(),

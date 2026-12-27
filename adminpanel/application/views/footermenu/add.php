@@ -155,8 +155,7 @@
                                         <button class="btn btn-primary" type="submit">
                                             <?php echo !empty($footer_menu) ? 'Update Footer Menu' : 'Save Footer Menu'; ?>
                                         </button>
-
-                                        <a href="<?php echo base_url('footermenu'); ?>"
+                                        <a href="<?php echo base_url('footermenus'); ?>"
                                         class="btn btn-light">
                                             Cancel
                                         </a>

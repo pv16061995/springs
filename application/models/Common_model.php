@@ -40,6 +40,14 @@ class Common_model extends CI_Model
         return $query->result_array();
     }
 
+    function getHomeAboutSection()
+    {
+        $this->db->where('status', 1);
+        $this->db->order_by('sort_order', 'ASC');
+        $query = $this->db->get('home_about_section');
+        return $query->row_array();
+    }
+
      public function getHeroCaption()
     {
         return $this->db
@@ -373,6 +381,16 @@ class Common_model extends CI_Model
             ->order_by('sort_order', 'ASC')
             ->get('gallery_images')
             ->result_array();
+    }
+
+    public function get_setting($key)
+    {
+        $this->db->where('keys', $key);
+        $query = $this->db->get('settings');
+
+        $row = $query->row_array();
+
+        return $row ? $row['value'] : null;
     }
 
 }

@@ -6,583 +6,494 @@
                 <div></div>
                 <div></div>
             </div>
-        
             <div class="a-photos__inner row" data-plugin="parallax" data-parallax-clamp="true" data-parallax-enable-mq="md-up" data-parallax-100-0='{"transform": "translateY(30%)"}' data-parallax--100-0='{"transform": "translateY(-30%)"}'>
                 <h3 class="a-photos__text h2 px-layout px-0:lg col col--md-8 mb-1 offset--md-2 leading-trim">
                   Reserve Your Space Online
                </h3>
                <p class="description  col col--md-8 mb-2 text-center offset--md-2 leading-trim">
                 Take the first step toward your new home—fill out the application form below.</p>
-               
-               
                     <div class="col col--md-10 offset--md-1  text-t1 leading-trim" data-reveal="text">
                         <div class=" glass-card form-control form-control--input form-control--float is-focused" data-plugin="inputState">
-                    <form action="<?= base_url('applicationform/submit'); ?>"
-                            method="POST"
-                            enctype="multipart/form-data"
-                            id="bookingForm">
-
-                            <div class="form-container row">
-
-                                <!-- FIRST APPLICANT -->
-                                <div class="column">
-
-                                    <h3 class="applicant-heading">First Applicant Details</h3>
-
-                                    <div class="col col--md-5">
-                                        <div class="form-group widthfix">
-                                            <label for="first_applicant">
-                                                First/Sole Applicant <span class="required">*</span>
-                                            </label>
-                                            <input type="text"
-                                                id="first_applicant"
-                                                name="first_applicant"
-                                                placeholder="First/Sole Applicant Name"
-                                                required>
+                            <form action="<?= base_url('applicationform/submit'); ?>"
+                                method="POST"
+                                enctype="multipart/form-data"
+                                id="bookingForm">
+                                <div class="form-container row">
+                                    <!-- FIRST APPLICANT -->
+                                    <div class="column">
+                                        <h3 class="applicant-heading">First Applicant Details</h3>
+                                        <div class="col col--md-5">
+                                            <div class="form-group widthfix">
+                                                <label for="first_applicant">
+                                                    First/Sole Applicant <span class="required">*</span>
+                                                </label>
+                                                <input type="text"
+                                                    id="first_applicant"
+                                                    name="first_applicant"
+                                                    placeholder="First/Sole Applicant Name"
+                                                    required>
+                                            </div>
                                         </div>
-                                    </div>
 
-                                    <div class="col col--md-5">
-                                        <div class="form-group widthfix">
-                                            <label>Relation <span class="required">*</span></label>
+                                        <div class="col col--md-5">
+                                            <div class="form-group widthfix">
+                                                <label>Relation <span class="required">*</span></label>
 
-                                            <div class="relation-container bst-select-relation">
-                                                <select id="relation_1"
-                                                        name="relation_1"
-                                                        class="dropRight"
+                                                <div class="relation-container bst-select-relation">
+                                                    <select id="relation_1" name="relation_1" class="dropRight" required>
+                                                        <option value="">Select Relation</option>
+                                                        <option value="son">Son</option>
+                                                        <option value="wife">Wife</option>
+                                                        <option value="daughter">Daughter Of</option>
+                                                        <option value="guardian">Guardian</option>
+                                                    </select>
+                                                </div>
+                                                <input type="text"
+                                                    id="relationof_1"
+                                                    name="relationof_1"
+                                                    placeholder="Name of Father/Husband/Guardian"
+                                                    required>
+                                            </div>
+                                        </div>
+                                        <!-- COMMUNICATION ADDRESS -->
+                                        <div class="col col--md-5">
+                                            <div class="form-group widthfix">
+                                                <label> Communication Address <span class="required">*</span> </label>
+                                                <div class="address-box row">
+                                                    <div class="address-row">
+                                                        <input type="text" name="comm_house_1"
+                                                            placeholder="HOUSE NO." required>
+                                                        <input type="text" name="comm_street_1"
+                                                            placeholder="STREET" required>
+                                                        <input type="text" name="comm_state_1"
+                                                            placeholder="STATE" required>
+                                                    </div>
+                                                    <div class="address-row">
+                                                        <input type="text" name="comm_locality_1"
+                                                            placeholder="LOCALITY" required>
+                                                        <input type="text" name="comm_city_1"
+                                                            placeholder="CITY" required>
+                                                        <input type="text" name="comm_pincode_1"
+                                                            placeholder="PINCODE"
+                                                            maxlength="10" required>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col col--md-5">
+                                            <div class="form-group widthfix">
+                                                <label for="tel_1">Telephone No.</label>
+                                                <input type="tel"
+                                                    id="tel_1"
+                                                    name="tel_1"
+                                                    placeholder="+91 XXXXXXXXXX">
+                                            </div>
+                                        </div>
+                                        <div class="col col--md-5">
+                                            <div class="form-group widthfix">
+                                                <label for="mobile_1">
+                                                    Mobile No. <span class="required">*</span>
+                                                </label>
+                                                <input type="tel"
+                                                    id="mobile_1"
+                                                    name="mobile_1"
+                                                    placeholder="+91 XXXXXXXXXX"
+                                                    required>
+                                            </div>
+                                        </div>
+                                        <div class="col col--md-5">
+                                            <div class="form-group widthfix">
+                                                <label for="email_1">
+                                                    E-Mail ID <span class="required">*</span>
+                                                </label>
+                                                <input type="email"
+                                                    id="email_1"
+                                                    name="email_1"
+                                                    placeholder="example@domain.com"
+                                                    required>
+                                            </div>
+                                        </div>
+
+                                        <div class="col col--md-5">
+                                            <div class="form-group widthfix">
+                                                <label for="nationality_1">
+                                                    Nationality <span class="required">*</span>
+                                                </label>
+                                                <input type="text"
+                                                    id="nationality_1"
+                                                    name="nationality_1"
+                                                    value="INDIAN"
+                                                    required>
+                                            </div>
+                                        </div>
+                                        <!-- PAN -->
+                                        <div class="col col--md-5">
+                                            <div class="form-group widthfix">
+                                                <label for="pan_1">
+                                                    PAN <span class="required">*</span>
+                                                </label>
+
+                                                <div style="display:flex;gap:10px;align-items:center;">
+                                                    <input type="text"
+                                                        id="pan_1"
+                                                        name="pan_1"
+                                                        maxlength="10"
+                                                        placeholder="PAN Number"
+                                                        style="width:220px;flex:none;"
                                                         required>
-                                                    <option value="">Select Relation</option>
-                                                    <option value="son">Son</option>
-                                                    <option value="wife">Wife</option>
-                                                    <option value="daughter">Daughter Of</option>
-                                                    <option value="guardian">Guardian</option>
-                                                </select>
-                                            </div>
 
-                                            <input type="text"
-                                                id="relationof_1"
-                                                name="relationof_1"
-                                                placeholder="Name of Father/Husband/Guardian"
-                                                required>
-                                        </div>
-                                    </div>
-
-                                    <!-- COMMUNICATION ADDRESS -->
-                                    <div class="col col--md-5">
-                                        <div class="form-group widthfix">
-                                            <label>
-                                                Communication Address <span class="required">*</span>
-                                            </label>
-
-                                            <div class="address-box row">
-                                                <div class="address-row">
-                                                    <input type="text" name="comm_house_1"
-                                                        placeholder="HOUSE NO." required>
-
-                                                    <input type="text" name="comm_street_1"
-                                                        placeholder="STREET" required>
-
-                                                    <input type="text" name="comm_state_1"
-                                                        placeholder="STATE" required>
-                                                </div>
-
-                                                <div class="address-row">
-                                                    <input type="text" name="comm_locality_1"
-                                                        placeholder="LOCALITY" required>
-
-                                                    <input type="text" name="comm_city_1"
-                                                        placeholder="CITY" required>
-
-                                                    <input type="text" name="comm_pincode_1"
-                                                        placeholder="PINCODE"
-                                                        maxlength="10" required>
+                                                    <input type="file"
+                                                        id="pan_doc_1"
+                                                        name="pan_doc_1"
+                                                        accept=".jpg,.jpeg,.png,.pdf"
+                                                        style="padding:9px;">
                                                 </div>
                                             </div>
                                         </div>
-                                    </div>
-
-                                    <div class="col col--md-5">
-                                        <div class="form-group widthfix">
-                                            <label for="tel_1">Telephone No.</label>
-                                            <input type="tel"
-                                                id="tel_1"
-                                                name="tel_1"
-                                                placeholder="+91 XXXXXXXXXX">
-                                        </div>
-                                    </div>
-
-                                    <div class="col col--md-5">
-                                        <div class="form-group widthfix">
-                                            <label for="mobile_1">
-                                                Mobile No. <span class="required">*</span>
-                                            </label>
-                                            <input type="tel"
-                                                id="mobile_1"
-                                                name="mobile_1"
-                                                placeholder="+91 XXXXXXXXXX"
-                                                required>
-                                        </div>
-                                    </div>
-
-                                    <div class="col col--md-5">
-                                        <div class="form-group widthfix">
-                                            <label for="email_1">
-                                                E-Mail ID <span class="required">*</span>
-                                            </label>
-                                            <input type="email"
-                                                id="email_1"
-                                                name="email_1"
-                                                placeholder="example@domain.com"
-                                                required>
-                                        </div>
-                                    </div>
-
-                                    <div class="col col--md-5">
-                                        <div class="form-group widthfix">
-                                            <label for="nationality_1">
-                                                Nationality <span class="required">*</span>
-                                            </label>
-                                            <input type="text"
-                                                id="nationality_1"
-                                                name="nationality_1"
-                                                value="INDIAN"
-                                                required>
-                                        </div>
-                                    </div>
-
-                                    <!-- PAN -->
-                                    <div class="col col--md-5">
-                                        <div class="form-group widthfix">
-                                            <label for="pan_1">
-                                                PAN <span class="required">*</span>
-                                            </label>
-
-                                            <div style="display:flex;gap:10px;align-items:center;">
-                                                <input type="text"
-                                                    id="pan_1"
-                                                    name="pan_1"
-                                                    maxlength="10"
-                                                    placeholder="PAN Number"
-                                                    style="width:220px;flex:none;"
-                                                    required>
-
-                                                <input type="file"
-                                                    id="pan_doc_1"
-                                                    name="pan_doc_1"
-                                                    accept=".jpg,.jpeg,.png,.pdf"
-                                                    style="padding:9px;">
-                                            </div>
-                                        </div>
-                                    </div>
-
-                                    <!-- AADHAAR -->
-                                    <div class="col col--md-5">
-                                        <div class="form-group widthfix">
-                                            <label for="aadhar_1">
-                                                Aadhar No. <span class="required">*</span>
-                                            </label>
-
-                                            <div style="display:flex;gap:10px;align-items:center;">
-                                                <input type="text"
-                                                    id="aadhar_1"
-                                                    name="aadhar_1"
-                                                    maxlength="12"
-                                                    placeholder="Aadhaar Number"
-                                                    style="width:220px;flex:none;"
-                                                    required>
-
-                                                <input type="file"
-                                                    id="aadhar_doc_1"
-                                                    name="aadhar_doc_1"
-                                                    accept=".jpg,.jpeg,.png,.pdf"
-                                                    style="padding:9px;">
-                                            </div>
-                                        </div>
-                                    </div>
-
-                                    <!-- CANCELLED CHEQUE -->
-                                    <div class="col col--md-5">
-                                        <div class="form-group widthfix">
-                                            <label for="cheque_1">
-                                                Cancelled Cheque <span class="required">*</span>
-                                            </label>
-
-                                            <input type="file"
-                                                id="cheque_1"
-                                                name="cheque_1"
-                                                accept=".jpg,.jpeg,.png,.pdf"
-                                                required>
-                                        </div>
-                                    </div>
-
-                                    <!-- RESIDENTIAL STATUS -->
-                                    <div class="col col--md-5">
-                                        <div class="form-group widthfix">
-                                            <label for="residential_status_1">
-                                                Residential Status <span class="required">*</span>
-                                            </label>
-
-                                            <select name="residential_status_1"
-                                                    id="residential_status_1"
-                                                    class="form-control"
-                                                    required>
-                                                <option value="">Select Residential Status</option>
-                                                <option value="Resident">Resident</option>
-                                                <option value="Non-Resident Indian">Non-Resident Indian</option>
-                                                <option value="Person of Indian Origin">Person of Indian Origin</option>
-                                                <option value="Non Resident">Non Resident</option>
-                                            </select>
-                                        </div>
-                                    </div>
-
-                                    <!-- PERMANENT ADDRESS -->
-                                    <div class="col col--md-5">
-                                        <div class="form-group widthfix">
-
-                                            <label>
-                                                Permanent Address <span class="required">*</span>
-                                            </label>
-
-                                            <label style="font-weight:normal;margin-bottom:5px;">
-                                                <input type="checkbox"
-                                                    id="same_address_1"
-                                                    name="same_address_1"
-                                                    value="1">
-                                                Same as Communication Address
-                                            </label>
-
-                                            <div class="address-box row">
-
-                                                <div class="address-row">
-                                                    <input type="text" name="perm_house_1"
-                                                        placeholder="HOUSE NO." required>
-
-                                                    <input type="text" name="perm_street_1"
-                                                        placeholder="STREET" required>
-
-                                                    <input type="text" name="perm_state_1"
-                                                        placeholder="STATE" required>
-                                                </div>
-
-                                                <div class="address-row">
-                                                    <input type="text" name="perm_locality_1"
-                                                        placeholder="LOCALITY" required>
-
-                                                    <input type="text" name="perm_city_1"
-                                                        placeholder="CITY" required>
-
-                                                    <input type="text" name="perm_pincode_1"
-                                                        placeholder="PINCODE" required>
-                                                </div>
-
-                                            </div>
-                                        </div>
-                                    </div>
-
-                                    <!-- ASSOCIATE DETAILS -->
-                                    <div class="col col--md-5">
-                                        <div class="form-group widthfix">
-                                            <label for="assoc_code">Associate Code</label>
-                                            <input type="text"
-                                                id="assoc_code"
-                                                name="assoc_code"
-                                                placeholder="Associate Code">
-                                        </div>
-                                    </div>
-
-                                    <div class="col col--md-5">
-                                        <div class="form-group widthfix">
-                                            <label for="cust_rep">Customer Representative Name</label>
-                                            <input type="text"
-                                                id="cust_rep"
-                                                name="cust_rep"
-                                                placeholder="Customer Representative Name">
-                                        </div>
-                                    </div>
-
-                                    <div class="col col--md-5">
-                                        <div class="form-group widthfix">
-                                            <label for="rep_mobile">Representative Mobile No.</label>
-                                            <input type="tel"
-                                                id="rep_mobile"
-                                                name="rep_mobile"
-                                                placeholder="+91 XXXXXXXXXX">
-                                        </div>
-                                    </div>
-
-                                </div>
-
-
-                                <!-- CO-APPLICANT -->
-                                <div class="column">
-
-                                    <h3 class="applicant-heading">Co-Applicant Details</h3>
-
-                                    <div class="col col--md-5">
-                                        <div class="form-group">
-                                            <label for="co_applicant">Co-Applicant</label>
-                                            <input type="text"
-                                                id="co_applicant"
-                                                name="co_applicant"
-                                                placeholder="Name of Co-Applicant">
-                                        </div>
-                                    </div>
-
-                                    <div class="col col--md-5">
-                                        <div class="form-group">
-
-                                            <label>Relation</label>
-
-                                            <div class="relation-container bst-select-relation">
-                                                <select id="relation_2"
-                                                        name="relation_2"
-                                                        class="dropRight">
-                                                    <option value="">Select Relation</option>
-                                                    <option value="son">Son</option>
-                                                    <option value="wife">Wife</option>
-                                                    <option value="daughter">Daughter Of</option>
-                                                    <option value="guardian">Guardian</option>
-                                                </select>
-                                            </div>
-
-                                            <input type="text"
-                                                id="relationof_2"
-                                                name="relationof_2"
-                                                placeholder="Name of Father/Husband/Guardian">
-                                        </div>
-                                    </div>
-
-                                    <!-- COMMUNICATION ADDRESS -->
-                                    <div class="col col--md-5">
-                                        <div class="form-group">
-
-                                            <label>Communication Address</label>
-
-                                            <div class="address-box row">
-
-                                                <div class="address-row">
-                                                    <input type="text" name="comm_house_2"
-                                                        placeholder="HOUSE NO.">
-
-                                                    <input type="text" name="comm_street_2"
-                                                        placeholder="STREET">
-
-                                                    <input type="text" name="comm_state_2"
-                                                        placeholder="STATE">
-                                                </div>
-
-                                                <div class="address-row">
-                                                    <input type="text" name="comm_locality_2"
-                                                        placeholder="LOCALITY">
-
-                                                    <input type="text" name="comm_city_2"
-                                                        placeholder="CITY">
-
-                                                    <input type="text" name="comm_pincode_2"
-                                                        placeholder="PINCODE">
-                                                </div>
-
-                                            </div>
-                                        </div>
-                                    </div>
-
-                                    <div class="col col--md-5">
-                                        <div class="form-group">
-                                            <label for="tel_2">Telephone No.</label>
-                                            <input type="tel"
-                                                id="tel_2"
-                                                name="tel_2"
-                                                placeholder="+91 XXXXXXXXXX">
-                                        </div>
-                                    </div>
-
-                                    <div class="col col--md-5">
-                                        <div class="form-group">
-                                            <label for="mobile_2">Mobile No.</label>
-                                            <input type="tel"
-                                                id="mobile_2"
-                                                name="mobile_2"
-                                                placeholder="+91 XXXXXXXXXX">
-                                        </div>
-                                    </div>
-
-                                    <div class="col col--md-5">
-                                        <div class="form-group">
-                                            <label for="email_2">E-Mail ID</label>
-                                            <input type="email"
-                                                id="email_2"
-                                                name="email_2"
-                                                placeholder="example@domain.com">
-                                        </div>
-                                    </div>
-
-                                    <div class="col col--md-5">
-                                        <div class="form-group">
-                                            <label for="nationality_2">Nationality</label>
-                                            <input type="text"
-                                                id="nationality_2"
-                                                name="nationality_2"
-                                                value="INDIAN">
-                                        </div>
-                                    </div>
-
-                                    <!-- IDENTIFICATION -->
-                                    <div class="col col--md-5">
-                                        <div class="form-group">
-
-                                            <label>Identification</label>
-
-                                            <div style="display:flex;gap:10px;align-items:center;">
-
-                                                <label for="pan_2" style="width:auto;">
-                                                    PAN
+                                        <!-- AADHAAR -->
+                                        <div class="col col--md-5">
+                                            <div class="form-group widthfix">
+                                                <label for="aadhar_1">
+                                                    Aadhar No. <span class="required">*</span>
                                                 </label>
 
-                                                <input type="text"
-                                                    id="pan_2"
-                                                    name="pan_2"
-                                                    maxlength="10"
-                                                    placeholder="PAN"
-                                                    style="width:39%;flex:none;">
+                                                <div style="display:flex;gap:10px;align-items:center;">
+                                                    <input type="text"
+                                                        id="aadhar_1"
+                                                        name="aadhar_1"
+                                                        maxlength="12"
+                                                        placeholder="Aadhaar Number"
+                                                        style="width:220px;flex:none;"
+                                                        required>
 
-                                                <label for="aadhar_2"
-                                                    style="width:auto;margin-left:9px;">
-                                                    Aadhar-No.
+                                                    <input type="file"
+                                                        id="aadhar_doc_1"
+                                                        name="aadhar_doc_1"
+                                                        accept=".jpg,.jpeg,.png,.pdf"
+                                                        style="padding:9px;">
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <!-- RESIDENTIAL STATUS -->
+                                        <div class="col col--md-5">
+                                            <div class="form-group widthfix">
+                                                <label for="residential_status_1"> Residential Status <span class="required">*</span> </label>
+                                                <select name="residential_status_1" id="residential_status_1" class="form-control" required>
+                                                    <option value="">Select Residential Status</option>
+                                                    <option value="Resident">Resident</option>
+                                                    <option value="Non-Resident Indian">Non-Resident Indian</option>
+                                                    <option value="Person of Indian Origin">Person of Indian Origin</option>
+                                                    <option value="Non Resident">Non Resident</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                        <!-- PERMANENT ADDRESS -->
+                                        <div class="col col--md-5">
+                                            <div class="form-group widthfix">
+                                                <label>Permanent Address <span class="required">*</span></label>
+                                                <div class="address-box row">
+                                                    <div class="address-row">
+                                                        <input type="text" name="perm_house_1" placeholder="HOUSE NO." required>
+                                                        <input type="text" name="perm_street_1" placeholder="STREET" required>
+                                                        <input type="text" name="perm_state_1" placeholder="STATE" required>
+                                                    </div>
+                                                    <div class="address-row">
+                                                        <input type="text" name="perm_locality_1" placeholder="LOCALITY" required>
+                                                        <input type="text" name="perm_city_1" placeholder="CITY" required>
+                                                        <input type="text" name="perm_pincode_1" placeholder="PINCODE" required>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col col--md-5">
+                                            <div class="form-group widthfix">
+                                                <label for="cust_rep">Customer Representative Name</label>
+                                                <input type="text"
+                                                    id="cust_rep"
+                                                    name="cust_rep"
+                                                    placeholder="Customer Representative Name">
+                                            </div>
+                                        </div>
+                                        <!-- ASSOCIATE DETAILS -->
+                                        <div class="col col--md-5">
+                                            <div class="form-group widthfix">
+                                                <label for="assoc_code">Associate Code</label>
+                                                <input type="text"
+                                                    id="assoc_code"
+                                                    name="assoc_code"
+                                                    placeholder="Associate Code">
+                                            </div>
+                                        </div>
+                                        <!-- Booking Amount -->
+                                        <div class="col col--md-5">
+                                            <div class="form-group widthfix">
+                                                <label for="assoc_code">Booking Amount</label>
+                                                    <input type="number"
+                                                        id="booking_amount"
+                                                        name="booking_amount"
+                                                        placeholder="Booking Amount in INR"
+                                                        min="1" step="0.01" required>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- CO-APPLICANT -->
+                                    <div class="column">
+                                        <h3 class="applicant-heading">Co-Applicant Details</h3>
+                                        <div class="col col--md-5">
+                                            <div class="form-group">
+                                                <label for="co_applicant">Co-Applicant</label>
+                                                <input type="text"
+                                                    id="co_applicant"
+                                                    name="co_applicant"
+                                                    placeholder="Name of Co-Applicant">
+                                            </div>
+                                        </div>
+                                        <div class="col col--md-5">
+                                            <div class="form-group">
+                                                <label>Relation</label>
+                                                <div class="relation-container bst-select-relation">
+                                                    <select id="relation_2" name="relation_2" class="dropRight">
+                                                        <option value="">Select Relation</option>
+                                                        <option value="son">Son</option>
+                                                        <option value="wife">Wife</option>
+                                                        <option value="daughter">Daughter Of</option>
+                                                        <option value="guardian">Guardian</option>
+                                                    </select>
+                                                </div>
+                                                <input type="text"
+                                                    id="relationof_2"
+                                                    name="relationof_2"
+                                                    placeholder="Name of Father/Husband/Guardian">
+                                            </div>
+                                        </div>
+                                        <!-- COMMUNICATION ADDRESS -->
+                                        <div class="col col--md-5">
+                                            <div class="form-group">
+                                                <label>Communication Address</label>
+                                                <div class="address-box row">
+                                                    <div class="address-row">
+                                                        <input type="text" name="comm_house_2"
+                                                            placeholder="HOUSE NO.">
+                                                        <input type="text" name="comm_street_2"
+                                                            placeholder="STREET">
+                                                        <input type="text" name="comm_state_2"
+                                                            placeholder="STATE">
+                                                    </div>
+                                                    <div class="address-row">
+                                                        <input type="text" name="comm_locality_2" placeholder="LOCALITY">
+                                                        <input type="text" name="comm_city_2" placeholder="CITY">
+                                                        <input type="text" name="comm_pincode_2" placeholder="PINCODE">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="col col--md-5">
+                                            <div class="form-group">
+                                                <label for="tel_2">Telephone No.</label>
+                                                <input type="tel"
+                                                    id="tel_2"
+                                                    name="tel_2"
+                                                    placeholder="+91 XXXXXXXXXX">
+                                            </div>
+                                        </div>
+
+                                        <div class="col col--md-5">
+                                            <div class="form-group">
+                                                <label for="mobile_2">Mobile No.</label>
+                                                <input type="tel"
+                                                    id="mobile_2"
+                                                    name="mobile_2"
+                                                    placeholder="+91 XXXXXXXXXX">
+                                            </div>
+                                        </div>
+                                        <div class="col col--md-5">
+                                            <div class="form-group">
+                                                <label for="email_2">E-Mail ID</label>
+                                                <input type="email"
+                                                    id="email_2"
+                                                    name="email_2"
+                                                    placeholder="example@domain.com">
+                                            </div>
+                                        </div>
+                                        <div class="col col--md-5">
+                                            <div class="form-group">
+                                                <label for="nationality_2">Nationality</label>
+                                                <input type="text"
+                                                    id="nationality_2"
+                                                    name="nationality_2"
+                                                    value="INDIAN">
+                                            </div>
+                                        </div>
+                                        <!-- PAN -->
+                                        <div class="col col--md-5">
+                                            <div class="form-group widthfix">
+                                                <label for="pan_2">
+                                                    PAN <span class="required">*</span>
                                                 </label>
+                                                <div style="display:flex;gap:10px;align-items:center;">
+                                                    <input type="text"
+                                                        id="pan_2"
+                                                        name="pan_2"
+                                                        maxlength="10"
+                                                        placeholder="PAN Number"
+                                                        style="width:220px;flex:none;"
+                                                        required>
+                                                    <input type="file"
+                                                        id="pan_doc_2"
+                                                        name="pan_doc_2"
+                                                        accept=".jpg,.jpeg,.png,.pdf"
+                                                        style="padding:9px;">
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <!-- AADHAAR -->
+                                        <div class="col col--md-5">
+                                            <div class="form-group widthfix">
+                                                <label for="aadhar_2">
+                                                    Aadhar No. <span class="required">*</span>
+                                                </label>
+                                                <div style="display:flex;gap:10px;align-items:center;">
+                                                    <input type="text"
+                                                        id="aadhar_2"
+                                                        name="aadhar_2"
+                                                        maxlength="12"
+                                                        placeholder="Aadhaar Number"
+                                                        style="width:220px;flex:none;"
+                                                        required>
+                                                    <input type="file"
+                                                        id="aadhar_doc_2"
+                                                        name="aadhar_doc_2"
+                                                        accept=".jpg,.jpeg,.png,.pdf"
+                                                        style="padding:9px;">
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <!-- IDENTIFICATION -->
+                                        <!-- <div class="col col--md-5">
+                                            <div class="form-group">
 
-                                                <input type="text"
-                                                    id="aadhar_2"
-                                                    name="aadhar_2"
-                                                    maxlength="12"
-                                                    placeholder="Aadhaar"
-                                                    style="width:39%;flex:none;">
+                                                <label>Identification</label>
 
+                                                <div style="display:flex;gap:10px;align-items:center;">
+
+                                                    <label for="pan_2" style="width:auto;">
+                                                        PAN
+                                                    </label>
+
+                                                    <input type="text"
+                                                        id="pan_2"
+                                                        name="pan_2"
+                                                        maxlength="10"
+                                                        placeholder="PAN"
+                                                        style="width:39%;flex:none;">
+
+                                                    <label for="aadhar_2"
+                                                        style="width:auto;margin-left:9px;">
+                                                        Aadhar-No.
+                                                    </label>
+
+                                                    <input type="text"
+                                                        id="aadhar_2"
+                                                        name="aadhar_2"
+                                                        maxlength="12"
+                                                        placeholder="Aadhaar"
+                                                        style="width:39%;flex:none;">
+
+                                                </div>
+                                            </div>
+                                        </div> -->
+                                        <!-- RESIDENTIAL STATUS -->
+                                        <div class="col col--md-5">
+                                            <div class="form-group">
+                                                <label for="residential_status_2"> Residential Status </label>
+                                                <select name="residential_status_2" id="residential_status_2" class="form-control">
+                                                    <option value="">Select Residential Status</option>
+                                                    <option value="Resident">Resident</option>
+                                                    <option value="Non-Resident Indian">Non-Resident Indian</option>
+                                                    <option value="Person of Indian Origin">Person of Indian Origin</option>
+                                                    <option value="Non Resident">Non Resident</option>
+
+                                                </select>
+                                            </div>
+                                        </div>
+                                        <!-- PERMANENT ADDRESS -->
+                                        <div class="col col--md-5">
+                                            <div class="form-group">
+                                                <label>Permanent Address</label>
+                                                <div class="address-box row">
+
+                                                    <div class="address-row">
+                                                        <input type="text" name="perm_house_2"
+                                                            placeholder="HOUSE NO.">
+
+                                                        <input type="text" name="perm_street_2"
+                                                            placeholder="STREET">
+
+                                                        <input type="text" name="perm_state_2"
+                                                            placeholder="STATE">
+                                                    </div>
+
+                                                    <div class="address-row">
+                                                        <input type="text" name="perm_locality_2"
+                                                            placeholder="LOCALITY">
+
+                                                        <input type="text" name="perm_city_2"
+                                                            placeholder="CITY">
+
+                                                        <input type="text" name="perm_pincode_2"
+                                                            placeholder="PINCODE">
+                                                    </div>
+
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col col--md-5">
+                                            <div class="form-group widthfix">
+                                                <label for="rep_mobile">Representative Mobile No.</label>
+                                                <input type="tel"
+                                                    id="rep_mobile"
+                                                    name="rep_mobile"
+                                                    placeholder="+91 XXXXXXXXXX">
+                                            </div>
+                                        </div>
+                                        <!-- CANCELLED CHEQUE -->
+                                        <div class="col col--md-5">
+                                            <div class="form-group widthfix">
+                                                <label for="cheque_1">
+                                                    Cancelled Cheque <span class="required">*</span>
+                                                </label>
+                                                <input type="file"
+                                                    id="cheque_1"
+                                                    name="cheque_1"
+                                                    accept=".jpg,.jpeg,.png,.pdf"
+                                                    required>
                                             </div>
                                         </div>
                                     </div>
-
-                                    <!-- RESIDENTIAL STATUS -->
-                                    <div class="col col--md-5">
-                                        <div class="form-group">
-
-                                            <label for="residential_status_2">
-                                                Residential Status
-                                            </label>
-
-                                            <select name="residential_status_2"
-                                                    id="residential_status_2"
-                                                    class="form-control">
-
-                                                <option value="">Select Residential Status</option>
-                                                <option value="Resident">Resident</option>
-                                                <option value="Non-Resident Indian">Non-Resident Indian</option>
-                                                <option value="Person of Indian Origin">Person of Indian Origin</option>
-                                                <option value="Non Resident">Non Resident</option>
-
-                                            </select>
-                                        </div>
-                                    </div>
-
-                                    <!-- PERMANENT ADDRESS -->
-                                    <div class="col col--md-5">
-                                        <div class="form-group">
-
-                                            <label>Permanent Address</label>
-
-                                            <label style="font-weight:normal;margin-bottom:5px;">
-                                                <input type="checkbox"
-                                                    id="same_address_2"
-                                                    name="same_address_2"
-                                                    value="1">
-                                                Same as Communication Address
-                                            </label>
-
-                                            <div class="address-box row">
-
-                                                <div class="address-row">
-                                                    <input type="text" name="perm_house_2"
-                                                        placeholder="HOUSE NO.">
-
-                                                    <input type="text" name="perm_street_2"
-                                                        placeholder="STREET">
-
-                                                    <input type="text" name="perm_state_2"
-                                                        placeholder="STATE">
-                                                </div>
-
-                                                <div class="address-row">
-                                                    <input type="text" name="perm_locality_2"
-                                                        placeholder="LOCALITY">
-
-                                                    <input type="text" name="perm_city_2"
-                                                        placeholder="CITY">
-
-                                                    <input type="text" name="perm_pincode_2"
-                                                        placeholder="PINCODE">
-                                                </div>
-
-                                            </div>
-                                        </div>
-                                    </div>
-
                                 </div>
-
-                            </div>
-
-
-                            <!-- BOOKING AMOUNT -->
-                            <div class="note">
-                                Note: *GST is applicable
-                            </div>
-
-                            <div class="col col--md-5"
-                                style="margin:20px auto;width:fit-content;">
-
-                                <div class="form-group widthfix">
-
-                                    <label for="booking_amount">
-                                        BOOKING AMOUNT <span class="required">*</span>
-                                    </label>
-
-                                    <input type="number"
-                                        id="booking_amount"
-                                        name="booking_amount"
-                                        placeholder="Booking Amount in INR"
-                                        min="1"
-                                        step="0.01"
-                                        required>
-
+                                <!-- SUBMIT BUTTON -->
+                                <div class="submit-container" style="text-align: center;">
+                                    <button type="submit"
+                                            class="btn btn--secondary golden mobbtngolden is-hidden--sm-down"
+                                            style="border:none!important;display:inline-flex;align-items:center;justify-content:center;color:#2a2f31!important;">
+                                        Submit a request
+                                        <span class="blogs-view-arrow">&#8594;</span>
+                                    </button>
+                                    <button type="submit"
+                                            class="btn btn--secondary golden mobbtngolden is-hidden--md-up"
+                                            style="border:none!important;display:inline-flex;align-items:center;justify-content:center;color:#2a2f31!important;">
+                                        Submit a request
+                                        <span class="blogs-view-arrow">&#8594;</span>
+                                    </button>
                                 </div>
+                            </form>
+                            <div class="footer-note">
+                                <div class="mandatory-note">(* Mandatory Fields)</div>
+                                For any queries you may get in touch with us at the following co-ordinates
                             </div>
-
-
-                            <!-- SUBMIT BUTTON -->
-                            <div class="submit-container">
-
-                                <button type="submit"
-                                        class="btn btn--secondary golden mobbtngolden is-hidden--sm-down"
-                                        style="border:none!important;display:inline-flex;align-items:center;justify-content:center;color:#2a2f31!important;">
-
-                                    Submit a request
-                                    <span class="blogs-view-arrow">&#8594;</span>
-
-                                </button>
-
-                                <button type="submit"
-                                        class="btn btn--secondary golden mobbtngolden is-hidden--md-up"
-                                        style="border:none!important;display:inline-flex;align-items:center;justify-content:center;color:#2a2f31!important;">
-
-                                    Submit a request
-                                    <span class="blogs-view-arrow">&#8594;</span>
-
-                                </button>
-
-                            </div>
-
-                        </form>
                         </div>
                     </div> 
-              
             </div>
         </div>
     </div>

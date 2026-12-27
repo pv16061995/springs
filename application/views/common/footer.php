@@ -101,25 +101,57 @@
         <?php endif; ?>
     </ul>
     <?php if ($section === 'Quick Links'): ?>
+         <?php 
+            $CI = get_instance(); 
+            $fb = $CI->common_model->get_setting('facebook');
+            $instagram = $CI->common_model->get_setting('instagram');
+            $youtube =  $CI->common_model->get_setting('youtube');
+            $linkedin =  $CI->common_model->get_setting('linkedin');
+            $brochures =  $CI->common_model->get_setting('brochures');
+         ?>
         <h3>Follow Us</h3>
+       
         <div style="display:flex">
-            <a style="gap:0px !important;" class="social-links text-c2-small leading-trim row row--middle-xs text-color-small text-right" target="_blank" href="https://www.facebook.com/bstdevelopers/?locale=hi_IN">
-               <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073c0 6.019 4.388 11.003 10.125 11.854v-8.385H7.078v-3.469h3.047V9.429c0-3.024 1.792-4.697 4.533-4.697 1.312 0 2.686.236 2.686.236v2.973h-1.513c-1.491 0-1.956.931-1.956 1.887v2.265h3.328l-.532 3.469h-2.796v8.385C19.612 23.076 24 18.092 24 12.073Z"/>
-               </svg>
-            </a>
-            <a class="social-links text-c2-small leading-trim row row--middle-xs text-color-small text-right" target="_blank" href="https://www.instagram.com/bstdevelopers/">
+            <?php if (!empty($fb)){ ?>
+               <a
+                  style="margin-right:15px;"
+                  class="social-links text-c2-small leading-trim row row--middle-xs text-color-small text-right"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  href="<?php echo $fb; ?>"
+               >
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                        viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073c0 6.019 4.388 11.003 10.125 11.854v-8.385H7.078v-3.469h3.047V9.429c0-3.024 1.792-4.697 4.533-4.697 1.312 0 2.686.236 2.686.236v2.973h-1.513c-1.491 0-1.956.931-1.956 1.887v2.265h3.328l-.532 3.469h-2.796v8.385C19.612 23.076 24 18.092 24 12.073Z"/>
+                  </svg>
+               </a>
+            <?php } if (!empty($instagram)){?>
+            <a style="margin-right:15px;" class="social-links text-c2-small leading-trim row row--middle-xs text-color-small text-right" target="_blank" href="<?php echo $instagram; ?>">
                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                   <rect x="3" y="3" width="18" height="18" rx="5"/>
                   <circle cx="12" cy="12" r="4"/>
                   <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none"/>
                </svg>
             </a>
-            <a style="gap:0px !important;" class="social-links text-c2-small leading-trim row row--middle-xs text-color-small text-right" target="_blank" href="https://www.linkedin.com/company/bst-developers-india-pvt-ltd/home/">
+            <?php } if (!empty($linkedin)){?>
+            <a style="margin-right:15px;" class="social-links text-c2-small leading-trim row row--middle-xs text-color-small text-right" target="_blank" href="<?php echo $linkedin; ?>">
                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
                   <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.35V9h3.414v1.561h.049c.476-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286ZM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124ZM3.56 9h3.558v11.452H3.56V9ZM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003Z"/>
                </svg>
             </a>
+            <?php } if (!empty($youtube)){?>
+            <a class="social-links text-c2-small leading-trim row row--middle-xs text-color-small text-right" target="_blank"
+               rel="noopener noreferrer" href="https://www.youtube.com/@bstdevelopers">
+               <svg xmlns="http://www.w3.org/2000/svg"
+                     width="20"
+                     height="20"
+                     viewBox="0 0 24 24"
+                     fill="currentColor">
+
+                  <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.5 12 3.5 12 3.5s-7.505 0-9.376.55A3.016 3.016 0 0 0 .502 6.186C0 8.062 0 12 0 12s0 3.938.502 5.814a3.016 3.016 0 0 0 2.122 2.136C4.495 20.5 12 20.5 12 20.5s7.505 0 9.376-.55a3.016 3.016 0 0 0 2.122-2.136C24 15.938 24 12 24 12s0-3.938-.502-5.814ZM9.545 15.568V8.432L15.818 12l-6.273 3.568Z"/>
+               </svg>
+            </a>
+            <?php }?>
          </div>
     <?php endif; ?>
 
@@ -364,125 +396,124 @@ if(w.chaport)return;v3=w.chaport={};v3._q=[];v3._l={};v3.q=function(){v3._q.push
 <!--End of Tawk.to Script-->
 <style>
    .footer {
-  padding: 90px 40px 40px 40px;
-}
+   padding: 90px 40px 40px 40px;
+   }
 
-.footer-container {
-  max-width: 95%;
-  margin: 0 auto;
-  display: flex;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 30px;
-}
+   .footer-container {
+   max-width: 95%;
+   margin: 0 auto;
+   display: flex;
+   justify-content: space-between;
+   flex-wrap: wrap;
+   gap: 30px;
+   }
 
-/* Left Brand Column */
-.footer-brand {
-  flex: 1;
-  min-width: 280px;
-  max-width: 350px;
-  margin-right: 50px;
-}
+   /* Left Brand Column */
+   .footer-brand {
+   flex: 1;
+   min-width: 280px;
+   max-width: 350px;
+   margin-right: 50px;
+   }
 
-.logo {
-  display: flex;
-  flex-direction: column;
-  margin-bottom: 20px;
-}
+   .logo {
+   display: flex;
+   flex-direction: column;
+   margin-bottom: 20px;
+   }
 
-.logo-text {
-  font-size: 24px;
-  font-weight: bold;
-  letter-spacing: 2px;
-}
+   .logo-text {
+   font-size: 24px;
+   font-weight: bold;
+   letter-spacing: 2px;
+   }
 
-.logo-sub {
-  font-size: 9px;
-  letter-spacing: 1.5px;
-  color: #f5e8d180;
-  margin-top: 4px;
-}
+   .logo-sub {
+   font-size: 9px;
+   letter-spacing: 1.5px;
+   color: #f5e8d180;
+   margin-top: 4px;
+   }
 
-.brand-description {
-  font-size: 17px;
-  line-height: 1.6;
-  color: #f5e8d180;
-  text-align: justify;
-}
+   .brand-description {
+   font-size: 17px;
+   line-height: 1.6;
+   color: #f5e8d180;
+   text-align: justify;
+   }
 
-/* Social Icons */
-.social-icons {
-  display: flex;
-  gap: 20px;
-}
+   /* Social Icons */
+   .social-icons {
+   display: flex;
+   gap: 20px;
+   }
 
-.social-icons a {
-  color: #f5e8d180;
-  font-size: 16px;
-  text-decoration: none;
-}
+   .social-icons a {
+   color: #f5e8d180;
+   font-size: 16px;
+   text-decoration: none;
+   }
 
-.social-icons a:hover {
-  color: #cfcc0b;
-}
+   .social-icons a:hover {
+   color: #cfcc0b;
+   }
 
-.footer-col {
-  flex: 1;
-  min-width: 130px;
-}
+   .footer-col {
+   flex: 1;
+   min-width: 130px;
+   }
 
-.footer-col h3 {
-  font-weight: bold;
-  margin-bottom: 20px;
-  position: relative;
-      color: #d7ab3e !important;
-}
-.footer-col ul {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-}
+   .footer-col h3 {
+   font-weight: bold;
+   margin-bottom: 20px;
+   position: relative;
+         color: #d7ab3e !important;
+   }
+   .footer-col ul {
+   list-style: none;
+   padding: 0;
+   margin: 0;
+   }
 
-.footer-col ul li {
-  margin-bottom: 12px;
-}
+   .footer-col ul li {
+   margin-bottom: 12px;
+   }
 
-.footer-col ul li a {
-  color: #f5e8d180;
-  text-decoration: none;
-  font-size: 16px;
-  text-decoration: none;
-  transition: color 0.2s ease;
-}
+   .footer-col ul li a {
+   color: #f5e8d180;
+   text-decoration: none;
+   font-size: 16px;
+   text-decoration: none;
+   transition: color 0.2s ease;
+   }
 
-.footer-col ul li a:hover {
-  color: #ffffff;
-}
+   .footer-col ul li a:hover {
+   color: #ffffff;
+   }
 
-.footer-col ul li a.view-all {
-  text-decoration: underline;
-}
+   .footer-col ul li a.view-all {
+   text-decoration: underline;
+   }
 
-@media screen and (max-width: 1376px) {
-  
-    .footer-container {
-  max-width: 100%;
-
-}
-.footer-container {
-    max-width: 100%;
-    gap: 1px;
-}
-.footer-container {
-  max-width: 100%;
-  margin: 0 auto;
-  display: flex;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 10px;
-}
-.footer {
-    padding: 60px 10px 10px 10px !important;
-}
-}
+   @media screen and (max-width: 1376px) {
+   
+      .footer-container {
+         max-width: 100%;
+      }
+   .footer-container {
+      max-width: 100%;
+      gap: 1px;
+   }
+   .footer-container {
+      max-width: 100%;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      }
+      .footer {
+         padding: 60px 10px 10px 10px !important;
+      }
+   }
 </style>

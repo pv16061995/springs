@@ -10,7 +10,6 @@
 
 <header class="header is-hidden--print js-header  header--sticky ui-dark <?php echo $class; ?> " isFlatPage="false"
    isFlatsPage="false" isVisualSearchPage="false" data-plugin="themed  stickyHeader " <?php echo $tag; ?>>
-
    <div class="header__background"></div>
    <div class="header__content px-layout">
       <div class="header__left header-animation-logo is-hidden--md-up" data-custom-scroll-theme-target="left">
@@ -152,21 +151,26 @@
     <!-- Call -->
     <!-- <a href="#callback-modal" data-plugin=" button" data-button-clone-content="true" class="sticky-btn call"> -->
       <a href="#callback-modal" data-plugin="button" data-button-clone-content="true" data-callback-tab="call" class="sticky-btn call js-open-call-tab">
-        <span class="sticky-icon">
-         <svg xmlns="http://www.w3.org/2000/svg" width="25" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <rect x="3" y="4" width="18" height="17" rx="2"/>
-            <line x1="16" y1="2" x2="16" y2="6"/>
-            <line x1="8" y1="2" x2="8" y2="6"/>
-            <line x1="3" y1="10" x2="21" y2="10"/>
-            <path d="M12 13a3 3 0 0 1 3 3c0 2-3 5-3 5s-3-3-3-5a3 3 0 0 1 3-3z"/>
-            <circle cx="12" cy="16" r="1"/>
-         </svg>
-        </span>
-        <span class="sticky-text">Book a site Visit</span>
-    </a>
-
+         <span class="sticky-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+               <rect x="3" y="4" width="18" height="17" rx="2"/>
+               <line x1="16" y1="2" x2="16" y2="6"/>
+               <line x1="8" y1="2" x2="8" y2="6"/>
+               <line x1="3" y1="10" x2="21" y2="10"/>
+               <path d="M12 13a3 3 0 0 1 3 3c0 2-3 5-3 5s-3-3-3-5a3 3 0 0 1 3-3z"/>
+               <circle cx="12" cy="16" r="1"/>
+            </svg>
+         </span>
+         <span class="sticky-text">Book a site Visit</span>
+      </a>
+   <?php 
+      $CI = get_instance(); 
+      $whatsapp = $CI->common_model->get_setting('whatsapp');
+      $brochures =  $CI->common_model->get_setting('brochures');
+   ?>
+   <?php if (!empty($whatsapp)){ ?>
     <!-- WhatsApp -->
-    <a href="https://wa.me/1234567890" target="_blank" class="sticky-btn whatsapp">
+    <a href="https://wa.me/<?= $whatsapp; ?>" target="_blank" class="sticky-btn whatsapp">
         <span class="sticky-icon">
             <svg xmlns="http://www.w3.org/2000/svg"
                width="25" height="23"
@@ -178,7 +182,7 @@
         </span>
         <span class="sticky-text">Chat on WhatsApp</span>
     </a>
-
+   <?php }?>
     <!-- Contact Form -->
     <a class="sticky-btn contact" href="#callback-modal" data-plugin=" button" data-button-clone-content="true">
          <span class="sticky-icon">
@@ -193,14 +197,13 @@
         </span>
         <span class="sticky-text">Request A Callback</span>
     </a>
-
+   <?php if (!empty($brochures)){ ?>
     <!-- Download brocher Form -->
     <a class="sticky-btn contact"
-         href="<?= base_url('assets/uploads/brochure.pdf'); ?>"
+         href="<?= base_url($brochures); ?>"
          download="Project-Brochure.pdf"
          data-plugin="button"
          data-button-clone-content="true">
-
          <span class="sticky-icon">
             <svg xmlns="http://www.w3.org/2000/svg"
                   width="25" height="23"
@@ -216,9 +219,9 @@
                   <line x1="12" y1="15" x2="12" y2="3"/>
             </svg>
          </span>
-
          <span class="sticky-text">Download Brochure</span>
       </a>
+      <?php }?>
 </div>
 
 <script>

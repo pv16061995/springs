@@ -1,18 +1,26 @@
+<?php if(!empty($hero_caption)) :?>
 <div class="l-gallery" data-plugin="gallery"
     data-scroll-snap-point='[   { "viewport": 0, "element": 0 }]'>
    <div class="video-background">
-    <iframe
+    <!-- <iframe
         src="https://player.vimeo.com/video/1242808745?loop=1&muted=1&autoplay=1&autopause=0&background=1"
+        allow="autoplay; fullscreen; picture-in-picture"
+        allowfullscreen>
+    </iframe> -->
+    <iframe
+        src="<?= $hero_caption['video_link'];?>"
         allow="autoplay; fullscreen; picture-in-picture"
         allowfullscreen>
     </iframe>
 </div>
+ <?php endif; ?>
     <?php if(!empty($hero_caption)) :?>
     <div class="l-gallery__caption">
         <div class="col col--xs-12 col--md-8 col--xxxl-8 offset--md-2 pt-3:md hidden-div" id="myDiv">
             <h1 class="text-center h0 leading-trim" data-reveal-delay="1000">
-            <span>Building Tomorrow's Communities with</span>
-            <br /> Trust, Innovation <span>&amp;</span> Sustainable Growth
+            <!-- <span>Building Tomorrow's Communities with</span>
+            <br /> Trust, Innovation <span>&amp;</span> Sustainable Growth -->
+            <?= $hero_caption['main_heading'];?>
             </h1>
             <p role="heading" aria-level="1" class="overlayshadow text-center mt-1 text-t1 leading-trim"
             data-reveal-delay="1000">
@@ -21,7 +29,7 @@
             <p class="text-center pt-1">
             <?php if($hero_caption['primary_button_text']!=''): ?>
             <!-- <a href="<?php // echo base_url($hero_caption['primary_button_link']); ?>" class="btn btn--primary mr-1"> -->
-            <a href="<?php echo base_url('detail'); ?>" target="_blank" class="btn btn--primary golden mobbtngolden">
+            <a href="<?php echo base_url($hero_caption['primary_button_link']); ?>" target="_blank" class="btn btn--primary golden mobbtngolden">
                 <?= htmlspecialchars($hero_caption['primary_button_text']); ?>
                 <svg class="icon icon-arrow-right" width="14" height="16" aria-hidden="true"
                     viewBox="0 0 14 16" style="--icon-width: 14; --icon-height: 16;">
@@ -31,7 +39,7 @@
             </a>
             <?php endif; ?>
             <?php if($hero_caption['secondary_button_text']!=''): ?>
-            <a href="<?= base_url($hero_caption['secondary_button_link']); ?>" class="btn btn--secondary">
+            <a href="<?= $hero_caption['secondary_button_link']; ?>" class="btn btn--secondary">
                 <?= htmlspecialchars($hero_caption['secondary_button_text']); ?>
                 <svg class="icon icon-arrow-right" width="14" height="16" aria-hidden="true"
                     viewBox="0 0 14 16" style="--icon-width: 14; --icon-height: 16;">

@@ -16,6 +16,439 @@ class Applicationform extends CI_Controller {
 
     public function submit()
     {
+        // ----------------------------------
+        // 1. REQUEST METHOD VALIDATION
+        // ----------------------------------
+
+        if ($this->input->method() !== 'post') {
+            show_404();
+            return;
+        }
+
+        // ----------------------------------
+        // 2. GET POST DATA
+        // ----------------------------------
+
+        $post = $this->input->post(NULL, TRUE);
+
+        // ----------------------------------
+        // 3. FORM VALIDATION
+        // ----------------------------------
+
+        $required_fields = [
+            'first_applicant'       => 'First Applicant',
+            'relation_1'            => 'First Applicant Relation',
+            'relationof_1'          => 'Relation Name',
+            'comm_house_1'          => 'Communication House Number',
+            'comm_street_1'         => 'Communication Street',
+            'comm_state_1'          => 'Communication State',
+            'comm_locality_1'       => 'Communication Locality',
+            'comm_city_1'           => 'Communication City',
+            'comm_pincode_1'        => 'Communication Pincode',
+            'mobile_1'              => 'Mobile Number',
+            'email_1'               => 'Email ID',
+            'nationality_1'         => 'Nationality',
+            'pan_1'                 => 'PAN Number',
+            'aadhar_1'              => 'Aadhaar Number',
+            'residential_status_1'  => 'Residential Status',
+            'perm_house_1'          => 'Permanent House Number',
+            'perm_street_1'         => 'Permanent Street',
+            'perm_state_1'          => 'Permanent State',
+            'perm_locality_1'       => 'Permanent Locality',
+            'perm_city_1'           => 'Permanent City',
+            'perm_pincode_1'        => 'Permanent Pincode',
+            'booking_amount'        => 'Booking Amount'
+        ];
+
+        foreach ($required_fields as $field => $label) {
+            $this->form_validation->set_rules(
+                $field,
+                $label,
+                'required|trim'
+            );
+        }
+
+        // Email validation
+        $this->form_validation->set_rules(
+            'email_1',
+            'Email ID',
+            'required|trim|valid_email'
+        );
+
+        // // PAN validation
+        // $this->form_validation->set_rules(
+        //     'pan_1',
+        //     'PAN Number',
+        //     'required|trim|regex_match[/^[A-Z]{5}[0-9]{4}[A-Z]$/]'
+        // );
+
+        // // Aadhaar validation
+        // $this->form_validation->set_rules(
+        //     'aadhar_1',
+        //     'Aadhaar Number',
+        //     'required|trim|regex_match[/^[0-9]{12}$/]'
+        // );
+
+        // Booking amount
+        $this->form_validation->set_rules(
+            'booking_amount',
+            'Booking Amount',
+            'required|numeric|greater_than[0]'
+        );
+
+        // Co-applicant validation only when co-applicant is provided
+        if (!empty(trim($post['co_applicant'] ?? ''))) {
+
+            $co_required_fields = [
+                'pan_2'    => 'Co-Applicant PAN Number',
+                'aadhar_2' => 'Co-Applicant Aadhaar Number'
+            ];
+
+            foreach ($co_required_fields as $field => $label) {
+                $this->form_validation->set_rules(
+                    $field,
+                    $label,
+                    'required|trim'
+                );
+            }
+
+            // $this->form_validation->set_rules(
+            //     'pan_2',
+            //     'Co-Applicant PAN Number',
+            //     'regex_match[/^[A-Z]{5}[0-9]{4}[A-Z]$/]'
+            // );
+
+            // $this->form_validation->set_rules(
+            //     'aadhar_2',
+            //     'Co-Applicant Aadhaar Number',
+            //     'regex_match[/^[0-9]{12}$/]'
+            // );
+        }
+        if ($this->form_validation->run() == FALSE) {
+
+            $this->session->set_flashdata(
+                'error',
+                validation_errors()
+            );
+
+            redirect('applicationform');
+            return;
+        }
+
+        // ----------------------------------
+        // 4. SAME ADDRESS HANDLING
+        // ----------------------------------
+
+        // First Applicant
+        if (isset($post['same_address_1'])) {
+
+            $post['perm_house_1']    = $post['comm_house_1'] ?? '';
+            $post['perm_street_1']   = $post['comm_street_1'] ?? '';
+            $post['perm_state_1']    = $post['comm_state_1'] ?? '';
+            $post['perm_locality_1'] = $post['comm_locality_1'] ?? '';
+            $post['perm_city_1']     = $post['comm_city_1'] ?? '';
+            $post['perm_pincode_1']  = $post['comm_pincode_1'] ?? '';
+        }
+
+        // Co-Applicant
+        if (isset($post['same_address_2'])) {
+
+            $post['perm_house_2']    = $post['comm_house_2'] ?? '';
+            $post['perm_street_2']   = $post['comm_street_2'] ?? '';
+            $post['perm_state_2']    = $post['comm_state_2'] ?? '';
+            $post['perm_locality_2'] = $post['comm_locality_2'] ?? '';
+            $post['perm_city_2']     = $post['comm_city_2'] ?? '';
+            $post['perm_pincode_2']  = $post['comm_pincode_2'] ?? '';
+        }
+
+        // ----------------------------------
+        // 5. UPLOAD DIRECTORY
+        // ----------------------------------
+
+        $upload_path = FCPATH . 'uploads/booking/';
+
+        if (!is_dir($upload_path)) {
+
+            if (!mkdir($upload_path, 0755, TRUE)) {
+
+                $this->session->set_flashdata(
+                    'error',
+                    'Unable to create upload directory.'
+                );
+
+                redirect('applicationform');
+                return;
+            }
+        }
+
+        if (!is_writable($upload_path)) {
+
+            $this->session->set_flashdata(
+                'error',
+                'Upload directory is not writable.'
+            );
+
+            redirect('applicationform');
+            return;
+        }
+
+        // ----------------------------------
+        // 6. DOCUMENT UPLOAD
+        // ----------------------------------
+
+        $file_fields = [
+            'pan_doc_1',
+            'aadhar_doc_1',
+            'pan_doc_2',
+            'aadhar_doc_2',
+            'cheque_1'
+        ];
+
+        $required_files = [
+            'cheque_1'
+        ];
+
+        $uploaded_files = [];
+       
+
+        foreach ($file_fields as $field) {
+
+            $uploaded_files[$field] = NULL;
+
+            // Check required files
+            if (
+                in_array($field, $required_files) &&
+                (
+                    !isset($_FILES[$field]) ||
+                    empty($_FILES[$field]['name'])
+                )
+            ) {
+
+                $this->session->set_flashdata(
+                    'error',
+                    'Please upload the Cancelled Cheque.'
+                );
+
+                redirect('applicationform');
+                return;
+            }
+
+            // Skip optional files
+            if (
+                !isset($_FILES[$field]) ||
+                empty($_FILES[$field]['name'])
+            ) {
+                continue;
+            }
+
+            $config = [
+                'upload_path'      => $upload_path,
+                'allowed_types'    => 'jpg|jpeg|png|pdf',
+                'max_size'         => 5120,
+                'encrypt_name'     => TRUE,
+                'remove_spaces'    => TRUE,
+                'detect_mime'      => TRUE,
+                'mod_mime_fix'     => TRUE
+            ];
+
+            $this->load->library('upload');
+            $this->upload->initialize($config);
+            if (!$this->upload->do_upload($field)) {
+                $error = $this->upload->display_errors('', '');
+                // Remove previously uploaded files
+                foreach ($uploaded_files as $file) {
+                    if ($file && file_exists(FCPATH . $file)) {
+                        unlink(FCPATH . $file);
+                    }
+                }
+                $this->session->set_flashdata(
+                    'error',
+                    $error
+                );
+                redirect('applicationform');
+                return;
+            }
+            $file_data = $this->upload->data();
+            $uploaded_files[$field] =
+                'uploads/booking/' . $file_data['file_name'];
+        }
+ 
+        // ----------------------------------
+        // 7. PREPARE DATABASE FIELDS
+        // ----------------------------------
+
+        $fields = [
+
+            // First Applicant
+            'first_applicant',
+            'relation_1',
+            'relationof_1',
+
+            // Communication Address 1
+            'comm_house_1',
+            'comm_street_1',
+            'comm_state_1',
+            'comm_locality_1',
+            'comm_city_1',
+            'comm_pincode_1',
+
+            // Contact Details 1
+            'tel_1',
+            'mobile_1',
+            'email_1',
+            'nationality_1',
+
+            // Identification 1
+            'pan_1',
+            'aadhar_1',
+            'residential_status_1',
+
+            // Permanent Address 1
+            'same_address_1',
+            'perm_house_1',
+            'perm_street_1',
+            'perm_state_1',
+            'perm_locality_1',
+            'perm_city_1',
+            'perm_pincode_1',
+
+            // Customer Representative
+            'cust_rep',
+            'assoc_code',
+
+            // Co-Applicant
+            'co_applicant',
+            'relation_2',
+            'relationof_2',
+
+            // Communication Address 2
+            'comm_house_2',
+            'comm_street_2',
+            'comm_state_2',
+            'comm_locality_2',
+            'comm_city_2',
+            'comm_pincode_2',
+
+            // Contact Details 2
+            'tel_2',
+            'mobile_2',
+            'email_2',
+            'nationality_2',
+
+            // Identification 2
+            'pan_2',
+            'aadhar_2',
+            'residential_status_2',
+
+            // Permanent Address 2
+            'same_address_2',
+            'perm_house_2',
+            'perm_street_2',
+            'perm_state_2',
+            'perm_locality_2',
+            'perm_city_2',
+            'perm_pincode_2',
+
+            // Representative Mobile
+            'rep_mobile',
+
+            // Booking Amount
+            'booking_amount'
+        ];
+
+        $data = [];
+
+        foreach ($fields as $field) {
+
+            if (
+                in_array(
+                    $field,
+                    ['same_address_1', 'same_address_2']
+                )
+            ) {
+
+                $data[$field] = isset($post[$field]) ? 1 : 0;
+
+            } else {
+
+                $value = $post[$field] ?? NULL;
+
+                $data[$field] = (
+                    $value === '' || $value === NULL
+                ) ? NULL : trim($value);
+            }
+        }
+
+        // ----------------------------------
+        // 8. ADD DOCUMENT PATHS
+        // ----------------------------------
+
+        $data['pan_doc_1']    = $uploaded_files['pan_doc_1'];
+        $data['aadhar_doc_1'] = $uploaded_files['aadhar_doc_1'];
+
+        $data['pan_doc_2']    = $uploaded_files['pan_doc_2'];
+        $data['aadhar_doc_2'] = $uploaded_files['aadhar_doc_2'];
+
+        $data['cheque_1']     = $uploaded_files['cheque_1'];
+
+        // ----------------------------------
+        // 9. APPLICATION STATUS
+        // ----------------------------------
+
+        $data['status'] = 1;
+
+        $data['created_at'] = date('Y-m-d H:i:s');
+
+        // ----------------------------------
+        // 10. DATABASE INSERT
+        // ----------------------------------
+
+        $this->db->trans_begin();
+
+        $this->db->insert('booking_applications', $data);
+
+        $insert_id = $this->db->insert_id();
+
+        if (
+            $this->db->trans_status() === FALSE ||
+            $insert_id <= 0
+        ) {
+
+            $this->db->trans_rollback();
+
+            // Delete uploaded documents
+            foreach ($uploaded_files as $file) {
+
+                if ($file && file_exists(FCPATH . $file)) {
+                    unlink(FCPATH . $file);
+                }
+            }
+
+            $this->session->set_flashdata(
+                'error',
+                'Something went wrong. Please try again.'
+            );
+
+            redirect('applicationform');
+            return;
+        }
+
+        $this->db->trans_commit();
+
+        // ----------------------------------
+        // 11. SUCCESS RESPONSE
+        // ----------------------------------
+
+        $this->session->set_flashdata(
+            'success',
+            'Your booking application has been submitted successfully. Application ID: ' . $insert_id
+        );
+
+        redirect('applicationform');
+    }
+
+    public function submit_old()
+    {
         // echo "tt";die;
         // Only allow POST requests
         if ($this->input->method() !== 'post') {

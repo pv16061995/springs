@@ -248,36 +248,26 @@
                 "changeShow": {"name": "imageClipIn", "duration": "slow"}
                 }' data-content-animation-plugins="controller height"
                 data-content-animation-controller-selector=":root .js-nature-controller-selector">
-
                     <div class="content-animation">
-
                         <?php if (!empty($projects)): ?>
-
                             <?php foreach ($projects as $index => $project): ?>
-
                                 <?php
                                     // Green Bhoomi is the default active project
                                     $isActive = ($project['slug'] == 'greenbhoomi');
-
                                     $imageXs = !empty($project['image_xs'])
                                         ? base_url($project['image_xs'])
                                         : '';
-
                                     $imageMd = !empty($project['image_md'])
                                         ? base_url($project['image_md'])
                                         : $imageXs;
-
                                     $imageXxl = !empty($project['image_xxl'])
                                         ? base_url($project['image_xxl'])
                                         : $imageMd;
-
                                     $imageXxxl = !empty($project['image_xxxl'])
                                         ? base_url($project['image_xxxl'])
                                         : $imageXxl;
-
                                     $placeholder = 'data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22640%22%20height=%22854%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20640%20854%22%3E%3C/svg%3E';
                                 ?>
-
                                 <div
                                     data-content-animation-item="<?= $index + 1; ?>"
                                     class="<?= $isActive ? '' : 'is-hidden'; ?>"
