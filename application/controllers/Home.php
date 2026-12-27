@@ -22,6 +22,7 @@ class Home extends CI_Controller {
 
         $data = array(
             'preloader_gallery'=>$this->common_model->getPreloaderGallery(),
+            'home_project_caption' =>  $this->common_model->getHomeProjectCaption(),
             'about_section'  => $this->common_model->getHomeAboutSection(),
             'hero_slider_gallery'=>$this->common_model->getHeroSliderGallery(),
             'hero_caption'=>$this->common_model->getHeroCaption(),
@@ -39,7 +40,8 @@ class Home extends CI_Controller {
             'our_projects_slider'=>$this->common_model->getSliders('HOME_OUR_PROJECTS','HOME'),
             'philosophies'=> $this->common_model->getPhilosophies('HOME'),
             'projects' => $projects,
-            'projectHighlights' => $projectHighlights
+            'projectHighlights' => $projectHighlights,
+            'statistics_mobile' => $this->common_model->getStatistic(),
         );
 
         $this->load->view('home/index', $data);
@@ -64,6 +66,7 @@ public function test($name = '')
             foreach ($highlights as $highlight) { $projectHighlights[$highlight['project_id']][] = $highlight; }
             $data = [
                 'preloader_gallery'  => $this->common_model->getPreloaderGallery(),
+                'home_project_caption' =>  $this->common_model->getHomeProjectCaption(),
                 'about_section'  => $this->common_model->getHomeAboutSection(),
                 'hero_slider_gallery'=> $this->common_model->getHeroSliderGallery(),
                 'hero_caption'       => $this->common_model->getHeroCaption(),

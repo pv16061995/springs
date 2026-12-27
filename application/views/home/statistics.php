@@ -162,177 +162,6 @@
     <?php endforeach;
 endif; ?>
 
-        <!-- <div class="l-place-video__caption-item">
-            <div>
-                <picture class="is-invisible--js is-hidden--no-js img-full" data-plugin="appear" draggable="false">
-                <source data-srcset="assets/images/media/landing/4.place/place-caption-1@xxl.webp"
-                    srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22440%22%20height=%22427%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20440%20427%22%3E%3C/svg%3E"
-                    media="(min-width: 1920px) and (min-height: 700px)" width="440" height="427">
-                <source data-srcset="assets/images/media/landing/4.place/place-caption-1@xxl.webp"
-                    srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22440%22%20height=%22427%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20440%20427%22%3E%3C/svg%3E"
-                    media="(min-width: 1440px) and (min-height: 700px)" width="440" height="427">
-                <source data-srcset="assets/images/media/landing/4.place/place-caption-1@md.webp"
-                    srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22440%22%20height=%22427%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20440%20427%22%3E%3C/svg%3E"
-                    media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                    width="440" height="427">
-                <img data-src="assets/images/media/landing/4.place/place-caption-1@xs.webp"
-                    src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22440%22%20height=%22427%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20440%20427%22%3E%3C/svg%3E"
-                    alt="" width="440" height="427" draggable="false">
-                </picture>
-                <noscript>
-                <picture class=" img-full" draggable="false">
-                    <source srcset="assets/images/media/landing/4.place/place-caption-1@xxxl.webp"
-                        media="(min-width: 1920px) and (min-height: 700px)" width="440" height="427">
-                    <source srcset="assets/images/media/landing/4.place/place-caption-1@xxl.webp"
-                        media="(min-width: 1440px) and (min-height: 700px)" width="440" height="427">
-                    <source srcset="assets/images/media/landing/4.place/place-caption-1@md.webp"
-                        media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                        width="440" height="427">
-                    <img src="assets/images/media/landing/4.place/place-caption-1%40xs.webp" alt=""
-                        width="440" height="427" draggable="false">
-                </picture>
-                </noscript>
-            </div>
-            <div class="mt-0.3">
-                <p class="h0 leading-trim">10+</p>
-            </div>
-            <div class="mt-0.5">
-                <p class="text-b1 text-right leading-trim">Years of Experience</p>
-            </div>
-        </div>
-        <div class="l-place-video__caption-item" data-plugin="parallax"
-            data-parallax-enable-mq="md-up" data-parallax-clamp="true"
-            data-parallax-measure-selector=".sticky"
-            data-parallax-0-0='{"clip-path": "polygon(0% 100%, 100% 100%, 100% 100%, 0% 100%)"}'
-            data-parallax--100-0='{"clip-path": "polygon(0% 100%, 100% 100%, 100% 0%, 0% 0%)"}'>
-            <div>
-                <picture class="is-invisible--js is-hidden--no-js img-full" data-plugin="appear "
-                draggable="false">
-                <source data-srcset="assets/images/media/landing/4.place/place-caption-3@xxxl.webp"
-                    srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22440%22%20height=%22427%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20440%20427%22%3E%3C/svg%3E"
-                    media="(min-width: 1920px) and (min-height: 700px)" width="440" height="427">
-                <source data-srcset="assets/images/media/landing/4.place/place-caption-3@xxl.webp"
-                    srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22440%22%20height=%22427%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20440%20427%22%3E%3C/svg%3E"
-                    media="(min-width: 1440px) and (min-height: 700px)" width="440" height="427">
-                <source data-srcset="assets/images/media/landing/4.place/place-caption-3@md.webp"
-                    srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22440%22%20height=%22427%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20440%20427%22%3E%3C/svg%3E"
-                    media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                    width="440" height="427">
-                <img data-src="assets/images/media/landing/4.place/place-caption-3@xs.webp"
-                    src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22440%22%20height=%22427%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20440%20427%22%3E%3C/svg%3E"
-                    alt="" width="440" height="427" draggable="false">
-                </picture>
-                <noscript>
-                <picture class=" img-full" draggable="false">
-                    <source srcset="assets/images/media/landing/4.place/place-caption-3@xxxl.webp"
-                        media="(min-width: 1920px) and (min-height: 700px)" width="440" height="427">
-                    <source srcset="assets/images/media/landing/4.place/place-caption-3@xxl.webp"
-                        media="(min-width: 1440px) and (min-height: 700px)" width="440" height="427">
-                    <source srcset="assets/images/media/landing/4.place/place-caption-3@md.webp"
-                        media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                        width="440" height="427">
-                    <img src="assets/images/media/landing/4.place/place-caption-3%40xs.webp" alt=""
-                        width="440" height="427" draggable="false">
-                </picture>
-                </noscript>
-            </div>
-            <div class="mt-0.3">
-                <p class="h0 leading-trim">2</p>
-            </div>
-            <div class="mt-0.5">
-                <p class="text-b1 text-right leading-trim">Completed Projects</p>
-            </div>
-        </div>
-        <div class="l-place-video__caption-item" data-plugin="parallax"
-            data-parallax-enable-mq="md-up" data-parallax-clamp="true"
-            data-parallax-measure-selector=".sticky"
-            data-parallax--100-0='{"clip-path": "polygon(0% 100%, 100% 100%, 100% 100%, 0% 100%)"}'
-            data-parallax--200-0='{"clip-path": "polygon(0% 100%, 100% 100%, 100% 0%, 0% 0%)"}'>
-            <div>
-                <picture class="is-invisible--js is-hidden--no-js img-full" data-plugin="appear "
-                draggable="false">
-                <source data-srcset="assets/images/media/landing/4.place/place-caption-2@xxxl.webp"
-                    srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22440%22%20height=%22427%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20440%20427%22%3E%3C/svg%3E"
-                    media="(min-width: 1920px) and (min-height: 700px)" width="440" height="427">
-                <source data-srcset="assets/images/media/landing/4.place/place-caption-2@xxl.webp"
-                    srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22440%22%20height=%22427%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20440%20427%22%3E%3C/svg%3E"
-                    media="(min-width: 1440px) and (min-height: 700px)" width="440" height="427">
-                <source data-srcset="assets/images/media/landing/4.place/place-caption-2@md.webp"
-                    srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22440%22%20height=%22427%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20440%20427%22%3E%3C/svg%3E"
-                    media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                    width="440" height="427">
-                <img data-src="assets/images/media/landing/4.place/place-caption-2@xs.webp"
-                    src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22440%22%20height=%22427%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20440%20427%22%3E%3C/svg%3E"
-                    alt="" width="440" height="427" draggable="false">
-                </picture>
-                <noscript>
-                <picture class=" img-full" draggable="false">
-                    <source srcset="assets/images/media/landing/4.place/place-caption-2@xxxl.webp"
-                        media="(min-width: 1920px) and (min-height: 700px)" width="440" height="427">
-                    <source srcset="assets/images/media/landing/4.place/place-caption-2@xxl.webp"
-                        media="(min-width: 1440px) and (min-height: 700px)" width="440" height="427">
-                    <source srcset="assets/images/media/landing/4.place/place-caption-2@md.webp"
-                        media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                        width="440" height="427">
-                    <img src="assets/images/media/landing/4.place/place-caption-2%40xs.webp" alt=""
-                        width="440" height="427" draggable="false">
-                </picture>
-                </noscript>
-            </div>
-            <div class="mt-0.3">
-                <p class="h0 leading-trim">100+</p>
-            </div>
-            <div class="mt-0.5">
-                <p class="text-b1 text-right leading-trim">Happy Customers</p>
-            </div>
-        </div>
-        <div class="l-place-video__caption-item" data-plugin="parallax"
-            data-parallax-enable-mq="md-up" data-parallax-clamp="true"
-            data-parallax-measure-selector=".sticky"
-            data-parallax--200-0='{"clip-path": "polygon(0% 100%, 100% 100%, 100% 100%, 0% 100%)"}'
-            data-parallax--300-0='{"clip-path": "polygon(0% 100%, 100% 100%, 100% 0%, 0% 0%)"}'>
-            <div>
-                <picture class="is-invisible--js is-hidden--no-js img-full" data-plugin="appear "
-                draggable="false">
-                <source data-srcset="assets/images/media/landing/4.place/place-caption-4@xxxl.webp"
-                    srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22440%22%20height=%22427%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20440%20427%22%3E%3C/svg%3E"
-                    media="(min-width: 1920px) and (min-height: 700px)" width="440" height="427">
-                <source data-srcset="assets/images/media/landing/4.place/place-caption-4@xxl.webp"
-                    srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22440%22%20height=%22427%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20440%20427%22%3E%3C/svg%3E"
-                    media="(min-width: 1440px) and (min-height: 700px)" width="440" height="427">
-                <source data-srcset="assets/images/media/landing/4.place/place-caption-4@md.webp"
-                    srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22440%22%20height=%22427%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20440%20427%22%3E%3C/svg%3E"
-                    media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                    width="440" height="427">
-                <img data-src="assets/images/media/landing/4.place/place-caption-4@xs.webp"
-                    src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22440%22%20height=%22427%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20440%20427%22%3E%3C/svg%3E"
-                    alt="" width="440" height="427" draggable="false">
-                </picture>
-                <noscript>
-                <picture class=" img-full" draggable="false">
-                    <source srcset="assets/images/media/landing/4.place/place-caption-4@xxxl.webp"
-                        media="(min-width: 1920px) and (min-height: 700px)" width="440" height="427">
-                    <source srcset="assets/images/media/landing/4.place/place-caption-4@xxl.webp" 
-                        media="(min-width: 1440px) and (min-height: 700px)" width="440" height="427">
-                    <source srcset="assets/images/media/landing/4.place/place-caption-4@md.webp"
-                        media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                        width="440" height="427">
-                    <img src="assets/images/media/landing/4.place/place-caption-4%40xs.webp" alt=""
-                        width="440" height="427" draggable="false">
-                </picture>
-                </noscript>
-            </div>
-            <div class="mt-0.3">
-                <p class="h0 leading-trim">
-                2,45,025 Sq Ft
-                </p>
-            </div>
-            <div class="mt-0.5">
-                <p class="text-b1 text-right leading-trim">
-                Land Bank
-                </p>
-            </div>
-        </div> -->
     </div>
     </div>
 </div>
@@ -426,6 +255,7 @@ endif; ?>
     </div>
     </div>
 </div> -->
+<?php //echo "test";print_r($statistics_mobile);?>
 <div class=" l-place-description ui-background is-hidden--lg-up">
     <div class="l-place-description__image" data-plugin="parallax" data-parallax-clamp="true"
     data-parallax-enable-mq="md-down" data-parallax-100-0='{"transform": "scale(1.2)"}'
@@ -448,7 +278,90 @@ endif; ?>
     </h3>
     <div class="l-place-description__gradient"></div>
 </div>
-<div class="sticky sticky--full-height sticky--under-previous sticky--under-next is-hidden--lg-up" id="l-place-sticky-mobile-1">
+<?php 
+if(!empty($statistics_mobile)):
+    $i = 1;
+    foreach ($statistics_mobile as $statistics): 
+?>
+<div class="sticky sticky--full-height sticky--under-previous sticky--under-next is-hidden--lg-up" id="l-place-sticky-mobile-<?= $i;?>">
+    <div class="sticky__layer sticky__layer--sticky" data-scroll data-scroll-sticky
+    data-scroll-target="#l-place-sticky-mobile-<?= $i;?>">
+    <div class="l-place-video">
+        <div class="l-place-video__caption pl-layout">
+            <div class="l-place-video__caption-item col col--xs-3 pr-1.5">
+                <div class="">
+                    <picture class="is-invisible--js is-hidden--no-js img-full" data-plugin="appear "
+                        draggable="false">
+                        <source
+                            data-srcset="<?php echo $statistics['image_xxxl'];?>"
+                            srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22440%22%20height=%22427%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20440%20427%22%3E%3C/svg%3E"
+                            media="(min-width: 1920px) and (min-height: 700px)" width="440" height="427">
+                        <source
+                            data-srcset="<?php echo $statistics['image_xxl'];?>"
+                            srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22440%22%20height=%22427%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20440%20427%22%3E%3C/svg%3E"
+                            media="(min-width: 1440px) and (min-height: 700px)" width="440" height="427">
+                        <source
+                            data-srcset="<?php echo $statistics['image_md'];?>"
+                            srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22440%22%20height=%22427%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20440%20427%22%3E%3C/svg%3E"
+                            media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
+                            width="440" height="427">
+                        <img
+                            data-src="<?php echo $statistics['image_xs'];?>"
+                            src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22440%22%20height=%22427%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20440%20427%22%3E%3C/svg%3E"
+                            alt="" width="440" height="427" draggable="false">
+                    </picture>
+                    <noscript>
+                        <picture class=" img-full" draggable="false">
+                            <source
+                                srcset="<?php echo $statistics['image_xxxl'];?>"
+                                media="(min-width: 1920px) and (min-height: 700px)" width="440"
+                                height="427">
+                            <source
+                                srcset="<?php echo $statistics['image_xxl'];?>"
+                                media="(min-width: 1440px) and (min-height: 700px)" width="440"
+                                height="427">
+                            <source
+                                srcset="<?php echo $statistics['image_md'];?>"
+                                media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
+                                width="440" height="427">
+                            <img
+                                src="<?php echo $statistics['image_xs'];?>"
+                                alt="" width="440" height="427" draggable="false">
+                        </picture>
+                    </noscript>
+                </div>
+                <p class="l-place-video__caption-item__title h0 leading-trim"><?php echo $statistics['count'];?></p>
+                <p class=" text-b1 leading-trim mt-2"><?php echo $statistics['name'];?></p>
+            </div>
+        </div>
+        <div class="background background--cover">
+            <!-- <picture class="is-invisible--js is-hidden--no-js background background--cover img-cover"
+                data-plugin="appear " draggable="false">
+                <img data-src="assets/images/media/landing/4.place/place-bg-2-xs@xs.webp"
+                src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22360%22%20height=%22640%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20360%20640%22%3E%3C/svg%3E"
+                alt="" width="360" height="640" decoding="async" draggable="false">
+            </picture>
+            <noscript>
+                <picture class=" background background--cover img-cover" draggable="false">
+                <img src="assets/images/media/landing/4.place/place-bg-2-xs%40xs.webp" alt=""
+                    width="360" height="640" decoding="async" draggable="false">
+                </picture>
+            </noscript> -->
+            <iframe
+                style="--ratio: 1.7777777777778; --aspect-ratio: 640 / 360; overflow: hidden; border: none;"
+                width="640" height="360" loading="lazy"
+                src="<?= $statistics['video_link']; ?>"
+                allow="autoplay; encrypted-media" allowfullscreen></iframe>
+            <div class="dim dim--full"></div>
+        </div>
+    </div>
+    </div>
+</div>
+<?php   $i++; 
+        endforeach;
+        endif; 
+?>
+<!-- <div class="sticky sticky--full-height sticky--under-previous sticky--under-next is-hidden--lg-up" id="l-place-sticky-mobile-1">
     <div class="sticky__layer sticky__layer--sticky" data-scroll data-scroll-sticky
     data-scroll-target="#l-place-sticky-mobile-1">
     <div class="l-place-video">
@@ -527,39 +440,39 @@ endif; ?>
                 <picture class="is-invisible--js is-hidden--no-js img-full" data-plugin="appear "
                     draggable="false">
                     <source
-                        data-srcset="assets/images/media/landing/4.place/place-caption-3%40xxxl.webp"
+                        data-srcset="uploads/home/statistics/place-caption-3%40xxxl.webp"
                         srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22440%22%20height=%22427%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20440%20427%22%3E%3C/svg%3E"
                         media="(min-width: 1920px) and (min-height: 700px)" width="440" height="427">
                     <source
-                        data-srcset="assets/images/media/landing/4.place/place-caption-3%40xxxl.webp"
+                        data-srcset="uploads/home/statistics/place-caption-3%40xxxl.webp"
                         srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22440%22%20height=%22427%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20440%20427%22%3E%3C/svg%3E"
                         media="(min-width: 1440px) and (min-height: 700px)" width="440" height="427">
                     <source
-                        data-srcset="assets/images/media/landing/4.place/place-caption-3%40xxxl.webp"
+                        data-srcset="auploads/home/statistics/place-caption-3%40xxxl.webp"
                         srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22440%22%20height=%22427%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20440%20427%22%3E%3C/svg%3E"
                         media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
                         width="440" height="427">
                     <img
-                        data-src="assets/images/media/landing/4.place/place-caption-3%40xxxl.webp"
+                        data-src="uploads/home/statistics/place-caption-3%40xxxl.webp"
                         src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22440%22%20height=%22427%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20440%20427%22%3E%3C/svg%3E"
                         alt="" width="440" height="427" draggable="false">
                 </picture>
                 <noscript>
                     <picture class=" img-full" draggable="false">
                         <source
-                            srcset="assets/images/media/landing/4.place/place-caption-3%40xxxl.webp"
+                            srcset="uploads/home/statistics/place-caption-3%40xxxl.webp"
                             media="(min-width: 1920px) and (min-height: 700px)" width="440"
                             height="427">
                         <source
-                            srcset="assets/images/media/landing/4.place/place-caption-3%40xxxl.webp"
+                            srcset="uploads/home/statistics/place-caption-3%40xxxl.webp"
                             media="(min-width: 1440px) and (min-height: 700px)" width="440"
                             height="427">
                         <source
-                            srcset="assets/images/media/landing/4.place/place-caption-3%40xxxl.webp"
+                            srcset="uploads/home/statistics/place-caption-3%40xxxl.webp"
                             media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
                             width="440" height="427">
                         <img
-                            src="assets/images/media/landing/4.place/place-caption-3%40xxxl.webp"
+                            src="uploads/home/statistics/place-caption-3%40xxxl.webp"
                             alt="" width="440" height="427" draggable="false">
                     </picture>
                 </noscript>
@@ -600,39 +513,39 @@ endif; ?>
                 <picture class="is-invisible--js is-hidden--no-js img-full" data-plugin="appear "
                     draggable="false">
                     <source
-                        data-srcset="assets/images/media/landing/4.place/place-caption-2%40xxxl.webp"
+                        data-srcset="uploads/home/statistics/place-caption-2%40xxxl.webp"
                         srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22440%22%20height=%22427%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20440%20427%22%3E%3C/svg%3E"
                         media="(min-width: 1920px) and (min-height: 700px)" width="440" height="427">
                     <source
-                        data-srcset="assets/images/media/landing/4.place/place-caption-2%40xxxl.webp"
+                        data-srcset="uploads/home/statistics/place-caption-2%40xxxl.webp"
                         srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22440%22%20height=%22427%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20440%20427%22%3E%3C/svg%3E"
                         media="(min-width: 1440px) and (min-height: 700px)" width="440" height="427">
                     <source
-                        data-srcset="assets/images/media/landing/4.place/place-caption-2%40xxxl.webp"
+                        data-srcset="uploads/home/statistics/place-caption-2%40xxxl.webp"
                         srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22440%22%20height=%22427%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20440%20427%22%3E%3C/svg%3E"
                         media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
                         width="440" height="427">
                     <img
-                        data-src="assets/images/media/landing/4.place/place-caption-2%40xxxl.webp"
+                        data-src="uploads/home/statistics/place-caption-2%40xxxl.webp"
                         src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22440%22%20height=%22427%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20440%20427%22%3E%3C/svg%3E"
                         alt="" width="440" height="427" draggable="false">
                 </picture>
                 <noscript>
                     <picture class=" img-full" draggable="false">
                         <source
-                            srcset="assets/images/media/landing/4.place/place-caption-2%40xxxl.webp"
+                            srcset="uploads/home/statistics/place-caption-2%40xxxl.webp"
                             media="(min-width: 1920px) and (min-height: 700px)" width="440"
                             height="427">
                         <source
-                            srcset="assets/images/media/landing/4.place/place-caption-2%40xxxl.webp"
+                            srcset="uploads/home/statistics/place-caption-2%40xxxl.webp"
                             media="(min-width: 1440px) and (min-height: 700px)" width="440"
                             height="427">
                         <source
-                            srcset="assets/images/media/landing/4.place/place-caption-2%40xxxl.webp"
+                            srcset="uploads/home/statistics/place-caption-2%40xxxl.webp"
                             media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
                             width="440" height="427">
                         <img
-                            src="assets/images/media/landing/4.place/place-caption-2%40xxxl.webp"
+                            src="uploads/home/statistics/place-caption-2%40xxxl.webp"
                             alt="" width="440" height="427" draggable="false">
                     </picture>
                 </noscript>
@@ -673,39 +586,39 @@ endif; ?>
                 <picture class="is-invisible--js is-hidden--no-js img-full" data-plugin="appear "
                     draggable="false">
                     <source
-                        data-srcset="assets/images/media/landing/4.place/place-caption-3%40xxxl.webp"
+                        data-srcset="uploads/home/statistics/place-caption-3%40xxxl.webp"
                         srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22440%22%20height=%22427%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20440%20427%22%3E%3C/svg%3E"
                         media="(min-width: 1920px) and (min-height: 700px)" width="440" height="427">
                     <source
-                        data-srcset="assets/images/media/landing/4.place/place-caption-3%40xxxl.webp"
+                        data-srcset="uploads/home/statistics/place-caption-3%40xxxl.webp"
                         srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22440%22%20height=%22427%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20440%20427%22%3E%3C/svg%3E"
                         media="(min-width: 1440px) and (min-height: 700px)" width="440" height="427">
                     <source
-                        data-srcset="assets/images/media/landing/4.place/place-caption-3%40xxxl.webp"
+                        data-srcset="uploads/home/statistics/place-caption-3%40xxxl.webp"
                         srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22440%22%20height=%22427%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20440%20427%22%3E%3C/svg%3E"
                         media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
                         width="440" height="427">
                     <img
-                        data-src="assets/images/media/landing/4.place/place-caption-3%40xxxl.webp"
+                        data-src="uploads/home/statistics/place-caption-3%40xxxl.webp"
                         src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22440%22%20height=%22427%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20440%20427%22%3E%3C/svg%3E"
                         alt="" width="440" height="427" draggable="false">
                 </picture>
                 <noscript>
                     <picture class=" img-full" draggable="false">
                         <source
-                            srcset="assets/images/media/landing/4.place/place-caption-3%40xxxl.webp"
+                            srcset="uploads/home/statistics/place-caption-3%40xxxl.webp"
                             media="(min-width: 1920px) and (min-height: 700px)" width="440"
                             height="427">
                         <source
-                            srcset="assets/images/media/landing/4.place/place-caption-3%40xxxl.webp"
+                            srcset="uploads/home/statistics/place-caption-3%40xxxl.webp"
                             media="(min-width: 1440px) and (min-height: 700px)" width="440"
                             height="427">
                         <source
-                            srcset="assets/images/media/landing/4.place/place-caption-3%40xxxl.webp"
+                            srcset="uploads/home/statistics/place-caption-3%40xxxl.webp"
                             media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
                             width="440" height="427">
                         <img
-                            src="assets/images/media/landing/4.place/place-caption-3%40xxxl.webp"
+                            src="uploads/home/statistics/place-caption-3%40xxxl.webp"
                             alt="" width="440" height="427" draggable="false">
                     </picture>
                 </noscript>
@@ -735,4 +648,6 @@ endif; ?>
         </div>
     </div>
     </div>
-</div>
+</div> -->
+
+

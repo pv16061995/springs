@@ -31,30 +31,30 @@
         </div>
         <div class="l-nature-bg-item background">
             <picture class="is-invisible--js is-hidden--no-js img-full" data-plugin="appear" draggable="false">
-                <source data-srcset="assets/images/media/landing/3.nature/nature-caption@xxxl.webp"
+                <source data-srcset="<?php echo $our_projects_slider['image_xxxl']; ?>"
                 srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%22450%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%20450%22%3E%3C/svg%3E"
                 media="(min-width: 1920px) and (min-height: 700px)" width="720" height="450">
-                <source data-srcset="assets/images/media/landing/3.nature/nature-caption@xxl.webp"
+                <source data-srcset="<?php echo $our_projects_slider['image_xxl']; ?>"
                 srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%22450%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%20450%22%3E%3C/svg%3E"
                 media="(min-width: 1440px) and (min-height: 700px)" width="720" height="450">
-                <source data-srcset="assets/images/media/landing/3.nature/nature-caption@md.webp"
+                <source data-srcset="<?php echo $our_projects_slider['image_md']; ?>"
                 srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%22450%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%20450%22%3E%3C/svg%3E"
                 media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
                 width="720" height="450">
-                <img data-src="assets/images/media/landing/3.nature/nature-caption-xs.webp"
+                <img data-src="<?php echo $our_projects_slider['image_xs']; ?>"
                 src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22720%22%20height=%22450%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20720%20450%22%3E%3C/svg%3E"
                 alt="" width="720" height="450" draggable="false">
             </picture>
             <noscript>
                 <picture class=" img-full" draggable="false">
-                <source srcset="assets/images/media/landing/3.nature/nature-caption@xxxl.webp"
+                <source srcset="<?php echo $our_projects_slider['image_xxxl']; ?>"
                     media="(min-width: 1920px) and (min-height: 700px)" width="720" height="450">
-                <source srcset="assets/images/media/landing/3.nature/nature-caption@xxl.webp"
+                <source srcset="<?php echo $our_projects_slider['image_xxl']; ?>"
                     media="(min-width: 1440px) and (min-height: 700px)" width="720" height="450">
-                <source srcset="assets/images/media/landing/3.nature/nature-caption@md.webp"
+                <source srcset="<?php echo $our_projects_slider['image_md']; ?>"
                     media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
                     width="720" height="450">
-                <img src="assets/images/media/landing/3.nature/nature-caption-xs.webp" alt=""
+                <img src="<?php echo $our_projects_slider['image_xs']; ?>" alt=""
                     width="720" height="450" draggable="false">
                 </picture>
             </noscript>
@@ -163,6 +163,7 @@
     </div>
     <div class="l-nature__caption"
         data-scroll-snap-point='[    { "viewport": 0, "element": 220 },    { "viewport": 0, "element": 320 }]'>
+        <?php if(!empty($home_project_caption)):?>
         <div class="l-nature__caption__inner row">
             <div class="col col--md-6 ui-dark ui-background px-1 py-1 px-layout:md"
                 data-plugin="parallax" data-parallax-pattern="natureCaptionMoveUp">
@@ -172,9 +173,7 @@
                 data-parallax--220-0='{"margin-top": "0px"}'
                 data-parallax--320-0='{"margin-top": "35px"}'>
                 <h3 class="h3 overlayshadow leading-trim" data-reveal="text">
-                    Enjoy nature&rsquo;s embrace that shields you from the world outside.
-                    Climbing rooftop plants, winding layouts of flowerbeds, emerald lawns.
-                    BST Developers lets you learn the art of leisure.
+                    <?php echo $home_project_caption['heading'];?>
                 </h3>
                 </div>
             </div>
@@ -189,44 +188,44 @@
                     <picture class="is-invisible--js is-hidden--no-js img-cover"
                         data-plugin="appear " draggable="false">
                         <source
-                            data-srcset="assets/images/media/landing/3.nature/nature-video@xxxl.webp"
+                            data-srcset="<?php echo $home_project_caption['video_bg_xxxl'];?>"
                             srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22360%22%20height=%22360%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20360%20360%22%3E%3C/svg%3E"
                             media="(min-width: 1920px) and (min-height: 700px)" width="360"
                             height="360">
                         <source
-                            data-srcset="assets/images/media/landing/3.nature/nature-video@xxl.webp"
+                            data-srcset="<?php echo $home_project_caption['video_bg_xxl'];?>"
                             srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22360%22%20height=%22360%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20360%20360%22%3E%3C/svg%3E"
                             media="(min-width: 1440px) and (min-height: 700px)" width="360"
                             height="360">
                         <source
-                            data-srcset="assets/images/media/landing/3.nature/nature-video@md.webp"
+                            data-srcset="<?php echo $home_project_caption['video_bg_md'];?>"
                             srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22360%22%20height=%22360%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20360%20360%22%3E%3C/svg%3E"
                             media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
                             width="360" height="360">
-                        <img data-src="assets/images/media/landing/3.nature/nature-video@xs.webp"
+                        <img data-src="<?php echo $home_project_caption['video_bg_xs'];?>"
                             src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22360%22%20height=%22360%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20360%20360%22%3E%3C/svg%3E"
                             alt="" width="360" height="360" draggable="false">
                     </picture>
                     <noscript>
                         <picture class=" img-cover" draggable="false">
                             <source
-                            srcset="assets/images/media/landing/3.nature/nature-video@xxxl.webp"
+                            srcset="<?php echo $home_project_caption['video_bg_xxxl'];?>"
                             media="(min-width: 1920px) and (min-height: 700px)" width="360"
                             height="360">
-                            <source srcset="assets/images/media/landing/3.nature/nature-video@xxl.webp"
+                            <source srcset="<?php echo $home_project_caption['video_bg_xxl'];?>"
                             media="(min-width: 1440px) and (min-height: 700px)" width="360"
                             height="360">
-                            <source srcset="assets/images/media/landing/3.nature/nature-video@md.webp"
+                            <source srcset="<?php echo $home_project_caption['video_bg_md'];?>"
                             media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
                             width="360" height="360">
-                            <img src="assets/images/media/landing/3.nature/nature-video%40xs.webp"
+                            <img src="<?php echo $home_project_caption['video_bg_xs'];?>"
                             alt="" width="360" height="360" draggable="false">
                         </picture>
                     </noscript>
                 </div>
                <div class="background--cover background video-box">
                     <iframe
-                        src="https://player.vimeo.com/video/1224540641?loop=1&muted=1&autoplay=1&autopause=0&background=1"
+                        src="<?php echo $home_project_caption['video_link'];?>"
                         allow="autoplay; encrypted-media"
                         allowfullscreen>
                     </iframe>
@@ -234,6 +233,7 @@
                 </div>
             </div>
         </div>
+        <?php endif;?>
     </div>
     <div class="l-nature__slider row"
         data-scroll-snap-point='[    { "viewport": 0, "element": 420 }]'>
@@ -273,13 +273,11 @@
                                     class="<?= $isActive ? '' : 'is-hidden'; ?>"
                                     aria-hidden="<?= $isActive ? 'false' : 'true'; ?>"
                                 >
-
                                     <picture
                                         class="is-invisible--js is-hidden--no-js img-full parallax-image-move"
                                         data-plugin="appear"
                                         draggable="false"
                                     >
-
                                         <source
                                             data-srcset="<?= html_escape($imageXxxl); ?>"
                                             srcset="<?= $placeholder; ?>"
@@ -287,7 +285,6 @@
                                             width="640"
                                             height="854"
                                         >
-
                                         <source
                                             data-srcset="<?= html_escape($imageXxl); ?>"
                                             srcset="<?= $placeholder; ?>"
@@ -295,7 +292,6 @@
                                             width="640"
                                             height="854"
                                         >
-
                                         <source
                                             data-srcset="<?= html_escape($imageMd); ?>"
                                             srcset="<?= $placeholder; ?>"
@@ -303,7 +299,6 @@
                                             width="640"
                                             height="854"
                                         >
-
                                         <img
                                             data-src="<?= html_escape($imageXs); ?>"
                                             src="<?= $placeholder; ?>"
@@ -312,34 +307,27 @@
                                             height="854"
                                             draggable="false"
                                         >
-
                                     </picture>
-
                                     <noscript>
-
                                         <picture class="img-full parallax-image-move" draggable="false">
-
                                             <source
                                                 srcset="<?= html_escape($imageXxxl); ?>"
                                                 media="(min-width: 1920px) and (min-height: 700px)"
                                                 width="640"
                                                 height="854"
                                             >
-
                                             <source
                                                 srcset="<?= html_escape($imageXxl); ?>"
                                                 media="(min-width: 1440px) and (min-height: 700px)"
                                                 width="640"
                                                 height="854"
                                             >
-
                                             <source
                                                 srcset="<?= html_escape($imageMd); ?>"
                                                 media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
                                                 width="640"
                                                 height="854"
                                             >
-
                                             <img
                                                 src="<?= html_escape($imageXs); ?>"
                                                 alt="<?= html_escape($project['project_name']); ?>"
@@ -347,322 +335,12 @@
                                                 height="854"
                                                 draggable="false"
                                             >
-
                                         </picture>
-
                                     </noscript>
-
                                 </div>
-
                             <?php endforeach; ?>
-
                         <?php endif; ?>
-
                     </div>
-
-                <!-- <div class="content-animation">
-                    <div data-content-animation-item="1" class="is-hidden" aria-hidden="true">
-                        <picture class="is-invisible--js is-hidden--no-js img-full parallax-image-move"
-                            data-plugin="appear " draggable="false">
-                            <source
-                                data-srcset="assets/images/media/landing/3.nature/hospitality_xxxl.webp"
-                                srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22640%22%20height=%22854%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20640%20854%22%3E%3C/svg%3E"
-                                media="(min-width: 1920px) and (min-height: 700px)" width="640"
-                                height="854">
-                            <source
-                                data-srcset="assets/images/media/landing/3.nature/hospitality_xxl.webp"
-                                srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22640%22%20height=%22854%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20640%20854%22%3E%3C/svg%3E"
-                                media="(min-width: 1440px) and (min-height: 700px)" width="640"
-                                height="854">
-                            <source
-                                data-srcset="assets/images/media/landing/3.nature/hospitality_md.webp"
-                                srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22640%22%20height=%22854%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20640%20854%22%3E%3C/svg%3E"
-                                media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                width="640" height="854">
-                            <img
-                                data-src="assets/images/media/landing/3.nature/hospitality_xs.webp"
-                                src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22640%22%20height=%22854%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20640%20854%22%3E%3C/svg%3E"
-                                alt="" width="640" height="854" draggable="false">
-                        </picture>
-                        <noscript>
-                            <picture class=" img-full parallax-image-move" draggable="false">
-                                <source
-                                srcset="assets/images/media/landing/3.nature/hospitality_xxxl.webp"
-                                media="(min-width: 1920px) and (min-height: 700px)" width="640"
-                                height="854">
-                                <source
-                                srcset="assets/images/media/landing/3.nature/hospitality_xxl.webp"
-                                media="(min-width: 1440px) and (min-height: 700px)" width="640"
-                                height="854">
-                                <source
-                                srcset="assets/images/media/landing/3.nature/hospitality_md.webp"
-                                media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                width="640" height="854">
-                                <img
-                                src="assets/images/media/landing/3.nature/hospitality_xs.webp"
-                                alt="" width="640" height="854" draggable="false">
-                            </picture>
-                        </noscript>
-                    </div>
-                    <div data-content-animation-item="2" class="" aria-hidden="false">
-                        <picture class="is-invisible--js is-hidden--no-js img-full parallax-image-move"
-                            data-plugin="appear " draggable="false">
-                            <source
-                                data-srcset="assets/images/media/landing/3.nature/green_bhoomi_xxxl.webp"
-                                srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22640%22%20height=%22854%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20640%20854%22%3E%3C/svg%3E"
-                                media="(min-width: 1920px) and (min-height: 700px)" width="640"
-                                height="854">
-                            <source
-                                data-srcset="assets/images/media/landing/3.nature/green_bhoomi_xxl.webp"
-                                srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22640%22%20height=%22854%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20640%20854%22%3E%3C/svg%3E"
-                                media="(min-width: 1440px) and (min-height: 700px)" width="640"
-                                height="854">
-                            <source
-                                data-srcset="assets/images/media/landing/3.nature/green_bhoomi_md.webp"
-                                srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22640%22%20height=%22854%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20640%20854%22%3E%3C/svg%3E"
-                                media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                width="640" height="854">
-                            <img
-                                data-src="assets/images/media/landing/3.nature/green_bhoomi_xs.webp"
-                                src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22640%22%20height=%22854%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20640%20854%22%3E%3C/svg%3E"
-                                alt="" width="640" height="854" draggable="false">
-                        </picture>
-                        <noscript>
-                            <picture class=" img-full parallax-image-move" draggable="false">
-                                <source
-                                srcset="assets/images/media/landing/3.nature/green_bhoomi_xxxl.webp"
-                                media="(min-width: 1920px) and (min-height: 700px)" width="640"
-                                height="854">
-                                <source
-                                srcset="assets/images/media/landing/3.nature/green_bhoomi_xxl.webp"
-                                media="(min-width: 1440px) and (min-height: 700px)" width="640"
-                                height="854">
-                                <source
-                                srcset="assets/images/media/landing/3.nature/green_bhoomi_md.webp"
-                                media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                width="640" height="854">
-                                <img
-                                src="assets/images/media/landing/3.nature/green_bhoomi_xs.webp"
-                                alt="" width="640" height="854" draggable="false">
-                            </picture>
-                        </noscript>
-                    </div>
-                    <div data-content-animation-item="3" class="is-hidden" aria-hidden="true">
-                        <picture class="is-invisible--js is-hidden--no-js img-full parallax-image-move"
-                            data-plugin="appear " draggable="false">
-                            <source
-                                data-srcset="assets/images/media/landing/3.nature/green_gold_xxxl.webp"
-                                srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22640%22%20height=%22854%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20640%20854%22%3E%3C/svg%3E"
-                                media="(min-width: 1920px) and (min-height: 700px)" width="640"
-                                height="854">
-                            <source
-                                data-srcset="assets/images/media/landing/3.nature/green_gold_xxl.webp"
-                                srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22640%22%20height=%22854%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20640%20854%22%3E%3C/svg%3E"
-                                media="(min-width: 1440px) and (min-height: 700px)" width="640"
-                                height="854">
-                            <source
-                                data-srcset="assets/images/media/landing/3.nature/green_gold_md.webp"
-                                srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22640%22%20height=%22854%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20640%20854%22%3E%3C/svg%3E"
-                                media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                width="640" height="854">
-                            <img
-                                data-src="assets/images/media/landing/3.nature/green_gold_xs.webp"
-                                src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22640%22%20height=%22854%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20640%20854%22%3E%3C/svg%3E"
-                                alt="" width="640" height="854" draggable="false">
-                        </picture>
-                        <noscript>
-                            <picture class=" img-full parallax-image-move" draggable="false">
-                                <source
-                                srcset="assets/images/media/landing/3.nature/green_gold_xxxl.webp"
-                                media="(min-width: 1920px) and (min-height: 700px)" width="640"
-                                height="854">
-                                <source
-                                srcset="assets/images/media/landing/3.nature/green_gold_xxl.webp"
-                                media="(min-width: 1440px) and (min-height: 700px)" width="640"
-                                height="854">
-                                <source
-                                srcset="assets/images/media/landing/3.nature/green_gold_md.webp"
-                                media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                width="640" height="854">
-                                <img
-                                src="assets/images/media/landing/3.nature/green_gold_xs.webp"
-                                alt="" width="640" height="854" draggable="false">
-                            </picture>
-                        </noscript>
-                    </div>
-                    <div data-content-animation-item="4" class="is-hidden" aria-hidden="true">
-                        <picture class="is-invisible--js is-hidden--no-js img-full parallax-image-move"
-                            data-plugin="appear " draggable="false">
-                            <source
-                                data-srcset="assets/images/media/landing/3.nature/entertainment_xxxl.webp"
-                                srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22640%22%20height=%22854%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20640%20854%22%3E%3C/svg%3E"
-                                media="(min-width: 1920px) and (min-height: 700px)" width="640"
-                                height="854">
-                            <source
-                                data-srcset="assets/images/media/landing/3.nature/entertainment_xxl.webp"
-                                srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22640%22%20height=%22854%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20640%20854%22%3E%3C/svg%3E"
-                                media="(min-width: 1440px) and (min-height: 700px)" width="640"
-                                height="854">
-                            <source
-                                data-srcset="assets/images/media/landing/3.nature/entertainment_md.webp"
-                                srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22640%22%20height=%22854%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20640%20854%22%3E%3C/svg%3E"
-                                media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                width="640" height="854">
-                            <img
-                                data-src="assets/images/media/landing/3.nature/entertainment_xs.webp"
-                                src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22640%22%20height=%22854%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20640%20854%22%3E%3C/svg%3E"
-                                alt="" width="640" height="854" draggable="false">
-                        </picture>
-                        <noscript>
-                            <picture class=" img-full parallax-image-move" draggable="false">
-                                <source
-                                srcset="assets/images/media/landing/3.nature/entertainment_xxxl.webp"
-                                media="(min-width: 1920px) and (min-height: 700px)" width="640"
-                                height="854">
-                                <source
-                                srcset="assets/images/media/landing/3.nature/entertainment_xxl.webp"
-                                media="(min-width: 1440px) and (min-height: 700px)" width="640"
-                                height="854">
-                                <source
-                                srcset="assets/images/media/landing/3.nature/entertainment_md.webp"
-                                media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                width="640" height="854">
-                                <img
-                                src="assets/images/media/landing/3.nature/entertainment_xs.webp"
-                                alt="" width="640" height="854" draggable="false">
-                            </picture>
-                        </noscript>
-                    </div>
-                    <div data-content-animation-item="5" class="is-hidden" aria-hidden="true">
-                        <picture class="is-invisible--js is-hidden--no-js img-full parallax-image-move"
-                            data-plugin="appear " draggable="false">
-                            <source
-                                data-srcset="assets/images/media/landing/3.nature/luxury_villa_xxxl.webp"
-                                srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22640%22%20height=%22854%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20640%20854%22%3E%3C/svg%3E"
-                                media="(min-width: 1920px) and (min-height: 700px)" width="640"
-                                height="854">
-                            <source
-                                data-srcset="assets/images/media/landing/3.nature/luxury_villa_xxl.webp"
-                                srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22640%22%20height=%22854%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20640%20854%22%3E%3C/svg%3E"
-                                media="(min-width: 1440px) and (min-height: 700px)" width="640"
-                                height="854">
-                            <source
-                                data-srcset="assets/images/media/landing/3.nature/luxury_villa_md.webp"
-                                srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22640%22%20height=%22854%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20640%20854%22%3E%3C/svg%3E"
-                                media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                width="640" height="854">
-                            <img
-                                data-src="assets/images/media/landing/3.nature/luxury_villa_xs.webp"
-                                src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22640%22%20height=%22854%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20640%20854%22%3E%3C/svg%3E"
-                                alt="" width="640" height="854" draggable="false">
-                        </picture>
-                        <noscript>
-                            <picture class=" img-full parallax-image-move" draggable="false">
-                                <source
-                                srcset="assets/images/media/landing/3.nature/luxury_villa_xxxl.webp"
-                                media="(min-width: 1920px) and (min-height: 700px)" width="640"
-                                height="854">
-                                <source
-                                srcset="assets/images/media/landing/3.nature/luxury_villa_xxl.webp"
-                                media="(min-width: 1440px) and (min-height: 700px)" width="640"
-                                height="854">
-                                <source
-                                srcset="assets/images/media/landing/3.nature/luxury_villa_md.webp"
-                                media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                width="640" height="854">
-                                <img
-                                src="assets/images/media/landing/3.nature/luxury_villa_xs.webp"
-                                alt="" width="640" height="854" draggable="false">
-                            </picture>
-                        </noscript>
-                    </div>
-                    <div data-content-animation-item="6" class="is-hidden" aria-hidden="true">
-                        <picture class="is-invisible--js is-hidden--no-js img-full parallax-image-move"
-                            data-plugin="appear " draggable="false">
-                            <source
-                                data-srcset="assets/images/media/landing/3.nature/sco_xxxl.webp"
-                                srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22640%22%20height=%22854%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20640%20854%22%3E%3C/svg%3E"
-                                media="(min-width: 1920px) and (min-height: 700px)" width="640"
-                                height="854">
-                            <source
-                                data-srcset="assets/images/media/landing/3.nature/sco_xxl.webp"
-                                srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22640%22%20height=%22854%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20640%20854%22%3E%3C/svg%3E"
-                                media="(min-width: 1440px) and (min-height: 700px)" width="640"
-                                height="854">
-                            <source
-                                data-srcset="assets/images/media/landing/3.nature/sco_md.webp"
-                                srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22640%22%20height=%22854%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20640%20854%22%3E%3C/svg%3E"
-                                media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                width="640" height="854">
-                            <img
-                                data-src="assets/images/media/landing/3.nature/sco_xs.webp"
-                                src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22640%22%20height=%22854%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20640%20854%22%3E%3C/svg%3E"
-                                alt="" width="640" height="854" draggable="false">
-                        </picture>
-                        <noscript>
-                            <picture class=" img-full parallax-image-move" draggable="false">
-                                <source
-                                srcset="assets/images/media/landing/3.nature/sco_xxxl.webp"
-                                media="(min-width: 1920px) and (min-height: 700px)" width="640"
-                                height="854">
-                                <source
-                                srcset="assets/images/media/landing/3.nature/sco_xxl.webp"
-                                media="(min-width: 1440px) and (min-height: 700px)" width="640"
-                                height="854">
-                                <source
-                                srcset="assets/images/media/landing/3.nature/sco_md.webp"
-                                media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                width="640" height="854">
-                                <img
-                                src="assets/images/media/landing/3.nature/sco_xs.webp"
-                                alt="" width="640" height="854" draggable="false">
-                            </picture>
-                        </noscript>
-                    </div>
-                    <div data-content-animation-item="7" class="is-hidden" aria-hidden="true">
-                        <picture class="is-invisible--js is-hidden--no-js img-full parallax-image-move"
-                            data-plugin="appear " draggable="false">
-                            <source
-                                data-srcset="assets/images/media/landing/3.nature/highrise_xxxl.webp"
-                                srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22640%22%20height=%22854%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20640%20854%22%3E%3C/svg%3E"
-                                media="(min-width: 1920px) and (min-height: 700px)" width="640"
-                                height="854">
-                            <source
-                                data-srcset="assets/images/media/landing/3.nature/highrise_xxl.webp"
-                                srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22640%22%20height=%22854%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20640%20854%22%3E%3C/svg%3E"
-                                media="(min-width: 1440px) and (min-height: 700px)" width="640"
-                                height="854">
-                            <source
-                                data-srcset="assets/images/media/landing/3.nature/highrise_md.webp"
-                                srcset="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22640%22%20height=%22854%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20640%20854%22%3E%3C/svg%3E"
-                                media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                width="640" height="854">
-                            <img
-                                data-src="assets/images/media/landing/3.nature/highrise_xs.webp"
-                                src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22640%22%20height=%22854%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20640%20854%22%3E%3C/svg%3E"
-                                alt="" width="640" height="854" draggable="false">
-                        </picture>
-                        <noscript>
-                            <picture class=" img-full parallax-image-move" draggable="false">
-                                <source
-                                srcset="assets/images/media/landing/3.nature/highrise_xxxl.webp"
-                                media="(min-width: 1920px) and (min-height: 700px)" width="640"
-                                height="854">
-                                <source
-                                srcset="assets/images/media/landing/3.nature/highrise_xxl.webp"
-                                media="(min-width: 1440px) and (min-height: 700px)" width="640"
-                                height="854">
-                                <source
-                                srcset="assets/images/media/landing/3.nature/highrise_md.webp"
-                                media="(min-width: 568px) and (max-aspect-ratio: 13 / 9), (min-width: 668px) and (min-height: 416px), (min-width: 980px)"
-                                width="640" height="854">
-                                <img
-                                src="assets/images/media/landing/3.nature/highrise_xs.webp"
-                                alt="" width="640" height="854" draggable="false">
-                            </picture>
-                        </noscript>
-                    </div>
-                </div> -->
             </div>
         </div>
         <div class="col col--md-6" data-plugin="parallax " data-parallax-enable-mq="md-up"
@@ -730,15 +408,12 @@
                             </div>
 
                         <?php endforeach; ?>
-
                     <?php else: ?>
 
                         <div class="heightfix">
                             <p>No projects available.</p>
                         </div>
-
                     <?php endif; ?>
-
                 </div>
 
                 <div class="group group--small" style="margin-top: 10%;">
@@ -827,18 +502,17 @@
                     data-parallax--370-0='{"transform": "scale(1.0)"}'>
                     <picture class="is-invisible--js is-hidden--no-js img-full" data-plugin="appear "
                     draggable="false">
-                    <img data-src="<?= base_url($our_projects_slider['image_xs']); ?>"
+                    <img data-src="<?= base_url($our_projects_slider['bg_img']); ?>"
                         src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22360%22%20height=%22640%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20360%20640%22%3E%3C/svg%3E"
                         alt="" width="360" height="640" decoding="async" draggable="false">
                     </picture>
                     <noscript>
                     <picture class=" img-full" draggable="false">
-                        <img src="<?= base_url($our_projects_slider['image_xs']); ?>" alt=""
+                        <img src="<?= base_url($our_projects_slider['bg_img']); ?>" alt=""
                             width="360" height="640" decoding="async" draggable="false">
                     </picture>
                     </noscript>
                 </div>
-                
                     <div class="col col--xs-4 l-nature-bg-caption px-layout pb-4" data-plugin="parallax"
                         data-parallax-clamp="true" data-parallax-enable-mq="md-down"
                         data-parallax-measure-selector=".sticky"
@@ -874,13 +548,13 @@
             data-parallax--420-0='{"transform": "scale(1.0)"}'>
             <picture class="is-invisible--js is-hidden--no-js img-cover" data-plugin="appear "
                 draggable="false">
-                <img data-src="assets/images/media/landing/3.nature/nature-caption-xs.webp"
+                <img data-src="<?php echo $our_projects_slider['image_xs']; ?>"
                 src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22360%22%20height=%22640%22%20preserveAspectRatio=%22xMinYMax%20meet%22%20viewBox=%220%200%20360%20640%22%3E%3C/svg%3E"
                 alt="" width="360" height="640" decoding="async" draggable="false">
             </picture>
             <noscript>
                 <picture class=" img-cover" draggable="false">
-                <img src="assets/images/media/landing/3.nature/nature-caption-xs.webp" alt=""
+                <img src="<?php echo $our_projects_slider['image_xs']; ?>" alt=""
                     width="360" height="640" decoding="async" draggable="false">
                 </picture>
             </noscript>
@@ -898,17 +572,14 @@
                 <iframe
                     style="--ratio: 2.4; --aspect-ratio: 960 / 400; overflow: hidden; border: none;"
                     width="960" height="400" loading="lazy"
-                    src="https://player.vimeo.com/video/1223603556?loop=1&amp;muted=1&amp;autoplay=1&amp;autopause=0&amp;background=1"
+                    src="<?php echo $home_project_caption['video_link'];?>"
                     allow="autoplay; encrypted-media" allowfullscreen></iframe>
                 </div>
             </div>
             <div class="l-nature__caption__text col col--xs-4 ui-dark ui-background px-1 py-1"
                 data-plugin="parallax" data-parallax-pattern="natureCaptionMoveUp">
                 <h3 class="h3 leading-trim">
-                Enjoy nature&rsquo;s embrace that shields you from the world outside.
-                Climbing rooftop plants, winding layouts of flowerbeds, emerald lawns. BST
-                Developers
-                lets you learn the art of leisure.
+                    <?php echo $home_project_caption['heading'];?>
                 </h3>
                 <div class="mt-1.5">
                 </div>

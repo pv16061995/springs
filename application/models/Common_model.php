@@ -48,6 +48,15 @@ class Common_model extends CI_Model
         return $query->row_array();
     }
 
+    
+    function getHomeProjectCaption()
+    {
+        $this->db->where('status', 1);
+        $this->db->order_by('sort_order', 'ASC');
+        $query = $this->db->get('home_project_caption');
+        return $query->row_array();
+    }
+
      public function getHeroCaption()
     {
         return $this->db
