@@ -8,4 +8,13 @@ class Newslist_model extends CI_Model {
         $this->db->from('news_list');
         return $this->db->get()->result_array();
     }
+
+    public function getlistById($id) {
+        return $this->db
+            ->select('*')
+            ->from('news_list')
+            ->where('id', $id)
+            ->get()
+            ->row_array();
+    }
 }

@@ -227,6 +227,33 @@
                                     </div>
                                 </div>
 
+
+
+                                <!-- Display on Submission Form -->
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label>Display on Submission Form:</label>
+                                        <div class="m-checkbox-inline">
+
+                                            <label class="f-w-500 mr-3">
+                                                <input class="radio_animated" type="radio"
+                                                    name="display_on_submission_form" value="1"
+                                                    <?php echo (!empty($project))
+                                                        ? ($project['display_on_submission_form'] == 1 ? 'checked' : '')
+                                                        : 'checked'; ?>>
+                                                Active
+                                            </label>
+                                            <label class="f-w-500">
+                                                <input class="radio_animated" type="radio"
+                                                    name="display_on_submission_form" value="0"
+                                                    <?php echo (!empty($project) && $project['display_on_submission_form'] == 0) ? 'checked' : ''; ?>>
+                                                Inactive
+                                            </label>
+
+                                        </div>
+                                    </div>
+                                </div>
+
                                 <!-- Display Order -->
                                 <div class="col-md-6">
                                     <div class="form-group">

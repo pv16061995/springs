@@ -238,42 +238,18 @@ class Projectlist extends CI_Controller
         // -------------------------------
 
         $data = [
-
             'project_name'      => $project_name,
-
-            'project_category'  => $this->input->post(
-                'project_category',
-                TRUE
-            ),
-
-            'project_status'    => $this->input->post(
-                'project_status',
-                TRUE
-            ),
-
-            'short_description' => $this->input->post(
-                'short_description',
-                FALSE
-            ),
-
+            'project_category'  => $this->input->post('project_category',TRUE),
+            'project_status'    => $this->input->post('project_status',TRUE),
+            'short_description' => $this->input->post('short_description',FALSE),
             'image_xs'          => $uploaded_images['image_xs'],
-
             'image_md'          => $uploaded_images['image_md'],
-
             'image_xxl'         => $uploaded_images['image_xxl'],
-
             'image_xxxl'        => $uploaded_images['image_xxxl'],
-
             'slug'              => $slug,
-
-            'sort_order'        => max(
-                0,
-                (int) $this->input->post('sort_order')
-            ),
-
-            'display_status'    => (int) $this->input->post(
-                'display_status'
-            )
+            'sort_order'        => max(0,(int) $this->input->post('sort_order')),
+            'display_status'    => (int) $this->input->post('display_status'),
+            'display_on_submission_form'    => (int) $this->input->post('display_on_submission_form')
         ];
 
         // -------------------------------
@@ -281,20 +257,13 @@ class Projectlist extends CI_Controller
         // -------------------------------
 
         if (!empty($project_id)) {
-
             $data['updated_at'] = date('Y-m-d H:i:s');
-
             $this->db->where('id', $project_id);
             $success = $this->db->update('projects', $data);
-
             $message = 'Project updated successfully.';
-
         } else {
-
             $data['created_at'] = date('Y-m-d H:i:s');
-
             $success = $this->db->insert('projects', $data);
-
             $message = 'Project added successfully.';
         }
 
@@ -303,14 +272,10 @@ class Projectlist extends CI_Controller
         // -------------------------------
 
         if ($success) {
-
             // Delete replaced old images after successful update
             if (!empty($project_id)) {
-
                 foreach ($image_fields as $field) {
-
                     $old_image = $existing_project[$field] ?? NULL;
-
                     if (
                         !empty($old_image) &&
                         $old_image !== $uploaded_images[$field]

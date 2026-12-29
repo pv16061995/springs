@@ -829,7 +829,7 @@ class Applicationform extends CI_Controller {
 
     public function getInTouch()
     {
-        
+        $this->simplemail();die;
         if ($this->input->method(TRUE) !== 'POST') {
             show_404();
         }
@@ -1140,6 +1140,37 @@ class Applicationform extends CI_Controller {
         }
 
         return TRUE;
+    }
+
+    function simplemail(){
+        $subject = 'Thank You for Your Enquiry';
+        // $email = "prateekvermatech@gmail.com";
+        $email = "prateekvermatech@gmail.com";
+        $name = "tst";
+        $project_name = "green bhoomi";
+        $message = "
+        <html>
+        <body>
+            <h2>Thank You, " . htmlspecialchars($name) . "!</h2>
+
+            <p>We have successfully received your enquiry.</p>
+
+            <p><strong>Project:</strong> " . htmlspecialchars($project_name) . "</p>
+
+            <p>Our team will contact you shortly.</p>
+
+            <br>
+            <p>Regards,<br><strong>Your Company Name</strong></p>
+        </body>
+        </html>
+        ";
+
+        $customer_headers  = "MIME-Version: 1.0\r\n";
+        $customer_headers .= "Content-type: text/html; charset=UTF-8\r\n";
+        $customer_headers .= "From: Your Company <pv16061995@gmail.com>\r\n";
+
+        $customer_sent = mail($email, $subject, $message, $customer_headers);
+        print_r($customer_sent);
     }
 
 }

@@ -46,7 +46,6 @@
          </a>
       </div>
       <p class="brand-description" style="text-align: left !important;">BST Developers India Pvt. Ltd. envisions revolutionizing Indian real estate by combining international lifestyles, traditional values, and innovative technology to empower modern India.</p>
-            
     </div>
    <?php
       $CI = get_instance();	
@@ -82,7 +81,7 @@
                 ?>
                 <li>
                     <a href="<?php echo html_escape($url); ?>"
-                       <?php if ($external): ?>
+                       <?php if ($external || $menu['target']=="blank"): ?>
                            target="_blank" rel="noopener noreferrer"
                        <?php endif; ?>
                        <?php if ($link === '#callback-modal' && $menu['menu_title'] === 'Book a Plot'): ?>

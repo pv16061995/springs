@@ -74,7 +74,7 @@
                 <div class="card">
                   <div class="card-header">
                     <h5>News List</h5>
-                    <a href="<?php echo base_url();?>news/add" class="btn btn-primary float-end">Add News</a>
+                    <a href="<?php echo base_url();?>newslist/add" class="btn btn-primary float-end">Add News</a>
                   </div>
                   <div class="card-body">
                     <div class="table-responsive">
@@ -130,8 +130,8 @@
                             <td><?php echo $list['created_date']; ?></td>
                             <td><?php echo $list['updated_date']; ?></td>
                             <td>
-                                <a href="<?php echo base_url();?>news/edit/<?php echo $list['id']; ?>" class="fa fa-edit"></a>
-                                <a href="<?php echo base_url();?>news/delete/<?php echo $list['id']; ?>" class="fa fa-trash"></a>
+                                <a href="<?php echo base_url();?>newslist/edit/<?php echo $list['id']; ?>" class="fa fa-edit"></a>
+                                <a href="<?php echo base_url();?>delete_record/news_list/<?php echo $list['id']; ?>" class="fa fa-trash"></a>
                             </td>
                           </tr>
                           <?php endforeach; ?>

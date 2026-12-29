@@ -175,7 +175,7 @@ class Common_model extends CI_Model
      public function get_footer_menus()
     {
         return $this->db
-            ->select('id, menu_section, menu_title, menu_link, sort_order')
+            ->select('id, menu_section, menu_title, menu_link, sort_order,target')
             ->where('status', 1)
             ->order_by('menu_section', 'ASC')
             ->order_by('sort_order', 'ASC')
@@ -293,6 +293,7 @@ class Common_model extends CI_Model
     {
         return $this->db
             ->where('display_status', 1)
+            ->where('display_on_submission_form', 1)
             ->order_by('sort_order', 'ASC')
             ->get('projects')
             ->result_array();
